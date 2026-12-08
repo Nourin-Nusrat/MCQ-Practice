@@ -1,0 +1,1409 @@
+{
+ "id": "model-01",
+ "title": "AD ICT Model Test 01 (100 marks)",
+ "version": 1,
+ "durationMin": 60,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "data-structures-032",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "How many different binary trees can be formed with 3 unlabeled nodes?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "The count is the Catalan number C3 = (1/4)*C(6,3) = 5."
+  },
+  {
+   "id": "digital-logic-020",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The Gray code of binary 011 is:",
+   "options": [
+    "011",
+    "010",
+    "001",
+    "110"
+   ],
+   "answer": 1,
+   "explain": "Gray: keep the MSB, then XOR adjacent bits: 0, 0 XOR 1 = 1, 1 XOR 1 = 0 gives 010."
+  },
+  {
+   "id": "programming-001",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "Which of the following is NOT one of the four pillars of OOP?",
+   "options": [
+    "Encapsulation",
+    "Inheritance",
+    "Polymorphism",
+    "Compilation"
+   ],
+   "answer": 3,
+   "explain": "The four pillars are Encapsulation, Abstraction, Inheritance and Polymorphism."
+  },
+  {
+   "id": "software-engineering-024",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In the V-model, acceptance testing corresponds to which development phase?",
+   "options": [
+    "Requirements analysis",
+    "Coding",
+    "Module design",
+    "Architecture design"
+   ],
+   "answer": 0,
+   "explain": "Each development phase on the left of the V has a matching test level on the right; requirements map to acceptance tests."
+  },
+  {
+   "id": "dbms-006",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Atomicity of a transaction means:",
+   "options": [
+    "either all of its operations happen or none do",
+    "it runs faster",
+    "the data is stored permanently",
+    "other transactions cannot see it"
+   ],
+   "answer": 0,
+   "explain": "If any part fails, the whole transaction is rolled back."
+  },
+  {
+   "id": "networking-008",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "An IPv6 address is how many bits long?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "256"
+   ],
+   "answer": 2,
+   "explain": "IPv4 is 32 bits; IPv6 is 128 bits."
+  },
+  {
+   "id": "operating-systems-028",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which of these is an example of a multi-user, multitasking operating system?",
+   "options": [
+    "Linux",
+    "MS-DOS",
+    "CP/M",
+    "BIOS"
+   ],
+   "answer": 0,
+   "explain": "MS-DOS is single-user, single-tasking."
+  },
+  {
+   "id": "web-client-server-024",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "In a client-server model, which side usually initiates the request?",
+   "options": [
+    "Client",
+    "Server",
+    "Router",
+    "DNS"
+   ],
+   "answer": 0,
+   "explain": "The client requests; the server listens and responds."
+  },
+  {
+   "id": "cybersecurity-024",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A zero-day vulnerability is one that:",
+   "options": [
+    "is unknown to the vendor or has no patch available yet",
+    "is fixed on day zero",
+    "affects only old systems",
+    "is harmless"
+   ],
+   "answer": 0,
+   "explain": "Attackers can exploit it before a fix exists."
+  },
+  {
+   "id": "fintech-payments-010",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Which country launched the first nationwide retail CBDC, the \"Sand Dollar\" (2020)?",
+   "options": [
+    "The Bahamas",
+    "China",
+    "Nigeria",
+    "Sweden"
+   ],
+   "answer": 0,
+   "explain": "China has e-CNY (pilot), Nigeria has eNaira (2021), and Sweden has been testing the e-krona."
+  },
+  {
+   "id": "cloud-bigdata-emerging-025",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "AWS Lambda is an example of:",
+   "options": [
+    "serverless computing (Function as a Service)",
+    "a physical server",
+    "a relational database",
+    "a web browser"
+   ],
+   "answer": 0,
+   "explain": "You upload functions; the provider runs and scales them per request."
+  },
+  {
+   "id": "data-structures-011",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "A tree has root A; A's left child is B and right child is C; B's left child is D and right child is E. What is the preorder traversal?",
+   "options": [
+    "A B D E C",
+    "D B E A C",
+    "D E B C A",
+    "A B C D E"
+   ],
+   "answer": 0,
+   "explain": "Preorder = Root, Left, Right: A, then subtree B (B D E), then C."
+  },
+  {
+   "id": "digital-logic-013",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Minimum number of 2-input NAND gates needed to build an XOR gate is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "The standard NAND-only XOR uses 4 NAND gates."
+  },
+  {
+   "id": "programming-003",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Method overloading is an example of:",
+   "options": [
+    "compile-time (static) polymorphism",
+    "run-time (dynamic) polymorphism",
+    "encapsulation",
+    "multiple inheritance"
+   ],
+   "answer": 0,
+   "explain": "Overloaded methods share a name but differ in parameters; the compiler picks one at compile time."
+  },
+  {
+   "id": "software-engineering-025",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "Which type of coupling is considered the best (loosest)?",
+   "options": [
+    "Data coupling",
+    "Content coupling",
+    "Common coupling",
+    "Control coupling"
+   ],
+   "answer": 0,
+   "explain": "Data coupling passes only the needed data. Content coupling (one module changing another's internals) is the worst."
+  },
+  {
+   "id": "dbms-019",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "The main purpose of an index on a table is to:",
+   "options": [
+    "speed up data retrieval",
+    "reduce storage space",
+    "speed up every insert",
+    "encrypt the data"
+   ],
+   "answer": 0,
+   "explain": "Indexes speed up searches but add overhead on insert and update."
+  },
+  {
+   "id": "networking-024",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which transport protocol is connectionless?",
+   "options": [
+    "TCP",
+    "UDP",
+    "SCTP",
+    "FTP"
+   ],
+   "answer": 1,
+   "explain": "UDP has no handshake and no delivery guarantee, but low overhead. It is used for DNS, VoIP and streaming."
+  },
+  {
+   "id": "operating-systems-022",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "In Unix/Linux, the fork() system call:",
+   "options": [
+    "creates a new child process",
+    "terminates a process",
+    "loads a new program into the current process",
+    "allocates memory"
+   ],
+   "answer": 0,
+   "explain": "fork() returns 0 in the child and the child's PID in the parent. exec() loads a new program."
+  },
+  {
+   "id": "web-client-server-004",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "HTTP status code 404 means:",
+   "options": [
+    "Not Found",
+    "Internal Server Error",
+    "Forbidden",
+    "OK"
+   ],
+   "answer": 0,
+   "explain": "200 OK, 301 Moved Permanently, 403 Forbidden, 404 Not Found, 500 Internal Server Error."
+  },
+  {
+   "id": "cybersecurity-023",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "In a TLS session, the bulk application data is encrypted using:",
+   "options": [
+    "a symmetric session key",
+    "the server's private key",
+    "the client's public key",
+    "a hash function"
+   ],
+   "answer": 0,
+   "explain": "Asymmetric cryptography is used during the handshake to agree a key; fast symmetric ciphers (e.g. AES) encrypt the data."
+  },
+  {
+   "id": "fintech-payments-028",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Open banking means:",
+   "options": [
+    "banks sharing customer data with authorized third parties through APIs, with the customer's consent",
+    "banks open 24 hours",
+    "banks without any security",
+    "publishing all account balances publicly"
+   ],
+   "answer": 0,
+   "explain": "It enables new fintech services built on bank data."
+  },
+  {
+   "id": "cloud-bigdata-emerging-023",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "A data lake stores:",
+   "options": [
+    "large volumes of raw data in its native format",
+    "only cleaned, structured, summarized data",
+    "only images",
+    "only backups"
+   ],
+   "answer": 0,
+   "explain": "A data warehouse stores processed, structured data for reporting."
+  },
+  {
+   "id": "data-structures-013",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Breadth First Search (BFS) of a graph uses which data structure?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Heap",
+    "Hash table"
+   ],
+   "answer": 0,
+   "explain": "BFS visits level by level, keeping the frontier in a FIFO queue. DFS uses a stack (or recursion)."
+  },
+  {
+   "id": "digital-logic-006",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Range of an 8-bit signed integer in 2's complement form is:",
+   "options": [
+    "-127 to +127",
+    "-128 to +127",
+    "0 to 255",
+    "-128 to +128"
+   ],
+   "answer": 1,
+   "explain": "n-bit 2's complement covers -2^(n-1) to 2^(n-1) - 1, i.e. -128 to 127."
+  },
+  {
+   "id": "programming-010",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In Java, which keyword prevents a class from being inherited?",
+   "options": [
+    "static",
+    "final",
+    "abstract",
+    "private"
+   ],
+   "answer": 1,
+   "explain": "A final class cannot be extended (e.g. java.lang.String)."
+  },
+  {
+   "id": "software-engineering-011",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "A control flow graph has 9 edges and 7 nodes. Its cyclomatic complexity is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "V(G) = E - N + 2 = 9 - 7 + 2 = 4."
+  },
+  {
+   "id": "dbms-013",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A LEFT JOIN returns:",
+   "options": [
+    "all rows from the left table and the matching rows from the right table",
+    "only matching rows",
+    "all rows from the right table only",
+    "the Cartesian product"
+   ],
+   "answer": 0,
+   "explain": "Left rows with no match get NULLs in the right table's columns."
+  },
+  {
+   "id": "networking-025",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "In which topology are all nodes connected to a central device?",
+   "options": [
+    "Bus",
+    "Ring",
+    "Star",
+    "Mesh"
+   ],
+   "answer": 2,
+   "explain": "If the central hub or switch fails, the whole network fails."
+  },
+  {
+   "id": "operating-systems-013",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "A semaphore is mainly used for:",
+   "options": [
+    "process synchronization",
+    "memory allocation",
+    "disk formatting",
+    "file compression"
+   ],
+   "answer": 0,
+   "explain": "wait (P) and signal (V) operations control access to shared resources."
+  },
+  {
+   "id": "web-client-server-008",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "CSS is mainly used for:",
+   "options": [
+    "styling and layout of web pages",
+    "database queries",
+    "server-side logic",
+    "network routing"
+   ],
+   "answer": 0,
+   "explain": "Cascading Style Sheets control colours, fonts and layout."
+  },
+  {
+   "id": "cybersecurity-036",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which attack tries every possible key or password until one works?",
+   "options": [
+    "Brute-force attack",
+    "Phishing",
+    "Man-in-the-middle",
+    "Spoofing"
+   ],
+   "answer": 0,
+   "explain": "Long passwords, account lockout and rate limiting defend against it."
+  },
+  {
+   "id": "fintech-payments-018",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A SWIFT/BIC code is how many characters long?",
+   "options": [
+    "8 or 11",
+    "6 or 9",
+    "10 or 12",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "4 bank + 2 country + 2 location (+ 3 for the branch)."
+  },
+  {
+   "id": "cloud-bigdata-emerging-014",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "In disaster recovery, RPO (Recovery Point Objective) means:",
+   "options": [
+    "the maximum acceptable amount of data loss, measured in time",
+    "the time needed to restore service",
+    "the cost of recovery",
+    "the number of backup tapes"
+   ],
+   "answer": 0,
+   "explain": "RTO (Recovery Time Objective) is the maximum acceptable downtime."
+  },
+  {
+   "id": "data-structures-027",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Minimum number of comparisons needed to find the maximum of n elements is:",
+   "options": [
+    "n",
+    "n - 1",
+    "log2 n",
+    "n/2"
+   ],
+   "answer": 1,
+   "explain": "Each comparison eliminates one candidate; n - 1 eliminations leave the maximum."
+  },
+  {
+   "id": "digital-logic-029",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "The 8-bit 2's complement representation of -5 is:",
+   "options": [
+    "11111011",
+    "10000101",
+    "11111010",
+    "00000101"
+   ],
+   "answer": 0,
+   "explain": "+5 = 00000101; invert to 11111010; add 1 to get 11111011."
+  },
+  {
+   "id": "programming-030",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which OOP concept means showing only essential features and hiding implementation details?",
+   "options": [
+    "Abstraction",
+    "Inheritance",
+    "Polymorphism",
+    "Overloading"
+   ],
+   "answer": 0,
+   "explain": "Abstraction is achieved through abstract classes and interfaces."
+  },
+  {
+   "id": "software-engineering-004",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In Scrum, a fixed-length iteration (usually 1-4 weeks) is called a:",
+   "options": [
+    "Sprint",
+    "Phase",
+    "Milestone",
+    "Epic"
+   ],
+   "answer": 0,
+   "explain": "Each sprint produces a potentially shippable increment."
+  },
+  {
+   "id": "dbms-017",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In an ER diagram, an entity set is drawn as a:",
+   "options": [
+    "rectangle",
+    "ellipse",
+    "diamond",
+    "double line"
+   ],
+   "answer": 0,
+   "explain": "Rectangle = entity, ellipse = attribute, diamond = relationship."
+  },
+  {
+   "id": "networking-030",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What minimum Hamming distance does a code need to correct all single-bit errors?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "To correct t errors you need distance 2t + 1; for t = 1 that is 3. To detect d errors you need d + 1."
+  },
+  {
+   "id": "operating-systems-021",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "A system uses 32-bit logical addresses and 4 KB pages. How many bits are used for the page offset?",
+   "options": [
+    "10",
+    "12",
+    "20",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "4 KB = 2^12 bytes, so 12 offset bits. The remaining 20 bits give the page number."
+  },
+  {
+   "id": "web-client-server-016",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "In the URL https://www.bb.org.bd/about, which part is the protocol (scheme)?",
+   "options": [
+    "https",
+    "www",
+    "bb.org.bd",
+    "/about"
+   ],
+   "answer": 0,
+   "explain": "The scheme comes before ://."
+  },
+  {
+   "id": "cybersecurity-002",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "The CIA triad in information security stands for:",
+   "options": [
+    "Confidentiality, Integrity, Availability",
+    "Control, Integrity, Authentication",
+    "Confidentiality, Identity, Access",
+    "Cipher, Integrity, Authorization"
+   ],
+   "answer": 0,
+   "explain": "These three are the core goals of security."
+  },
+  {
+   "id": "fintech-payments-019",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "ISO 20022 is:",
+   "options": [
+    "a global standard for financial messaging",
+    "an information security standard",
+    "a quality management standard",
+    "a card chip standard"
+   ],
+   "answer": 0,
+   "explain": "It uses rich, structured XML-based messages. SWIFT cross-border payments are migrating to it."
+  },
+  {
+   "id": "cloud-bigdata-emerging-030",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "In cloud computing's shared responsibility model for IaaS, who is responsible for patching the guest operating system?",
+   "options": [
+    "The customer",
+    "The cloud provider",
+    "The internet service provider",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "The provider secures the physical hardware and hypervisor; the customer manages the OS, applications and data."
+  },
+  {
+   "id": "data-structures-009",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Maximum number of nodes in a binary tree of height h (root is at height 0) is:",
+   "options": [
+    "2^h",
+    "2^(h+1) - 1",
+    "2^h - 1",
+    "h^2"
+   ],
+   "answer": 1,
+   "explain": "Levels 0..h hold 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1 nodes."
+  },
+  {
+   "id": "digital-logic-031",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "A 2-input XNOR gate gives output 1 when:",
+   "options": [
+    "both inputs are equal",
+    "both inputs are different",
+    "only one input is 1",
+    "both inputs are 1 only"
+   ],
+   "answer": 0,
+   "explain": "XNOR is the equality detector: 00 gives 1 and 11 gives 1."
+  },
+  {
+   "id": "programming-006",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "What does this C code print?  int a = 10; printf(\"%d\", a++);",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "Compile error"
+   ],
+   "answer": 0,
+   "explain": "Post-increment returns the old value (10), then increases a to 11."
+  },
+  {
+   "id": "software-engineering-006",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Which of the following is a white-box testing technique?",
+   "options": [
+    "Branch (decision) coverage",
+    "Equivalence partitioning",
+    "Boundary value analysis",
+    "Cause-effect graphing"
+   ],
+   "answer": 0,
+   "explain": "Coverage criteria (statement, branch, path) need knowledge of the code. The others are black-box."
+  },
+  {
+   "id": "dbms-022",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "The Two-Phase Locking (2PL) protocol guarantees:",
+   "options": [
+    "conflict serializability",
+    "freedom from deadlock",
+    "no cascading rollbacks in all cases",
+    "no locking overhead"
+   ],
+   "answer": 0,
+   "explain": "Basic 2PL ensures serializability but deadlocks can still occur."
+  },
+  {
+   "id": "networking-003",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which OSI layer handles data translation, encryption and compression?",
+   "options": [
+    "Session",
+    "Presentation",
+    "Application",
+    "Transport"
+   ],
+   "answer": 1,
+   "explain": "The Presentation layer (Layer 6) handles format, encryption and compression."
+  },
+  {
+   "id": "operating-systems-023",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "In Linux, chmod 755 file gives which permissions?",
+   "options": [
+    "owner rwx, group r-x, others r-x",
+    "owner rw-, group r--, others r--",
+    "owner rwx, group rwx, others r-x",
+    "owner r-x, group rwx, others rwx"
+   ],
+   "answer": 0,
+   "explain": "7 = 4+2+1 = rwx, 5 = 4+1 = r-x."
+  },
+  {
+   "id": "web-client-server-012",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "JSON stands for:",
+   "options": [
+    "JavaScript Object Notation",
+    "Java Standard Object Network",
+    "JavaScript Online Network",
+    "Joint Syntax Object Notation"
+   ],
+   "answer": 0,
+   "explain": "A text format of key-value pairs and arrays."
+  },
+  {
+   "id": "cybersecurity-013",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following helps prevent CSRF attacks?",
+   "options": [
+    "Anti-CSRF tokens and SameSite cookies",
+    "Using port 80",
+    "Disabling CSS",
+    "Storing passwords in plain text"
+   ],
+   "answer": 0,
+   "explain": "A CSRF token proves the request came from the real site's form."
+  },
+  {
+   "id": "fintech-payments-020",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "PCI DSS is a security standard for:",
+   "options": [
+    "organizations that handle payment card data",
+    "hospital records",
+    "mobile network operators",
+    "cloud storage pricing"
+   ],
+   "answer": 0,
+   "explain": "Payment Card Industry Data Security Standard."
+  },
+  {
+   "id": "cloud-bigdata-emerging-021",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "Edge computing means:",
+   "options": [
+    "processing data near where it is generated instead of in a distant data centre",
+    "computing only on laptops",
+    "using sharp-edged hardware",
+    "storing everything on tape"
+   ],
+   "answer": 0,
+   "explain": "It reduces latency and bandwidth (IoT, autonomous vehicles)."
+  },
+  {
+   "id": "data-structures-017",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Dijkstra's algorithm is used to find:",
+   "options": [
+    "a minimum spanning tree",
+    "single-source shortest paths",
+    "a topological order",
+    "maximum flow"
+   ],
+   "answer": 1,
+   "explain": "Dijkstra finds shortest paths from one source when edge weights are non-negative."
+  },
+  {
+   "id": "digital-logic-025",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Minimum number of flip-flops needed for a mod-10 (decade) counter is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "2^3 = 8 < 10 <= 16 = 2^4, so 4 flip-flops."
+  },
+  {
+   "id": "programming-018",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which of the following is NOT a C storage class?",
+   "options": [
+    "auto",
+    "register",
+    "static",
+    "public"
+   ],
+   "answer": 3,
+   "explain": "C storage classes are auto, register, static and extern. public is an access modifier in C++/Java."
+  },
+  {
+   "id": "software-engineering-003",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "The Spiral model (Boehm) places special emphasis on:",
+   "options": [
+    "risk analysis",
+    "documentation only",
+    "coding speed",
+    "pair programming"
+   ],
+   "answer": 0,
+   "explain": "Each spiral loop has a risk-analysis quadrant."
+  },
+  {
+   "id": "dbms-025",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "The relational algebra Projection (pi) operation selects:",
+   "options": [
+    "columns (attributes)",
+    "rows (tuples)",
+    "tables",
+    "indexes"
+   ],
+   "answer": 0,
+   "explain": "pi(name, salary)(Employee) returns only those columns."
+  },
+  {
+   "id": "networking-004",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A network switch (traditional Layer-2 switch) works at which OSI layer?",
+   "options": [
+    "Data Link layer",
+    "Physical layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "answer": 0,
+   "explain": "Switches forward frames using MAC addresses."
+  },
+  {
+   "id": "operating-systems-024",
+   "topic": "Operating Systems",
+   "level": "basic",
+   "q": "Which Linux command shows the current working directory?",
+   "options": [
+    "ls",
+    "pwd",
+    "cd",
+    "dir -p"
+   ],
+   "answer": 1,
+   "explain": "pwd = print working directory."
+  },
+  {
+   "id": "web-client-server-003",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "HTTP is called a stateless protocol because:",
+   "options": [
+    "each request is independent and the server keeps no memory of previous requests",
+    "it does not use TCP",
+    "it cannot transfer images",
+    "it always encrypts data"
+   ],
+   "answer": 0,
+   "explain": "State is added on top with cookies, sessions or tokens."
+  },
+  {
+   "id": "cybersecurity-005",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following is a cryptographic hash function?",
+   "options": [
+    "SHA-256",
+    "AES",
+    "RSA",
+    "DES"
+   ],
+   "answer": 0,
+   "explain": "A hash is a one-way, fixed-length digest. SHA-256 gives 256 bits."
+  },
+  {
+   "id": "fintech-payments-013",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "The key property that makes blockchain records hard to alter is:",
+   "options": [
+    "each block contains the hash of the previous block, on a distributed ledger",
+    "data is stored on one central server",
+    "it uses only symmetric encryption",
+    "records are deleted after one day"
+   ],
+   "answer": 0,
+   "explain": "Changing one block breaks every following hash."
+  },
+  {
+   "id": "cloud-bigdata-emerging-003",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "Google App Engine and Heroku are examples of:",
+   "options": [
+    "SaaS",
+    "PaaS",
+    "IaaS",
+    "On-premise hosting"
+   ],
+   "answer": 1,
+   "explain": "Platform as a Service: you deploy code; the provider manages the runtime and OS."
+  },
+  {
+   "id": "data-structures-010",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Inorder traversal of a Binary Search Tree gives the keys in:",
+   "options": [
+    "ascending (sorted) order",
+    "descending order",
+    "level order",
+    "random order"
+   ],
+   "answer": 0,
+   "explain": "Inorder visits Left, Root, Right. In a BST, left < root < right, so the output is sorted."
+  },
+  {
+   "id": "digital-logic-004",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Octal 157 equals what in decimal?",
+   "options": [
+    "111",
+    "107",
+    "117",
+    "127"
+   ],
+   "answer": 0,
+   "explain": "1 x 64 + 5 x 8 + 7 = 64 + 40 + 7 = 111."
+  },
+  {
+   "id": "programming-011",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Java achieves multiple inheritance of type through:",
+   "options": [
+    "interfaces",
+    "packages",
+    "constructors",
+    "static methods"
+   ],
+   "answer": 0,
+   "explain": "A Java class can extend only one class but can implement many interfaces."
+  },
+  {
+   "id": "software-engineering-010",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "A good software design should have:",
+   "options": [
+    "high cohesion and low coupling",
+    "low cohesion and high coupling",
+    "high cohesion and high coupling",
+    "low cohesion and low coupling"
+   ],
+   "answer": 0,
+   "explain": "Each module should do one thing well (cohesion) and depend little on others (coupling)."
+  },
+  {
+   "id": "general-knowledge-039",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "\"Stagflation\" refers to:",
+   "options": [
+    "high inflation together with stagnant growth and high unemployment",
+    "a stable economy with low inflation",
+    "rapid growth with falling prices",
+    "a stock market crash"
+   ],
+   "answer": 0,
+   "explain": "The term became common after the oil shocks of the 1970s."
+  },
+  {
+   "id": "general-knowledge-029",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "Who is known as the \"Father of the Computer\"?",
+   "options": [
+    "Charles Babbage",
+    "Alan Turing",
+    "John von Neumann",
+    "Blaise Pascal"
+   ],
+   "answer": 0,
+   "explain": "He designed the Analytical Engine."
+  },
+  {
+   "id": "general-knowledge-025",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The largest single mangrove forest in the world is:",
+   "options": [
+    "the Sundarbans",
+    "the Amazon",
+    "Bhitarkanika",
+    "the Everglades"
+   ],
+   "answer": 0,
+   "explain": "UNESCO declared the Bangladesh part a World Heritage Site in 1997."
+  },
+  {
+   "id": "general-knowledge-036",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Euro banknotes and coins entered circulation in:",
+   "options": [
+    "2002",
+    "1999",
+    "1995",
+    "2005"
+   ],
+   "answer": 0,
+   "explain": "The euro was introduced electronically in 1999; cash came in 2002."
+  },
+  {
+   "id": "general-knowledge-011",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Asian Development Bank (ADB) is headquartered in:",
+   "options": [
+    "Manila",
+    "Tokyo",
+    "Beijing",
+    "Bangkok"
+   ],
+   "answer": 0,
+   "explain": "ADB was founded in 1966."
+  },
+  {
+   "id": "general-knowledge-040",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The headquarters of the United Nations is in:",
+   "options": [
+    "New York",
+    "Geneva",
+    "Paris",
+    "The Hague"
+   ],
+   "answer": 0,
+   "explain": "The International Court of Justice is in The Hague."
+  },
+  {
+   "id": "general-knowledge-023",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The permanent secretariat of BIMSTEC is in:",
+   "options": [
+    "Dhaka",
+    "Kathmandu",
+    "Colombo",
+    "Bangkok"
+   ],
+   "answer": 0,
+   "explain": "The SAARC secretariat is in Kathmandu."
+  },
+  {
+   "id": "general-knowledge-009",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The headquarters of the IMF is in:",
+   "options": [
+    "Washington, D.C.",
+    "New York",
+    "Geneva",
+    "London"
+   ],
+   "answer": 0,
+   "explain": "The World Bank is also headquartered in Washington, D.C."
+  },
+  {
+   "id": "general-knowledge-003",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The head office of Bangladesh Bank is located at:",
+   "options": [
+    "Motijheel, Dhaka",
+    "Agargaon, Dhaka",
+    "Gulshan, Dhaka",
+    "Chattogram"
+   ],
+   "answer": 0,
+   "explain": "The head office is in the Motijheel commercial area."
+  },
+  {
+   "id": "general-knowledge-016",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The length of the Padma Multipurpose Bridge is about:",
+   "options": [
+    "6.15 km",
+    "4.8 km",
+    "7.5 km",
+    "5.15 km"
+   ],
+   "answer": 0,
+   "explain": "It opened on 25 June 2022."
+  },
+  {
+   "id": "iq-math-057",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "The LCM of 12, 15 and 20 is:",
+   "options": [
+    "60",
+    "120",
+    "30",
+    "180"
+   ],
+   "answer": 0,
+   "explain": "12 = 2^2 x 3, 15 = 3 x 5, 20 = 2^2 x 5. LCM = 2^2 x 3 x 5 = 60."
+  },
+  {
+   "id": "iq-math-069",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "Bird : Fly :: Fish : ?",
+   "options": [
+    "Swim",
+    "Water",
+    "Fin",
+    "Gill"
+   ],
+   "answer": 0,
+   "explain": "The relationship is the way it moves."
+  },
+  {
+   "id": "iq-math-055",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "If 3x - 7 = 11, then x = ?",
+   "options": [
+    "6",
+    "4/3",
+    "18",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "3x = 18, so x = 6."
+  },
+  {
+   "id": "iq-math-037",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "72 km/h equals how many m/s?",
+   "options": [
+    "20",
+    "25",
+    "18",
+    "72"
+   ],
+   "answer": 0,
+   "explain": "Multiply km/h by 5/18: 72 x 5/18 = 20."
+  },
+  {
+   "id": "iq-math-043",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "The probability of getting at least one head when tossing two coins is:",
+   "options": [
+    "3/4",
+    "1/2",
+    "1/4",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "1 - P(no heads) = 1 - 1/4 = 3/4."
+  },
+  {
+   "id": "iq-math-007",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "Find the next letter: A, C, F, J, O, ?",
+   "options": [
+    "U",
+    "T",
+    "V",
+    "S"
+   ],
+   "answer": 0,
+   "explain": "The gaps are +2, +3, +4, +5, then +6. O (15) + 6 = U (21)."
+  },
+  {
+   "id": "iq-math-039",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "A 200 m train running at 72 km/h crosses a 300 m platform in:",
+   "options": [
+    "25 seconds",
+    "15 seconds",
+    "10 seconds",
+    "30 seconds"
+   ],
+   "answer": 0,
+   "explain": "It covers 200 + 300 = 500 m at 20 m/s: 25 s."
+  },
+  {
+   "id": "iq-math-025",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "An item sold for Tk 450 gives a 10% loss. What was the cost price?",
+   "options": [
+    "Tk 500",
+    "Tk 495",
+    "Tk 405",
+    "Tk 550"
+   ],
+   "answer": 0,
+   "explain": "CP x 0.9 = 450, so CP = 500."
+  },
+  {
+   "id": "iq-math-016",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "A man walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far and in which direction is he from the start?",
+   "options": [
+    "3 km East",
+    "3 km West",
+    "5 km North",
+    "13 km East"
+   ],
+   "answer": 0,
+   "explain": "North 5, East 3, South 5. Net displacement: 3 km East."
+  },
+  {
+   "id": "iq-math-063",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "A rectangle has perimeter 30 m and length 10 m. Its area is:",
+   "options": [
+    "50 sq m",
+    "100 sq m",
+    "300 sq m",
+    "60 sq m"
+   ],
+   "answer": 0,
+   "explain": "2(10 + b) = 30, so b = 5. Area = 10 x 5 = 50."
+  },
+  {
+   "id": "iq-math-028",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "Compound interest on Tk 10,000 at 10% per year for 2 years (compounded annually) is:",
+   "options": [
+    "Tk 2100",
+    "Tk 2000",
+    "Tk 2200",
+    "Tk 1100"
+   ],
+   "answer": 0,
+   "explain": "10000 x 1.1^2 = 12100, so interest = 2100."
+  },
+  {
+   "id": "iq-math-060",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "The sum 1 + 2 + 3 + ... + 100 equals:",
+   "options": [
+    "5050",
+    "5000",
+    "10100",
+    "4950"
+   ],
+   "answer": 0,
+   "explain": "n(n+1)/2 = 100 x 101 / 2."
+  },
+  {
+   "id": "iq-math-081",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "A number when divided by 6 leaves remainder 4. What is the remainder when twice the number is divided by 6?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "n = 6k + 4, so 2n = 12k + 8 = 6(2k + 1) + 2."
+  },
+  {
+   "id": "iq-math-052",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "log2(64) = ?",
+   "options": [
+    "6",
+    "8",
+    "5",
+    "32"
+   ],
+   "answer": 0,
+   "explain": "2^6 = 64."
+  },
+  {
+   "id": "iq-math-019",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "How many times do the hour and minute hands of a clock overlap in 12 hours?",
+   "options": [
+    "11",
+    "12",
+    "24",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "They meet every 12/11 hours, so 11 times in 12 hours (22 in a day)."
+  },
+  {
+   "id": "iq-math-073",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "Rahim is 7th from the top and 12th from the bottom in a class. How many students are in the class?",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "7 + 12 - 1 = 18."
+  },
+  {
+   "id": "iq-math-009",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "Which is the odd one out? 2, 3, 5, 9, 11",
+   "options": [
+    "2",
+    "3",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "explain": "9 is not prime (3 x 3)."
+  },
+  {
+   "id": "iq-math-049",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "If everyone in a group of 10 people shakes hands with everyone else once, the total number of handshakes is:",
+   "options": [
+    "45",
+    "90",
+    "100",
+    "50"
+   ],
+   "answer": 0,
+   "explain": "C(10,2) = 45."
+  },
+  {
+   "id": "iq-math-042",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "A father is 3 times as old as his son. After 10 years, he will be twice as old as his son. The son's present age is:",
+   "options": [
+    "10 years",
+    "15 years",
+    "20 years",
+    "5 years"
+   ],
+   "answer": 0,
+   "explain": "3x + 10 = 2(x + 10), so x = 10."
+  },
+  {
+   "id": "iq-math-074",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "5 machines make 5 items in 5 minutes. How long will 100 machines take to make 100 items?",
+   "options": [
+    "5 minutes",
+    "100 minutes",
+    "20 minutes",
+    "1 minute"
+   ],
+   "answer": 0,
+   "explain": "Each machine makes 1 item in 5 minutes, so 100 machines make 100 items in 5 minutes."
+  }
+ ]
+}

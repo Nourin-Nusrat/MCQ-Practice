@@ -1,0 +1,541 @@
+{
+ "id": "topic-cybersecurity",
+ "title": "[ICT] Cybersecurity & Secure Programming (38 Q)",
+ "version": 1,
+ "durationMin": 38,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "cybersecurity-001",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "Phishing is:",
+   "options": [
+    "tricking people into revealing sensitive information through fake messages or sites",
+    "a network routing technique",
+    "a backup method",
+    "an encryption algorithm"
+   ],
+   "answer": 0,
+   "explain": "For example, a fake bank email that asks you to \"verify\" your password."
+  },
+  {
+   "id": "cybersecurity-002",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "The CIA triad in information security stands for:",
+   "options": [
+    "Confidentiality, Integrity, Availability",
+    "Control, Integrity, Authentication",
+    "Confidentiality, Identity, Access",
+    "Cipher, Integrity, Authorization"
+   ],
+   "answer": 0,
+   "explain": "These three are the core goals of security."
+  },
+  {
+   "id": "cybersecurity-003",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following is a symmetric encryption algorithm?",
+   "options": [
+    "AES",
+    "RSA",
+    "ECC",
+    "Diffie-Hellman"
+   ],
+   "answer": 0,
+   "explain": "Symmetric algorithms use the same key to encrypt and decrypt (AES, DES, 3DES)."
+  },
+  {
+   "id": "cybersecurity-004",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following is an asymmetric (public-key) algorithm?",
+   "options": [
+    "AES",
+    "DES",
+    "RSA",
+    "Blowfish"
+   ],
+   "answer": 2,
+   "explain": "RSA uses a public/private key pair."
+  },
+  {
+   "id": "cybersecurity-005",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following is a cryptographic hash function?",
+   "options": [
+    "SHA-256",
+    "AES",
+    "RSA",
+    "DES"
+   ],
+   "answer": 0,
+   "explain": "A hash is a one-way, fixed-length digest. SHA-256 gives 256 bits."
+  },
+  {
+   "id": "cybersecurity-006",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The output (digest) size of MD5 is:",
+   "options": [
+    "128 bits",
+    "160 bits",
+    "256 bits",
+    "512 bits"
+   ],
+   "answer": 0,
+   "explain": "MD5 = 128, SHA-1 = 160, SHA-256 = 256. MD5 and SHA-1 are now considered broken."
+  },
+  {
+   "id": "cybersecurity-007",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A digital signature provides:",
+   "options": [
+    "authentication, integrity and non-repudiation",
+    "confidentiality only",
+    "compression",
+    "availability"
+   ],
+   "answer": 0,
+   "explain": "It proves who signed and that the data was not changed. It does not encrypt the data."
+  },
+  {
+   "id": "cybersecurity-008",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "To create a digital signature, the sender signs with:",
+   "options": [
+    "the sender's private key",
+    "the sender's public key",
+    "the receiver's public key",
+    "the receiver's private key"
+   ],
+   "answer": 0,
+   "explain": "The receiver verifies it using the sender's public key."
+  },
+  {
+   "id": "cybersecurity-009",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "With RSA, if A wants to send a confidential message that only B can read, A encrypts it with:",
+   "options": [
+    "A's private key",
+    "A's public key",
+    "B's public key",
+    "B's private key"
+   ],
+   "answer": 2,
+   "explain": "Only B's private key can decrypt it."
+  },
+  {
+   "id": "cybersecurity-010",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A DDoS attack mainly targets which security goal?",
+   "options": [
+    "Confidentiality",
+    "Integrity",
+    "Availability",
+    "Non-repudiation"
+   ],
+   "answer": 2,
+   "explain": "It floods a service so legitimate users cannot reach it."
+  },
+  {
+   "id": "cybersecurity-011",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The best defense against SQL injection is:",
+   "options": [
+    "parameterized queries (prepared statements)",
+    "hiding the database name",
+    "using longer passwords",
+    "disabling HTTPS"
+   ],
+   "answer": 0,
+   "explain": "The query structure is fixed and user input is treated only as data."
+  },
+  {
+   "id": "cybersecurity-012",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Cross-Site Scripting (XSS) means:",
+   "options": [
+    "injecting malicious scripts into web pages that other users view",
+    "stealing a laptop",
+    "flooding a server with traffic",
+    "guessing passwords by brute force"
+   ],
+   "answer": 0,
+   "explain": "Defend with output encoding/escaping, input validation and Content Security Policy."
+  },
+  {
+   "id": "cybersecurity-013",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which of the following helps prevent CSRF attacks?",
+   "options": [
+    "Anti-CSRF tokens and SameSite cookies",
+    "Using port 80",
+    "Disabling CSS",
+    "Storing passwords in plain text"
+   ],
+   "answer": 0,
+   "explain": "A CSRF token proves the request came from the real site's form."
+  },
+  {
+   "id": "cybersecurity-014",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "A firewall:",
+   "options": [
+    "filters network traffic based on security rules",
+    "speeds up the CPU",
+    "stores backups",
+    "converts analog to digital"
+   ],
+   "answer": 0,
+   "explain": "It allows or blocks traffic by IP, port and protocol, or at the application level."
+  },
+  {
+   "id": "cybersecurity-015",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The main difference between an IDS and an IPS is that an IPS:",
+   "options": [
+    "can actively block detected threats",
+    "only logs events",
+    "is antivirus software",
+    "encrypts traffic"
+   ],
+   "answer": 0,
+   "explain": "An IDS detects and alerts; an IPS sits inline and can drop malicious traffic."
+  },
+  {
+   "id": "cybersecurity-016",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "Ransomware is malware that:",
+   "options": [
+    "encrypts the victim's files and demands payment",
+    "shows advertisements",
+    "speeds up the computer",
+    "only spreads by email without doing damage"
+   ],
+   "answer": 0,
+   "explain": "Examples include WannaCry (2017). Offline backups are the main defense."
+  },
+  {
+   "id": "cybersecurity-017",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A Trojan horse is malware that:",
+   "options": [
+    "disguises itself as legitimate software",
+    "self-replicates across networks with no user action",
+    "only attacks printers",
+    "is always harmless"
+   ],
+   "answer": 0,
+   "explain": "Unlike a worm, a Trojan does not replicate on its own."
+  },
+  {
+   "id": "cybersecurity-018",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A worm differs from a virus in that a worm:",
+   "options": [
+    "spreads by itself over networks without attaching to a host file",
+    "needs a host program to spread",
+    "cannot cause damage",
+    "only infects boot sectors"
+   ],
+   "answer": 0,
+   "explain": "A virus attaches to files and needs user action; a worm self-propagates."
+  },
+  {
+   "id": "cybersecurity-019",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Two-factor authentication combines, for example:",
+   "options": [
+    "something you know (password) and something you have (OTP or phone)",
+    "two passwords",
+    "a username and a password",
+    "two security questions"
+   ],
+   "answer": 0,
+   "explain": "The factors are knowledge, possession and inherence (biometrics)."
+  },
+  {
+   "id": "cybersecurity-020",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "User passwords should be stored as:",
+   "options": [
+    "salted hashes using bcrypt, scrypt or Argon2",
+    "plain text",
+    "Base64-encoded strings",
+    "encrypted with a reversible key stored in the same table"
+   ],
+   "answer": 0,
+   "explain": "Slow salted hashes resist rainbow tables and brute force."
+  },
+  {
+   "id": "cybersecurity-021",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Buffer overflow vulnerabilities are most common in programs written in:",
+   "options": [
+    "C/C++",
+    "Java",
+    "Python",
+    "C#"
+   ],
+   "answer": 0,
+   "explain": "C/C++ do not check array bounds automatically."
+  },
+  {
+   "id": "cybersecurity-022",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The principle of least privilege means:",
+   "options": [
+    "giving users only the minimum access they need to do their job",
+    "giving everyone admin rights",
+    "removing all passwords",
+    "sharing accounts"
+   ],
+   "answer": 0,
+   "explain": "It limits the damage if an account is compromised."
+  },
+  {
+   "id": "cybersecurity-023",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "In a TLS session, the bulk application data is encrypted using:",
+   "options": [
+    "a symmetric session key",
+    "the server's private key",
+    "the client's public key",
+    "a hash function"
+   ],
+   "answer": 0,
+   "explain": "Asymmetric cryptography is used during the handshake to agree a key; fast symmetric ciphers (e.g. AES) encrypt the data."
+  },
+  {
+   "id": "cybersecurity-024",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A zero-day vulnerability is one that:",
+   "options": [
+    "is unknown to the vendor or has no patch available yet",
+    "is fixed on day zero",
+    "affects only old systems",
+    "is harmless"
+   ],
+   "answer": 0,
+   "explain": "Attackers can exploit it before a fix exists."
+  },
+  {
+   "id": "cybersecurity-025",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Social engineering attacks target:",
+   "options": [
+    "human psychology to manipulate people",
+    "only hardware",
+    "only encryption algorithms",
+    "the power supply"
+   ],
+   "answer": 0,
+   "explain": "Examples include pretexting, baiting, tailgating and phishing."
+  },
+  {
+   "id": "cybersecurity-026",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The OWASP Top 10 is a list of:",
+   "options": [
+    "the most critical web application security risks",
+    "the top 10 programming languages",
+    "the fastest databases",
+    "the best antivirus products"
+   ],
+   "answer": 0,
+   "explain": "It includes broken access control, injection, cryptographic failures and others."
+  },
+  {
+   "id": "cybersecurity-027",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A honeypot is:",
+   "options": [
+    "a decoy system set up to attract and study attackers",
+    "a password manager",
+    "a type of firewall rule",
+    "an encrypted database"
+   ],
+   "answer": 0,
+   "explain": "Any interaction with it is suspicious by definition."
+  },
+  {
+   "id": "cybersecurity-028",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A VPN provides:",
+   "options": [
+    "an encrypted tunnel over a public network",
+    "free internet",
+    "faster CPU performance",
+    "a replacement for antivirus"
+   ],
+   "answer": 0,
+   "explain": "Common protocols are IPsec, SSL/TLS and WireGuard."
+  },
+  {
+   "id": "cybersecurity-029",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "With a Caesar cipher of shift 3, the word BANK is encrypted as:",
+   "options": [
+    "EDQN",
+    "DCPM",
+    "ECQN",
+    "YXKH"
+   ],
+   "answer": 0,
+   "explain": "B -> E, A -> D, N -> Q, K -> N."
+  },
+  {
+   "id": "cybersecurity-030",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "ISO/IEC 27001 is a standard for:",
+   "options": [
+    "Information Security Management Systems (ISMS)",
+    "quality management",
+    "environmental management",
+    "software testing"
+   ],
+   "answer": 0,
+   "explain": "ISO 9001 is quality; ISO 14001 is environmental."
+  },
+  {
+   "id": "cybersecurity-031",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Digital certificates in a PKI are issued by a:",
+   "options": [
+    "Certificate Authority (CA)",
+    "DNS server",
+    "web browser",
+    "firewall"
+   ],
+   "answer": 0,
+   "explain": "The CA signs the certificate binding a public key to an identity (X.509)."
+  },
+  {
+   "id": "cybersecurity-032",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "How many different 4-digit numeric PINs (0000-9999) are possible?",
+   "options": [
+    "10,000",
+    "9,999",
+    "1,000",
+    "6,561"
+   ],
+   "answer": 0,
+   "explain": "10 x 10 x 10 x 10 = 10^4 = 10,000."
+  },
+  {
+   "id": "cybersecurity-033",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Input validation for security must always be done on the:",
+   "options": [
+    "server side",
+    "client side only",
+    "DNS server",
+    "printer"
+   ],
+   "answer": 0,
+   "explain": "Client-side checks can be bypassed; server-side validation is mandatory."
+  },
+  {
+   "id": "cybersecurity-034",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Encrypting data stored on disks and in databases is called:",
+   "options": [
+    "encryption at rest",
+    "encryption in transit",
+    "hashing",
+    "tokenization in transit"
+   ],
+   "answer": 0,
+   "explain": "TLS protects data in transit; disk or database encryption protects data at rest."
+  },
+  {
+   "id": "cybersecurity-035",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "The 3-2-1 backup rule means:",
+   "options": [
+    "3 copies of data, on 2 different media, with 1 copy offsite",
+    "3 backups per day, 2 per week, 1 per month",
+    "3 servers, 2 disks, 1 tape",
+    "3 passwords, 2 users, 1 admin"
+   ],
+   "answer": 0,
+   "explain": "It protects against device failure, site disasters and ransomware."
+  },
+  {
+   "id": "cybersecurity-036",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "Which attack tries every possible key or password until one works?",
+   "options": [
+    "Brute-force attack",
+    "Phishing",
+    "Man-in-the-middle",
+    "Spoofing"
+   ],
+   "answer": 0,
+   "explain": "Long passwords, account lockout and rate limiting defend against it."
+  },
+  {
+   "id": "cybersecurity-037",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A man-in-the-middle (MITM) attack is best prevented by:",
+   "options": [
+    "using TLS with certificate validation",
+    "turning off the firewall",
+    "using shorter keys",
+    "using HTTP instead of HTTPS"
+   ],
+   "answer": 0,
+   "explain": "Certificates let the client verify it is talking to the real server."
+  },
+  {
+   "id": "cybersecurity-038",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "Which secure coding practice prevents an attacker from reading files like ../../etc/passwd via a file-download parameter?",
+   "options": [
+    "Validating and canonicalizing file paths against an allow-list",
+    "Using GET instead of POST",
+    "Increasing the session timeout",
+    "Minifying JavaScript"
+   ],
+   "answer": 0,
+   "explain": "This attack is called path traversal; never pass user input straight into file paths."
+  }
+ ]
+}

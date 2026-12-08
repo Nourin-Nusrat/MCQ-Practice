@@ -1,0 +1,240 @@
+# Database Management Systems
+@section ICT
+
+b | The key chosen to uniquely identify each row of a table is the:
+- Foreign key
++ Primary key
+- Composite attribute
+- Alternate key
+> One candidate key is chosen as the primary key. It must be unique and NOT NULL.
+
+b | A foreign key is an attribute that:
++ refers to the primary key of another (or the same) table
+- uniquely identifies every row of its own table
+- can never contain duplicate values
+- is always an auto-increment number
+> Foreign keys enforce referential integrity between tables.
+
+m | Which normal form removes partial dependencies?
+- 1NF
++ 2NF
+- 3NF
+- BCNF
+> 2NF requires 1NF plus no non-key attribute depending on only part of a composite key.
+
+m | Third Normal Form (3NF) removes:
++ transitive dependencies
+- partial dependencies
+- multivalued dependencies
+- join dependencies
+> In 3NF, non-key attributes must not depend on other non-key attributes.
+
+b | In the ACID properties of a transaction, 'I' stands for:
++ Isolation
+- Integrity
+- Indexing
+- Identity
+> Atomicity, Consistency, Isolation, Durability.
+
+m | Atomicity of a transaction means:
++ either all of its operations happen or none do
+- it runs faster
+- the data is stored permanently
+- other transactions cannot see it
+> If any part fails, the whole transaction is rolled back.
+
+m | GRANT and REVOKE belong to which SQL category?
+- DDL
+- DML
++ DCL
+- TCL
+> DCL (Data Control Language) manages permissions.
+
+m | COMMIT and ROLLBACK belong to which SQL category?
+- DDL
+- DML
+- DCL
++ TCL
+> TCL (Transaction Control Language): COMMIT, ROLLBACK, SAVEPOINT.
+
+m | Which of the following is a DDL command?
+- SELECT
+- INSERT
++ ALTER
+- UPDATE
+> DDL includes CREATE, ALTER, DROP, TRUNCATE, RENAME.
+
+m | Which clause filters groups after GROUP BY?
+- WHERE
++ HAVING
+- ORDER BY
+- DISTINCT
+> WHERE filters rows before grouping; HAVING filters the groups (often with aggregates).
+
+m | SELECT COUNT(*) FROM t; counts:
++ all rows, including rows with NULLs
+- only non-NULL values of the first column
+- only distinct rows
+- only the columns
+> COUNT(column) skips NULLs; COUNT(*) counts every row.
+
+m | Which join returns only the rows that have matching values in both tables?
++ INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL OUTER JOIN
+> Outer joins also keep non-matching rows, filled with NULLs.
+
+m | A LEFT JOIN returns:
++ all rows from the left table and the matching rows from the right table
+- only matching rows
+- all rows from the right table only
+- the Cartesian product
+> Left rows with no match get NULLs in the right table's columns.
+
+c | Table A has 3 rows and table B has 4 rows. How many rows does A CROSS JOIN B return?
+- 7
++ 12
+- 4
+- 3
+> A Cartesian product has 3 x 4 = 12 rows.
+
+m | In SQL LIKE, which wildcard matches any sequence of zero or more characters?
+- _
++ %
+- *
+- ?
+> % matches any sequence; _ matches exactly one character.
+
+m | WHERE name LIKE '_a%' matches names that:
++ have 'a' as the second letter
+- start with 'a'
+- end with 'a'
+- contain 'a' anywhere
+> _ is one character, then 'a', then anything.
+
+m | In an ER diagram, an entity set is drawn as a:
++ rectangle
+- ellipse
+- diamond
+- double line
+> Rectangle = entity, ellipse = attribute, diamond = relationship.
+
+m | In an ER diagram, a weak entity set is drawn as a:
++ double rectangle
+- dashed ellipse
+- double ellipse
+- triangle
+> A weak entity depends on an owner entity. A double ellipse is a multivalued attribute; a dashed ellipse is a derived attribute.
+
+m | The main purpose of an index on a table is to:
++ speed up data retrieval
+- reduce storage space
+- speed up every insert
+- encrypt the data
+> Indexes speed up searches but add overhead on insert and update.
+
+m | A view in SQL is:
++ a virtual table based on the result of a query
+- a physical copy of a table
+- a type of index
+- a stored backup
+> A view stores the query, not the data (unless it is a materialized view).
+
+m | A trigger in a database is:
++ a procedure that runs automatically when a specified event occurs
+- a manually run backup job
+- a type of primary key
+- a user account
+> Triggers fire on INSERT, UPDATE or DELETE events.
+
+c | The Two-Phase Locking (2PL) protocol guarantees:
++ conflict serializability
+- freedom from deadlock
+- no cascading rollbacks in all cases
+- no locking overhead
+> Basic 2PL ensures serializability but deadlocks can still occur.
+
+b | Which of the following is a NoSQL database?
+- MySQL
+- Oracle
++ MongoDB
+- PostgreSQL
+> MongoDB is a document store. The others are relational databases.
+
+m | In relational algebra, the operation that selects rows satisfying a condition is:
++ Selection (sigma)
+- Projection (pi)
+- Union
+- Rename (rho)
+> Selection picks rows; projection picks columns.
+
+m | The relational algebra Projection (pi) operation selects:
++ columns (attributes)
+- rows (tuples)
+- tables
+- indexes
+> pi(name, salary)(Employee) returns only those columns.
+
+c | Relation R(A, B, C) has the functional dependencies A -> B and B -> C, and A is the key. R is in:
+- 1NF only
++ 2NF but not 3NF
+- 3NF
+- BCNF
+> The key is a single attribute, so there are no partial dependencies (2NF). A -> B -> C is a transitive dependency, so R is not in 3NF.
+
+m | A data dictionary contains:
++ metadata (data about data)
+- only user passwords
+- backup copies of tables
+- application source code
+> It stores table definitions, column types, constraints and so on.
+
+m | Which keyword removes duplicate rows from a SELECT result?
++ DISTINCT
+- UNIQUE
+- DIFFERENT
+- GROUP
+> SELECT DISTINCT dept FROM emp;
+
+c | What does this query return?  SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp);
++ The second-highest salary
+- The highest salary
+- The lowest salary
+- All salaries except the highest
+> It takes the maximum among all salaries below the overall maximum.
+
+m | Which command removes all rows but keeps the table structure, and cannot use a WHERE clause?
++ TRUNCATE
+- DELETE
+- DROP
+- REMOVE
+> TRUNCATE is DDL and fast. DELETE is DML and can filter with WHERE. DROP removes the table itself.
+
+m | A data warehouse is mainly designed for:
++ OLAP (analytical queries and reporting)
+- OLTP (day-to-day transactions)
+- real-time device control
+- email storage
+> Warehouses hold historical, integrated data for analysis.
+
+m | Which constraint ensures a column cannot have NULL values?
++ NOT NULL
+- UNIQUE
+- CHECK
+- DEFAULT
+> UNIQUE allows NULL in most DBMSs; NOT NULL forbids it.
+
+c | A relation is in BCNF if, for every non-trivial functional dependency X -> Y:
++ X is a superkey
+- Y is a prime attribute
+- X is a non-key attribute
+- Y is a foreign key
+> BCNF is stricter than 3NF: every determinant must be a superkey.
+
+m | The person responsible for the overall control of a database system is the:
++ Database Administrator (DBA)
+- System Analyst
+- End user
+- Network Engineer
+> The DBA manages schema, security, backup, recovery and performance.

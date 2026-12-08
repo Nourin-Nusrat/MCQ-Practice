@@ -1,0 +1,485 @@
+{
+ "id": "topic-data-structures",
+ "title": "[ICT] Data Structures & Algorithms (34 Q)",
+ "version": 1,
+ "durationMin": 34,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "data-structures-001",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Which data structure follows the LIFO (Last In, First Out) principle?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Linked list",
+    "Binary tree"
+   ],
+   "answer": 1,
+   "explain": "A stack adds and removes at the same end (top), so the last item pushed is the first popped."
+  },
+  {
+   "id": "data-structures-002",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "A queue works on which principle?",
+   "options": [
+    "FIFO",
+    "LIFO",
+    "FILO",
+    "Random access"
+   ],
+   "answer": 0,
+   "explain": "In a queue, insertion happens at the rear and deletion at the front: First In, First Out."
+  },
+  {
+   "id": "data-structures-003",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Worst-case time complexity of binary search on n sorted elements is:",
+   "options": [
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(1)"
+   ],
+   "answer": 1,
+   "explain": "Each comparison halves the search space, so at most about log2 n steps."
+  },
+  {
+   "id": "data-structures-004",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Worst-case time complexity of Quick Sort is:",
+   "options": [
+    "O(n log n)",
+    "O(n^2)",
+    "O(n)",
+    "O(log n)"
+   ],
+   "answer": 1,
+   "explain": "When the pivot is always the smallest or largest element (e.g. already sorted input with first-element pivot), partitions are unbalanced: O(n^2)."
+  },
+  {
+   "id": "data-structures-005",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which sorting algorithm guarantees O(n log n) time even in the worst case?",
+   "options": [
+    "Quick Sort",
+    "Bubble Sort",
+    "Merge Sort",
+    "Insertion Sort"
+   ],
+   "answer": 2,
+   "explain": "Merge Sort always splits in half and merges in linear time: O(n log n) in best, average and worst case. (Heap Sort also does.)"
+  },
+  {
+   "id": "data-structures-006",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Converting an infix expression to postfix is usually done using a:",
+   "options": [
+    "Queue",
+    "Stack",
+    "Heap",
+    "Graph"
+   ],
+   "answer": 1,
+   "explain": "Operators are pushed/popped on a stack according to precedence (Shunting-yard algorithm)."
+  },
+  {
+   "id": "data-structures-007",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "The postfix form of A + B * C is:",
+   "options": [
+    "AB+C*",
+    "ABC*+",
+    "A+BC*",
+    "ABC+*"
+   ],
+   "answer": 1,
+   "explain": "* has higher precedence, so B*C becomes BC*, then A is added: A BC* + = ABC*+."
+  },
+  {
+   "id": "data-structures-008",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Evaluate the postfix expression: 2 3 4 * +",
+   "options": [
+    "20",
+    "14",
+    "24",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Push 2, 3, 4. '*' gives 3*4 = 12. '+' gives 2 + 12 = 14."
+  },
+  {
+   "id": "data-structures-009",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Maximum number of nodes in a binary tree of height h (root is at height 0) is:",
+   "options": [
+    "2^h",
+    "2^(h+1) - 1",
+    "2^h - 1",
+    "h^2"
+   ],
+   "answer": 1,
+   "explain": "Levels 0..h hold 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1 nodes."
+  },
+  {
+   "id": "data-structures-010",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Inorder traversal of a Binary Search Tree gives the keys in:",
+   "options": [
+    "ascending (sorted) order",
+    "descending order",
+    "level order",
+    "random order"
+   ],
+   "answer": 0,
+   "explain": "Inorder visits Left, Root, Right. In a BST, left < root < right, so the output is sorted."
+  },
+  {
+   "id": "data-structures-011",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "A tree has root A; A's left child is B and right child is C; B's left child is D and right child is E. What is the preorder traversal?",
+   "options": [
+    "A B D E C",
+    "D B E A C",
+    "D E B C A",
+    "A B C D E"
+   ],
+   "answer": 0,
+   "explain": "Preorder = Root, Left, Right: A, then subtree B (B D E), then C."
+  },
+  {
+   "id": "data-structures-012",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Inorder of a binary tree is D B E A C and preorder is A B D E C. The postorder is:",
+   "options": [
+    "D E B C A",
+    "D B E C A",
+    "E D B C A",
+    "A C B E D"
+   ],
+   "answer": 0,
+   "explain": "Preorder gives root A. Inorder splits left {D,B,E} and right {C}. Left root is B with D left and E right. Postorder: D E B C A."
+  },
+  {
+   "id": "data-structures-013",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Breadth First Search (BFS) of a graph uses which data structure?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Heap",
+    "Hash table"
+   ],
+   "answer": 0,
+   "explain": "BFS visits level by level, keeping the frontier in a FIFO queue. DFS uses a stack (or recursion)."
+  },
+  {
+   "id": "data-structures-014",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Depth First Search (DFS) is naturally implemented using a:",
+   "options": [
+    "Queue",
+    "Stack",
+    "Priority queue",
+    "Circular queue"
+   ],
+   "answer": 1,
+   "explain": "DFS goes deep first; recursion uses the call stack, or an explicit stack is used."
+  },
+  {
+   "id": "data-structures-015",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "A tree with n nodes has how many edges?",
+   "options": [
+    "n",
+    "n - 1",
+    "n + 1",
+    "2n"
+   ],
+   "answer": 1,
+   "explain": "Every node except the root has exactly one parent edge, so n - 1 edges."
+  },
+  {
+   "id": "data-structures-016",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "A complete undirected graph with n vertices has how many edges?",
+   "options": [
+    "n^2",
+    "n(n-1)/2",
+    "n - 1",
+    "2n"
+   ],
+   "answer": 1,
+   "explain": "Every pair of vertices is connected: C(n,2) = n(n-1)/2."
+  },
+  {
+   "id": "data-structures-017",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Dijkstra's algorithm is used to find:",
+   "options": [
+    "a minimum spanning tree",
+    "single-source shortest paths",
+    "a topological order",
+    "maximum flow"
+   ],
+   "answer": 1,
+   "explain": "Dijkstra finds shortest paths from one source when edge weights are non-negative."
+  },
+  {
+   "id": "data-structures-018",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Prim's and Kruskal's algorithms are used to find:",
+   "options": [
+    "a Minimum Spanning Tree",
+    "the shortest path",
+    "strongly connected components",
+    "a topological sort"
+   ],
+   "answer": 0,
+   "explain": "Both are greedy algorithms that build a minimum-cost spanning tree."
+  },
+  {
+   "id": "data-structures-019",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Merge Sort is based on which algorithm design technique?",
+   "options": [
+    "Greedy",
+    "Divide and conquer",
+    "Dynamic programming",
+    "Backtracking"
+   ],
+   "answer": 1,
+   "explain": "Divide the array into halves, sort each recursively, then merge."
+  },
+  {
+   "id": "data-structures-020",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which problem is classically solved using Dynamic Programming?",
+   "options": [
+    "0/1 Knapsack",
+    "Binary search",
+    "Breadth First Search",
+    "Fractional Knapsack"
+   ],
+   "answer": 0,
+   "explain": "0/1 Knapsack has overlapping subproblems and optimal substructure. Fractional knapsack is solved greedily."
+  },
+  {
+   "id": "data-structures-021",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Average-case time to search in a well-designed hash table is:",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "answer": 0,
+   "explain": "A good hash function spreads keys evenly, giving constant average lookup time."
+  },
+  {
+   "id": "data-structures-022",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which of the following is a hash collision resolution technique?",
+   "options": [
+    "Linear probing",
+    "Binary search",
+    "Heapify",
+    "Path compression"
+   ],
+   "answer": 0,
+   "explain": "Open addressing (linear/quadratic probing, double hashing) and chaining resolve collisions."
+  },
+  {
+   "id": "data-structures-023",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "In a max-heap, the largest element is always at the:",
+   "options": [
+    "last leaf",
+    "root",
+    "leftmost leaf",
+    "middle of the array"
+   ],
+   "answer": 1,
+   "explain": "Every parent is >= its children, so the maximum is at the root."
+  },
+  {
+   "id": "data-structures-024",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "In an array-based heap with 0-based indexing, the children of the node at index i are at:",
+   "options": [
+    "2i and 2i + 1",
+    "2i + 1 and 2i + 2",
+    "i + 1 and i + 2",
+    "i/2 and i/2 + 1"
+   ],
+   "answer": 1,
+   "explain": "With 0-based indexing, left = 2i+1 and right = 2i+2 (with 1-based indexing it is 2i and 2i+1)."
+  },
+  {
+   "id": "data-structures-025",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Time to insert a node at the beginning of a singly linked list is:",
+   "options": [
+    "O(1)",
+    "O(n)",
+    "O(log n)",
+    "O(n^2)"
+   ],
+   "answer": 0,
+   "explain": "Create the node, point it to the old head, update head. No traversal needed."
+  },
+  {
+   "id": "data-structures-026",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Accessing the k-th element takes ____ in an array and ____ in a singly linked list.",
+   "options": [
+    "O(1), O(n)",
+    "O(n), O(1)",
+    "O(1), O(1)",
+    "O(log n), O(n)"
+   ],
+   "answer": 0,
+   "explain": "Arrays support direct indexing; a linked list must be traversed from the head."
+  },
+  {
+   "id": "data-structures-027",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Minimum number of comparisons needed to find the maximum of n elements is:",
+   "options": [
+    "n",
+    "n - 1",
+    "log2 n",
+    "n/2"
+   ],
+   "answer": 1,
+   "explain": "Each comparison eliminates one candidate; n - 1 eliminations leave the maximum."
+  },
+  {
+   "id": "data-structures-028",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "The recurrence T(n) = 2T(n/2) + n solves to:",
+   "options": [
+    "O(n)",
+    "O(n log n)",
+    "O(n^2)",
+    "O(log n)"
+   ],
+   "answer": 1,
+   "explain": "Master theorem case 2 (a = 2, b = 2, f(n) = n = n^log_b a): Theta(n log n). This is Merge Sort."
+  },
+  {
+   "id": "data-structures-029",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Average number of comparisons in a successful linear search of n elements is:",
+   "options": [
+    "n",
+    "(n + 1)/2",
+    "log2 n",
+    "n^2"
+   ],
+   "answer": 1,
+   "explain": "If the key is equally likely at any position, the expected position is (1 + 2 + ... + n)/n = (n+1)/2."
+  },
+  {
+   "id": "data-structures-030",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which of these sorting algorithms is stable?",
+   "options": [
+    "Quick Sort",
+    "Heap Sort",
+    "Merge Sort",
+    "Selection Sort"
+   ],
+   "answer": 2,
+   "explain": "Merge Sort keeps equal elements in their original order. Standard Quick, Heap and Selection Sort are not stable."
+  },
+  {
+   "id": "data-structures-031",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "In an AVL tree, the allowed balance factor of every node is:",
+   "options": [
+    "-1, 0 or +1",
+    "0 only",
+    "-2 to +2",
+    "0 or 1"
+   ],
+   "answer": 0,
+   "explain": "AVL trees rotate whenever the height difference of left and right subtrees exceeds 1."
+  },
+  {
+   "id": "data-structures-032",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "How many different binary trees can be formed with 3 unlabeled nodes?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "The count is the Catalan number C3 = (1/4)*C(6,3) = 5."
+  },
+  {
+   "id": "data-structures-033",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which data structure is used for implementing a priority queue efficiently?",
+   "options": [
+    "Stack",
+    "Binary heap",
+    "Singly linked list",
+    "Array without ordering"
+   ],
+   "answer": 1,
+   "explain": "A binary heap gives O(log n) insert and delete-max/min."
+  },
+  {
+   "id": "data-structures-034",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Time complexity of Bubble Sort in the worst case is:",
+   "options": [
+    "O(n)",
+    "O(n log n)",
+    "O(n^2)",
+    "O(log n)"
+   ],
+   "answer": 2,
+   "explain": "Bubble Sort makes up to n-1 passes, each with up to n-1 comparisons."
+  }
+ ]
+}

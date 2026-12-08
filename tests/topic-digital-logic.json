@@ -1,0 +1,443 @@
+{
+ "id": "topic-digital-logic",
+ "title": "[ICT] Digital Logic & Number Systems (31 Q)",
+ "version": 1,
+ "durationMin": 31,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "digital-logic-001",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "(1011) in binary equals what in decimal?",
+   "options": [
+    "9",
+    "11",
+    "13",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "8 + 0 + 2 + 1 = 11."
+  },
+  {
+   "id": "digital-logic-002",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Decimal 25 in binary is:",
+   "options": [
+    "11011",
+    "11001",
+    "10101",
+    "11100"
+   ],
+   "answer": 1,
+   "explain": "25 = 16 + 8 + 1 = 11001."
+  },
+  {
+   "id": "digital-logic-003",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Hexadecimal 2F equals what in decimal?",
+   "options": [
+    "45",
+    "47",
+    "31",
+    "79"
+   ],
+   "answer": 1,
+   "explain": "2 x 16 + 15 = 47."
+  },
+  {
+   "id": "digital-logic-004",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Octal 157 equals what in decimal?",
+   "options": [
+    "111",
+    "107",
+    "117",
+    "127"
+   ],
+   "answer": 0,
+   "explain": "1 x 64 + 5 x 8 + 7 = 64 + 40 + 7 = 111."
+  },
+  {
+   "id": "digital-logic-005",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The 2's complement of the 4-bit binary number 0101 is:",
+   "options": [
+    "1010",
+    "1011",
+    "1101",
+    "0110"
+   ],
+   "answer": 1,
+   "explain": "Invert the bits (1010), then add 1: 1011."
+  },
+  {
+   "id": "digital-logic-006",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Range of an 8-bit signed integer in 2's complement form is:",
+   "options": [
+    "-127 to +127",
+    "-128 to +127",
+    "0 to 255",
+    "-128 to +128"
+   ],
+   "answer": 1,
+   "explain": "n-bit 2's complement covers -2^(n-1) to 2^(n-1) - 1, i.e. -128 to 127."
+  },
+  {
+   "id": "digital-logic-007",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Which gates are called universal gates?",
+   "options": [
+    "NAND and NOR",
+    "AND and OR",
+    "XOR and XNOR",
+    "NOT and AND"
+   ],
+   "answer": 0,
+   "explain": "Any Boolean function can be built using only NAND gates, or only NOR gates."
+  },
+  {
+   "id": "digital-logic-008",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Which gate gives output 1 only when all its inputs are 1?",
+   "options": [
+    "AND",
+    "OR",
+    "NAND",
+    "XOR"
+   ],
+   "answer": 0,
+   "explain": "AND is true only if every input is true."
+  },
+  {
+   "id": "digital-logic-009",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "A XOR A equals:",
+   "options": [
+    "0",
+    "1",
+    "A",
+    "A'"
+   ],
+   "answer": 0,
+   "explain": "XOR gives 1 only when inputs differ. Identical inputs give 0."
+  },
+  {
+   "id": "digital-logic-010",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The Boolean expression A + AB simplifies to:",
+   "options": [
+    "AB",
+    "A",
+    "B",
+    "A + B"
+   ],
+   "answer": 1,
+   "explain": "Absorption law: A + AB = A(1 + B) = A."
+  },
+  {
+   "id": "digital-logic-011",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The Boolean expression A + A'B simplifies to:",
+   "options": [
+    "A + B",
+    "AB",
+    "A",
+    "A'B"
+   ],
+   "answer": 0,
+   "explain": "A + A'B = (A + A')(A + B) = A + B."
+  },
+  {
+   "id": "digital-logic-012",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "By De Morgan's theorem, (A . B)' equals:",
+   "options": [
+    "A' + B'",
+    "A' . B'",
+    "A + B",
+    "A . B'"
+   ],
+   "answer": 0,
+   "explain": "The complement of a product is the sum of the complements."
+  },
+  {
+   "id": "digital-logic-013",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Minimum number of 2-input NAND gates needed to build an XOR gate is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "The standard NAND-only XOR uses 4 NAND gates."
+  },
+  {
+   "id": "digital-logic-014",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "In a half adder, Sum and Carry are given by:",
+   "options": [
+    "Sum = A XOR B, Carry = A AND B",
+    "Sum = A OR B, Carry = A AND B",
+    "Sum = A AND B, Carry = A XOR B",
+    "Sum = A XNOR B, Carry = A OR B"
+   ],
+   "answer": 0,
+   "explain": "1 + 1 = 10 in binary: Sum 0 (XOR), Carry 1 (AND)."
+  },
+  {
+   "id": "digital-logic-015",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "A full adder can be built using:",
+   "options": [
+    "two half adders and one OR gate",
+    "two half adders and one AND gate",
+    "one half adder and one XOR gate",
+    "three half adders"
+   ],
+   "answer": 0,
+   "explain": "The OR gate combines the carries of the two half adders."
+  },
+  {
+   "id": "digital-logic-016",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Which flip-flop toggles its output when both inputs are 1?",
+   "options": [
+    "SR flip-flop",
+    "D flip-flop",
+    "JK flip-flop",
+    "SR latch"
+   ],
+   "answer": 2,
+   "explain": "JK with J = K = 1 toggles. In SR, S = R = 1 is the invalid state."
+  },
+  {
+   "id": "digital-logic-017",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "How many select lines does an 8-to-1 multiplexer need?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "2^3 = 8 inputs, so 3 select lines."
+  },
+  {
+   "id": "digital-logic-018",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "A decoder with n input lines has how many output lines?",
+   "options": [
+    "n",
+    "2n",
+    "2^n",
+    "n^2"
+   ],
+   "answer": 2,
+   "explain": "Each input combination activates exactly one output, so 2^n outputs."
+  },
+  {
+   "id": "digital-logic-019",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "One nibble equals how many bits?",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "A nibble is half a byte, i.e. 4 bits."
+  },
+  {
+   "id": "digital-logic-020",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The Gray code of binary 011 is:",
+   "options": [
+    "011",
+    "010",
+    "001",
+    "110"
+   ],
+   "answer": 1,
+   "explain": "Gray: keep the MSB, then XOR adjacent bits: 0, 0 XOR 1 = 1, 1 XOR 1 = 0 gives 010."
+  },
+  {
+   "id": "digital-logic-021",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Decimal 59 in BCD (8421) is:",
+   "options": [
+    "0101 1001",
+    "0011 1011",
+    "0101 1000",
+    "0111 011"
+   ],
+   "answer": 0,
+   "explain": "Each decimal digit gets 4 bits: 5 = 0101, 9 = 1001."
+  },
+  {
+   "id": "digital-logic-022",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "How many minterms are there for a Boolean function of 4 variables?",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "2^4 = 16 input combinations, one minterm each."
+  },
+  {
+   "id": "digital-logic-023",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "In a 4-variable K-map, grouping 4 adjacent 1s eliminates how many variables?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "A group of 2^k cells eliminates k variables. 4 = 2^2, so 2 variables."
+  },
+  {
+   "id": "digital-logic-024",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Which of the following is a sequential circuit?",
+   "options": [
+    "Multiplexer",
+    "Decoder",
+    "Counter",
+    "Full adder"
+   ],
+   "answer": 2,
+   "explain": "Sequential circuits have memory (flip-flops). Counters are sequential; the others are combinational."
+  },
+  {
+   "id": "digital-logic-025",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Minimum number of flip-flops needed for a mod-10 (decade) counter is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "2^3 = 8 < 10 <= 16 = 2^4, so 4 flip-flops."
+  },
+  {
+   "id": "digital-logic-026",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "Decimal 0.5 in binary is:",
+   "options": [
+    "0.1",
+    "0.01",
+    "0.11",
+    "0.101"
+   ],
+   "answer": 0,
+   "explain": "0.5 = 1 x 2^-1, so 0.1 in binary."
+  },
+  {
+   "id": "digital-logic-027",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "Hexadecimal A + 6 = ? (answer in hexadecimal)",
+   "options": [
+    "10",
+    "16",
+    "F",
+    "1A"
+   ],
+   "answer": 0,
+   "explain": "A = 10, so 10 + 6 = 16 decimal = 10 in hexadecimal."
+  },
+  {
+   "id": "digital-logic-028",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "The base (radix) of the hexadecimal number system is:",
+   "options": [
+    "8",
+    "16",
+    "2",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Hex uses 16 symbols: 0-9 and A-F."
+  },
+  {
+   "id": "digital-logic-029",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "The 8-bit 2's complement representation of -5 is:",
+   "options": [
+    "11111011",
+    "10000101",
+    "11111010",
+    "00000101"
+   ],
+   "answer": 0,
+   "explain": "+5 = 00000101; invert to 11111010; add 1 to get 11111011."
+  },
+  {
+   "id": "digital-logic-030",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "The output of a NOR gate is 1 when:",
+   "options": [
+    "all inputs are 0",
+    "all inputs are 1",
+    "any input is 1",
+    "inputs are different"
+   ],
+   "answer": 0,
+   "explain": "NOR = NOT OR. OR is 0 only when all inputs are 0, so NOR is 1 then."
+  },
+  {
+   "id": "digital-logic-031",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "A 2-input XNOR gate gives output 1 when:",
+   "options": [
+    "both inputs are equal",
+    "both inputs are different",
+    "only one input is 1",
+    "both inputs are 1 only"
+   ],
+   "answer": 0,
+   "explain": "XNOR is the equality detector: 00 gives 1 and 11 gives 1."
+  }
+ ]
+}

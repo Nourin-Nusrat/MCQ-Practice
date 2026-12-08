@@ -1,0 +1,198 @@
+# Operating Systems
+@section ICT
+
+b | A program in execution is called a:
++ Process
+- Thread
+- File
+- Kernel
+> A process has its own address space, registers and state.
+
+m | A thread is often called a:
++ lightweight process
+- heavyweight process
+- system call
+- interrupt
+> Threads of one process share code, data and files but have their own stack and registers.
+
+m | Which of the following is NOT one of the four necessary conditions for deadlock?
+- Mutual exclusion
+- Hold and wait
+- No preemption
++ Starvation
+> The four Coffman conditions are mutual exclusion, hold and wait, no preemption and circular wait.
+
+m | The Banker's algorithm is used for:
++ deadlock avoidance
+- deadlock detection only
+- page replacement
+- disk scheduling
+> It grants a request only if the system stays in a safe state.
+
+m | Round Robin scheduling uses a fixed:
++ time quantum (time slice)
+- priority number
+- burst estimate
+- arrival order only
+> Each process runs for at most one quantum, then goes to the back of the ready queue.
+
+c | Processes P1 (burst 24), P2 (burst 3) and P3 (burst 3) all arrive at time 0 in that order. What is the average waiting time under FCFS?
+- 3
++ 17
+- 13
+- 27
+> Waiting times are 0, 24 and 27. (0 + 24 + 27)/3 = 17.
+
+c | For the same processes (P1 = 24, P2 = 3, P3 = 3, all at time 0), what is the average waiting time under non-preemptive SJF?
++ 3
+- 17
+- 9
+- 6
+> Order P2, P3, P1. Waiting times are 0, 3 and 6. Average = 3.
+
+m | Belady's anomaly can occur with which page replacement algorithm?
++ FIFO
+- LRU
+- Optimal
+- LFU with aging
+> With FIFO, adding more frames can sometimes increase page faults.
+
+m | Which page replacement algorithm gives the minimum page faults but cannot be implemented in practice?
++ Optimal (OPT)
+- FIFO
+- LRU
+- Clock
+> OPT replaces the page not needed for the longest time in the future, which requires knowing the future.
+
+m | Thrashing occurs when:
++ the system spends more time paging than executing processes
+- the CPU overheats
+- the disk is full
+- too few processes are running
+> Too little memory per process causes constant page faults.
+
+m | Virtual memory is commonly implemented using:
++ demand paging
+- spooling
+- buffering only
+- direct memory access
+> Pages are loaded only when referenced.
+
+m | Paging suffers from which type of fragmentation?
++ Internal fragmentation
+- External fragmentation
+- Both, equally
+- Neither
+> The last page of a process may be partly empty. Segmentation suffers from external fragmentation.
+
+m | A semaphore is mainly used for:
++ process synchronization
+- memory allocation
+- disk formatting
+- file compression
+> wait (P) and signal (V) operations control access to shared resources.
+
+m | Which of the following is NOT a requirement of a critical-section solution?
+- Mutual exclusion
+- Progress
+- Bounded waiting
++ Preemption
+> A valid solution needs mutual exclusion, progress and bounded waiting.
+
+m | A context switch means:
++ saving the state of one process and loading the state of another
+- switching from user to admin account
+- changing the OS
+- rebooting the computer
+> It is pure overhead; no useful work is done during the switch.
+
+m | When an I/O operation completes, a blocked (waiting) process moves to the:
++ Ready state
+- Running state
+- Terminated state
+- New state
+> It must wait in the ready queue for the scheduler to give it the CPU.
+
+m | A zombie process is a process that:
++ has finished executing but still has an entry in the process table
+- is running in an infinite loop
+- has no parent and is still running
+- is waiting for I/O
+> Its parent has not yet read its exit status with wait().
+
+m | The TLB (Translation Lookaside Buffer) is a:
++ cache of recent page table entries
+- type of hard disk
+- CPU register for the stack
+- network buffer
+> A TLB hit avoids an extra memory access for the page table.
+
+m | Spooling is commonly used for:
++ printers
+- CPU registers
+- the ALU
+- the cache
+> Jobs are queued on disk and sent to the slow printer one at a time.
+
+m | The key requirement of a real-time operating system is:
++ guaranteed response within strict deadlines
+- best graphics
+- maximum throughput
+- multi-user support
+> Hard real-time systems (e.g. avionics) must never miss deadlines.
+
+c | A system uses 32-bit logical addresses and 4 KB pages. How many bits are used for the page offset?
+- 10
++ 12
+- 20
+- 32
+> 4 KB = 2^12 bytes, so 12 offset bits. The remaining 20 bits give the page number.
+
+m | In Unix/Linux, the fork() system call:
++ creates a new child process
+- terminates a process
+- loads a new program into the current process
+- allocates memory
+> fork() returns 0 in the child and the child's PID in the parent. exec() loads a new program.
+
+c | In Linux, chmod 755 file gives which permissions?
++ owner rwx, group r-x, others r-x
+- owner rw-, group r--, others r--
+- owner rwx, group rwx, others r-x
+- owner r-x, group rwx, others rwx
+> 7 = 4+2+1 = rwx, 5 = 4+1 = r-x.
+
+b | Which Linux command shows the current working directory?
+- ls
++ pwd
+- cd
+- dir -p
+> pwd = print working directory.
+
+m | The core part of an operating system that stays in memory and manages resources is the:
++ Kernel
+- Shell
+- Compiler
+- BIOS
+> The shell is the user interface; the kernel manages CPU, memory and devices.
+
+m | Which scheduling algorithm can cause starvation of long processes?
++ Shortest Job First (SJF)
+- First Come First Served
+- Round Robin
+- None of these
+> Short jobs keep jumping ahead. Aging solves starvation.
+
+c | Using FIFO page replacement with 3 frames (initially empty), how many page faults occur for the reference string 1 2 3 4 1 2 5 1 2 3 4 5?
++ 9
+- 10
+- 8
+- 12
+> FIFO with 3 frames on this classic string gives 9 faults; with 4 frames it gives 10 (Belady's anomaly).
+
+m | Which of these is an example of a multi-user, multitasking operating system?
++ Linux
+- MS-DOS
+- CP/M
+- BIOS
+> MS-DOS is single-user, single-tasking.

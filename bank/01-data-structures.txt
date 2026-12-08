@@ -1,0 +1,240 @@
+# Data Structures & Algorithms
+@section ICT
+
+b | Which data structure follows the LIFO (Last In, First Out) principle?
+- Queue
++ Stack
+- Linked list
+- Binary tree
+> A stack adds and removes at the same end (top), so the last item pushed is the first popped.
+
+b | A queue works on which principle?
++ FIFO
+- LIFO
+- FILO
+- Random access
+> In a queue, insertion happens at the rear and deletion at the front: First In, First Out.
+
+b | Worst-case time complexity of binary search on n sorted elements is:
+- O(n)
++ O(log n)
+- O(n log n)
+- O(1)
+> Each comparison halves the search space, so at most about log2 n steps.
+
+m | Worst-case time complexity of Quick Sort is:
+- O(n log n)
++ O(n^2)
+- O(n)
+- O(log n)
+> When the pivot is always the smallest or largest element (e.g. already sorted input with first-element pivot), partitions are unbalanced: O(n^2).
+
+m | Which sorting algorithm guarantees O(n log n) time even in the worst case?
+- Quick Sort
+- Bubble Sort
++ Merge Sort
+- Insertion Sort
+> Merge Sort always splits in half and merges in linear time: O(n log n) in best, average and worst case. (Heap Sort also does.)
+
+b | Converting an infix expression to postfix is usually done using a:
+- Queue
++ Stack
+- Heap
+- Graph
+> Operators are pushed/popped on a stack according to precedence (Shunting-yard algorithm).
+
+m | The postfix form of A + B * C is:
+- AB+C*
++ ABC*+
+- A+BC*
+- ABC+*
+> * has higher precedence, so B*C becomes BC*, then A is added: A BC* + = ABC*+.
+
+m | Evaluate the postfix expression: 2 3 4 * +
+- 20
++ 14
+- 24
+- 10
+> Push 2, 3, 4. '*' gives 3*4 = 12. '+' gives 2 + 12 = 14.
+
+m | Maximum number of nodes in a binary tree of height h (root is at height 0) is:
+- 2^h
++ 2^(h+1) - 1
+- 2^h - 1
+- h^2
+> Levels 0..h hold 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1 nodes.
+
+m | Inorder traversal of a Binary Search Tree gives the keys in:
++ ascending (sorted) order
+- descending order
+- level order
+- random order
+> Inorder visits Left, Root, Right. In a BST, left < root < right, so the output is sorted.
+
+m | A tree has root A; A's left child is B and right child is C; B's left child is D and right child is E. What is the preorder traversal?
++ A B D E C
+- D B E A C
+- D E B C A
+- A B C D E
+> Preorder = Root, Left, Right: A, then subtree B (B D E), then C.
+
+c | Inorder of a binary tree is D B E A C and preorder is A B D E C. The postorder is:
++ D E B C A
+- D B E C A
+- E D B C A
+- A C B E D
+> Preorder gives root A. Inorder splits left {D,B,E} and right {C}. Left root is B with D left and E right. Postorder: D E B C A.
+
+b | Breadth First Search (BFS) of a graph uses which data structure?
++ Queue
+- Stack
+- Heap
+- Hash table
+> BFS visits level by level, keeping the frontier in a FIFO queue. DFS uses a stack (or recursion).
+
+b | Depth First Search (DFS) is naturally implemented using a:
+- Queue
++ Stack
+- Priority queue
+- Circular queue
+> DFS goes deep first; recursion uses the call stack, or an explicit stack is used.
+
+m | A tree with n nodes has how many edges?
+- n
++ n - 1
+- n + 1
+- 2n
+> Every node except the root has exactly one parent edge, so n - 1 edges.
+
+m | A complete undirected graph with n vertices has how many edges?
+- n^2
++ n(n-1)/2
+- n - 1
+- 2n
+> Every pair of vertices is connected: C(n,2) = n(n-1)/2.
+
+m | Dijkstra's algorithm is used to find:
+- a minimum spanning tree
++ single-source shortest paths
+- a topological order
+- maximum flow
+> Dijkstra finds shortest paths from one source when edge weights are non-negative.
+
+m | Prim's and Kruskal's algorithms are used to find:
++ a Minimum Spanning Tree
+- the shortest path
+- strongly connected components
+- a topological sort
+> Both are greedy algorithms that build a minimum-cost spanning tree.
+
+m | Merge Sort is based on which algorithm design technique?
+- Greedy
++ Divide and conquer
+- Dynamic programming
+- Backtracking
+> Divide the array into halves, sort each recursively, then merge.
+
+m | Which problem is classically solved using Dynamic Programming?
++ 0/1 Knapsack
+- Binary search
+- Breadth First Search
+- Fractional Knapsack
+> 0/1 Knapsack has overlapping subproblems and optimal substructure. Fractional knapsack is solved greedily.
+
+b | Average-case time to search in a well-designed hash table is:
++ O(1)
+- O(log n)
+- O(n)
+- O(n log n)
+> A good hash function spreads keys evenly, giving constant average lookup time.
+
+m | Which of the following is a hash collision resolution technique?
++ Linear probing
+- Binary search
+- Heapify
+- Path compression
+> Open addressing (linear/quadratic probing, double hashing) and chaining resolve collisions.
+
+m | In a max-heap, the largest element is always at the:
+- last leaf
++ root
+- leftmost leaf
+- middle of the array
+> Every parent is >= its children, so the maximum is at the root.
+
+m | In an array-based heap with 0-based indexing, the children of the node at index i are at:
+- 2i and 2i + 1
++ 2i + 1 and 2i + 2
+- i + 1 and i + 2
+- i/2 and i/2 + 1
+> With 0-based indexing, left = 2i+1 and right = 2i+2 (with 1-based indexing it is 2i and 2i+1).
+
+m | Time to insert a node at the beginning of a singly linked list is:
++ O(1)
+- O(n)
+- O(log n)
+- O(n^2)
+> Create the node, point it to the old head, update head. No traversal needed.
+
+m | Accessing the k-th element takes ____ in an array and ____ in a singly linked list.
++ O(1), O(n)
+- O(n), O(1)
+- O(1), O(1)
+- O(log n), O(n)
+> Arrays support direct indexing; a linked list must be traversed from the head.
+
+c | Minimum number of comparisons needed to find the maximum of n elements is:
+- n
++ n - 1
+- log2 n
+- n/2
+> Each comparison eliminates one candidate; n - 1 eliminations leave the maximum.
+
+c | The recurrence T(n) = 2T(n/2) + n solves to:
+- O(n)
++ O(n log n)
+- O(n^2)
+- O(log n)
+> Master theorem case 2 (a = 2, b = 2, f(n) = n = n^log_b a): Theta(n log n). This is Merge Sort.
+
+c | Average number of comparisons in a successful linear search of n elements is:
+- n
++ (n + 1)/2
+- log2 n
+- n^2
+> If the key is equally likely at any position, the expected position is (1 + 2 + ... + n)/n = (n+1)/2.
+
+m | Which of these sorting algorithms is stable?
+- Quick Sort
+- Heap Sort
++ Merge Sort
+- Selection Sort
+> Merge Sort keeps equal elements in their original order. Standard Quick, Heap and Selection Sort are not stable.
+
+m | In an AVL tree, the allowed balance factor of every node is:
++ -1, 0 or +1
+- 0 only
+- -2 to +2
+- 0 or 1
+> AVL trees rotate whenever the height difference of left and right subtrees exceeds 1.
+
+c | How many different binary trees can be formed with 3 unlabeled nodes?
+- 3
++ 5
+- 6
+- 4
+> The count is the Catalan number C3 = (1/4)*C(6,3) = 5.
+
+m | Which data structure is used for implementing a priority queue efficiently?
+- Stack
++ Binary heap
+- Singly linked list
+- Array without ordering
+> A binary heap gives O(log n) insert and delete-max/min.
+
+m | Time complexity of Bubble Sort in the worst case is:
+- O(n)
+- O(n log n)
++ O(n^2)
+- O(log n)
+> Bubble Sort makes up to n-1 passes, each with up to n-1 comparisons.

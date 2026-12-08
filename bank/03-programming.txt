@@ -1,0 +1,233 @@
+# Structured & OOP Programming
+@section ICT
+
+b | Which of the following is NOT one of the four pillars of OOP?
+- Encapsulation
+- Inheritance
+- Polymorphism
++ Compilation
+> The four pillars are Encapsulation, Abstraction, Inheritance and Polymorphism.
+
+b | Wrapping data and the methods that work on it into a single unit is called:
++ Encapsulation
+- Abstraction
+- Inheritance
+- Polymorphism
+> A class bundles fields and methods; access modifiers hide the internal details.
+
+m | Method overloading is an example of:
++ compile-time (static) polymorphism
+- run-time (dynamic) polymorphism
+- encapsulation
+- multiple inheritance
+> Overloaded methods share a name but differ in parameters; the compiler picks one at compile time.
+
+m | Method overriding is used to achieve:
+- compile-time polymorphism
++ run-time polymorphism
+- data hiding
+- constructor chaining
+> The overriding method is chosen at run time from the actual object type (dynamic dispatch).
+
+m | In C, sizeof(char) is always:
++ 1 byte
+- 2 bytes
+- 4 bytes
+- compiler dependent
+> The C standard defines sizeof(char) as 1.
+
+m | What does this C code print?  int a = 10; printf("%d", a++);
++ 10
+- 11
+- 9
+- Compile error
+> Post-increment returns the old value (10), then increases a to 11.
+
+m | In C, what is the value of i after:  int i = 7 / 2;
++ 3
+- 3.5
+- 4
+- Compile error
+> Integer division truncates toward zero: 7 / 2 = 3.
+
+b | In C, what is the value of 7 % 3?
++ 1
+- 2
+- 0
+- 2.33
+> % gives the remainder: 7 = 2 x 3 + 1.
+
+m | What does this C code print?  int i; for(i = 0; i < 5; i++); printf("%d", i);
++ 5
+- 4
+- 0 1 2 3 4
+- Compile error
+> The semicolon after for() makes an empty loop body. The loop ends when i = 5, then printf runs once.
+
+m | In Java, which keyword prevents a class from being inherited?
+- static
++ final
+- abstract
+- private
+> A final class cannot be extended (e.g. java.lang.String).
+
+m | Java achieves multiple inheritance of type through:
++ interfaces
+- packages
+- constructors
+- static methods
+> A Java class can extend only one class but can implement many interfaces.
+
+b | A constructor in Java/C++ must have:
++ the same name as the class
+- any name ending in Init
+- the name main
+- a void return type
+> A constructor has the class's name and no return type.
+
+m | A class that cannot be instantiated and may contain abstract methods is a(n):
++ abstract class
+- final class
+- static class
+- concrete class
+> An abstract class can be extended but not instantiated with new.
+
+b | In C, which operator gives the address of a variable?
+- *
++ &
+- ->
+- %
+> &x gives the address of x; *p dereferences a pointer.
+
+m | For the C declaration int a[5];  the array name a (in most expressions) represents:
++ the address of a[0]
+- the value of a[0]
+- the address of a[4]
+- the size of the array
+> An array name decays to a pointer to its first element.
+
+m | In C, strings are terminated by:
++ '\0' (null character)
+- '\n'
+- '.'
+- EOF
+> C strings are char arrays ending with the null character.
+
+m | Recursion is implemented internally using a:
+- Queue
++ Stack
+- Heap
+- Graph
+> Each call gets a stack frame on the call stack. Too deep recursion causes a stack overflow.
+
+m | Which of the following is NOT a C storage class?
+- auto
+- register
+- static
++ public
+> C storage classes are auto, register, static and extern. public is an access modifier in C++/Java.
+
+c | What does this C code print?  int x = 3; x = x << 2; printf("%d", x);
++ 12
+- 6
+- 9
+- 1
+> Left shift by 2 multiplies by 2^2: 3 x 4 = 12.
+
+c | What does this C code print?  int x = 5; if (x = 0) printf("A"); else printf("B");
+- A
++ B
+- Compile error
+- AB
+> x = 0 is an assignment, not a comparison. Its value is 0 (false), so the else branch runs.
+
+m | Which of the following is NOT a primitive data type in Java?
+- int
+- boolean
+- char
++ String
+> String is a class (reference type). Java has 8 primitives: byte, short, int, long, float, double, char, boolean.
+
+m | Default value of an int instance (member) variable in Java is:
++ 0
+- null
+- garbage value
+- 1
+> Java initializes numeric fields to 0, boolean to false and references to null. Local variables get no default.
+
+m | Which access modifier makes a member visible only inside its own class?
+- public
+- protected
+- default (package-private)
++ private
+> private members are accessible only within the declaring class.
+
+m | In Python, what is the type of [1, 2, 3]?
+- tuple
++ list
+- dict
+- set
+> Square brackets make a list; parentheses a tuple; braces with key:value a dict.
+
+m | In Python, 7 // 2 evaluates to:
+- 3.5
++ 3
+- 4
+- 1
+> // is floor division.
+
+m | Structured programming discourages the use of:
++ goto statements
+- loops
+- functions
+- if-else statements
+> Structured programming uses only sequence, selection and iteration. Dijkstra argued against goto.
+
+c | In Java:  String s1 = "abc"; String s2 = "abc";  What is s1 == s2?
++ true
+- false
+- Compile error
+- Throws an exception
+> Identical string literals are interned in the string pool, so both refer to the same object. (new String("abc") would give false.)
+
+m | Which C function allocates memory dynamically at run time?
++ malloc()
+- alloc()
+- new()
+- create()
+> malloc/calloc/realloc allocate memory and free releases it. new is C++/Java.
+
+m | Which language is compiled into bytecode that runs on a virtual machine (JVM)?
+- C
++ Java
+- C++
+- Assembly
+> javac produces .class bytecode; the JVM interprets or JIT-compiles it ("write once, run anywhere").
+
+m | Which OOP concept means showing only essential features and hiding implementation details?
++ Abstraction
+- Inheritance
+- Polymorphism
+- Overloading
+> Abstraction is achieved through abstract classes and interfaces.
+
+c | What does this C code print?  int a = 5, b = 2; printf("%d", a / b * b + a % b);
++ 5
+- 4
+- 6
+- 2
+> a/b = 2, 2*2 = 4, a%b = 1, and 4 + 1 = 5. (a/b)*b + a%b always equals a.
+
+m | In C++, a function declared with the keyword virtual supports:
++ run-time polymorphism
+- operator overloading
+- compile-time binding
+- templates
+> Virtual functions are resolved at run time through the vtable.
+
+c | In C, what is the output?  int arr[] = {10, 20, 30}; int *p = arr; printf("%d", *(p + 2));
++ 30
+- 20
+- 12
+- address of arr[2]
+> p + 2 points to arr[2]; dereferencing gives 30.

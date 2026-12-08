@@ -1,0 +1,359 @@
+{
+ "id": "topic-software-engineering",
+ "title": "[ICT] Software Engineering (25 Q)",
+ "version": 1,
+ "durationMin": 25,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "software-engineering-001",
+   "topic": "Software Engineering",
+   "level": "basic",
+   "q": "Which is usually the first phase of the SDLC?",
+   "options": [
+    "Design",
+    "Requirement analysis",
+    "Coding",
+    "Testing"
+   ],
+   "answer": 1,
+   "explain": "Requirements (with planning) come first: you must know what to build before designing it."
+  },
+  {
+   "id": "software-engineering-002",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "The Waterfall model is most suitable when:",
+   "options": [
+    "requirements are clear and fixed",
+    "requirements change frequently",
+    "the project is very high risk",
+    "the customer wants early working versions"
+   ],
+   "answer": 0,
+   "explain": "Waterfall is linear with little room to go back, so it suits stable, well-understood requirements."
+  },
+  {
+   "id": "software-engineering-003",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "The Spiral model (Boehm) places special emphasis on:",
+   "options": [
+    "risk analysis",
+    "documentation only",
+    "coding speed",
+    "pair programming"
+   ],
+   "answer": 0,
+   "explain": "Each spiral loop has a risk-analysis quadrant."
+  },
+  {
+   "id": "software-engineering-004",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In Scrum, a fixed-length iteration (usually 1-4 weeks) is called a:",
+   "options": [
+    "Sprint",
+    "Phase",
+    "Milestone",
+    "Epic"
+   ],
+   "answer": 0,
+   "explain": "Each sprint produces a potentially shippable increment."
+  },
+  {
+   "id": "software-engineering-005",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Black-box testing is based on:",
+   "options": [
+    "the internal code structure",
+    "the requirements and specifications",
+    "the database schema",
+    "compiler output"
+   ],
+   "answer": 1,
+   "explain": "The tester checks inputs and outputs without looking at the code."
+  },
+  {
+   "id": "software-engineering-006",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Which of the following is a white-box testing technique?",
+   "options": [
+    "Branch (decision) coverage",
+    "Equivalence partitioning",
+    "Boundary value analysis",
+    "Cause-effect graphing"
+   ],
+   "answer": 0,
+   "explain": "Coverage criteria (statement, branch, path) need knowledge of the code. The others are black-box."
+  },
+  {
+   "id": "software-engineering-007",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Boundary value analysis is a:",
+   "options": [
+    "black-box testing technique",
+    "white-box testing technique",
+    "debugging tool",
+    "code review method"
+   ],
+   "answer": 0,
+   "explain": "It tests values at and around the edges of input ranges."
+  },
+  {
+   "id": "software-engineering-008",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Testing done by users at the developer's site before release is called:",
+   "options": [
+    "Alpha testing",
+    "Beta testing",
+    "Unit testing",
+    "Regression testing"
+   ],
+   "answer": 0,
+   "explain": "Alpha testing happens at the developer's site; beta testing at the customer's site."
+  },
+  {
+   "id": "software-engineering-009",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Re-running tests after a change to make sure existing features still work is called:",
+   "options": [
+    "Smoke testing",
+    "Regression testing",
+    "Unit testing",
+    "Acceptance testing"
+   ],
+   "answer": 1,
+   "explain": "Regression testing catches new bugs introduced into old functionality."
+  },
+  {
+   "id": "software-engineering-010",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "A good software design should have:",
+   "options": [
+    "high cohesion and low coupling",
+    "low cohesion and high coupling",
+    "high cohesion and high coupling",
+    "low cohesion and low coupling"
+   ],
+   "answer": 0,
+   "explain": "Each module should do one thing well (cohesion) and depend little on others (coupling)."
+  },
+  {
+   "id": "software-engineering-011",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "A control flow graph has 9 edges and 7 nodes. Its cyclomatic complexity is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "V(G) = E - N + 2 = 9 - 7 + 2 = 4."
+  },
+  {
+   "id": "software-engineering-012",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "COCOMO is a model for:",
+   "options": [
+    "software cost and effort estimation",
+    "software testing",
+    "requirement gathering",
+    "configuration management"
+   ],
+   "answer": 0,
+   "explain": "COCOMO (Boehm) estimates effort from size in KLOC."
+  },
+  {
+   "id": "software-engineering-013",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Function Point analysis measures software size based on:",
+   "options": [
+    "functionality delivered to the user",
+    "lines of code",
+    "number of developers",
+    "execution time"
+   ],
+   "answer": 0,
+   "explain": "It counts inputs, outputs, inquiries, internal files and external interfaces."
+  },
+  {
+   "id": "software-engineering-014",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Which UML diagram shows object interactions arranged in time order?",
+   "options": [
+    "Class diagram",
+    "Sequence diagram",
+    "Use case diagram",
+    "Deployment diagram"
+   ],
+   "answer": 1,
+   "explain": "Sequence diagrams show lifelines and messages from top to bottom over time."
+  },
+  {
+   "id": "software-engineering-015",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In a use case diagram, an actor represents:",
+   "options": [
+    "a user or external system that interacts with the system",
+    "a database table",
+    "a class method",
+    "a software module"
+   ],
+   "answer": 0,
+   "explain": "Actors are outside the system boundary."
+  },
+  {
+   "id": "software-engineering-016",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Modifying software so it works in a new environment (new OS or hardware) is:",
+   "options": [
+    "Corrective maintenance",
+    "Adaptive maintenance",
+    "Perfective maintenance",
+    "Preventive maintenance"
+   ],
+   "answer": 1,
+   "explain": "Corrective fixes bugs; adaptive handles environment change; perfective adds improvements; preventive avoids future problems."
+  },
+  {
+   "id": "software-engineering-017",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "The highest maturity level in CMMI is:",
+   "options": [
+    "Optimizing (Level 5)",
+    "Managed",
+    "Defined",
+    "Initial"
+   ],
+   "answer": 0,
+   "explain": "The levels are Initial, Managed, Defined, Quantitatively Managed, Optimizing."
+  },
+  {
+   "id": "software-engineering-018",
+   "topic": "Software Engineering",
+   "level": "basic",
+   "q": "Which of the following is a distributed version control system?",
+   "options": [
+    "Git",
+    "Jira",
+    "Jenkins",
+    "Docker"
+   ],
+   "answer": 0,
+   "explain": "Git tracks source code history. Jira is issue tracking, Jenkins is CI, Docker is containers."
+  },
+  {
+   "id": "software-engineering-019",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Automatically building and testing code every time a developer commits is called:",
+   "options": [
+    "Continuous Integration",
+    "Continuous Deployment",
+    "Waterfall",
+    "Code freeze"
+   ],
+   "answer": 0,
+   "explain": "CI merges and verifies changes frequently so problems surface early."
+  },
+  {
+   "id": "software-engineering-020",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Which design pattern ensures a class has only one instance?",
+   "options": [
+    "Factory",
+    "Singleton",
+    "Observer",
+    "Adapter"
+   ],
+   "answer": 1,
+   "explain": "Singleton has a private constructor and a static access method."
+  },
+  {
+   "id": "software-engineering-021",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In the MVC architecture, which component handles user input?",
+   "options": [
+    "Model",
+    "View",
+    "Controller",
+    "Router"
+   ],
+   "answer": 2,
+   "explain": "The Controller takes input, updates the Model and selects the View."
+  },
+  {
+   "id": "software-engineering-022",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "A module whose elements all contribute to one well-defined task has:",
+   "options": [
+    "functional cohesion",
+    "coincidental cohesion",
+    "logical cohesion",
+    "temporal cohesion"
+   ],
+   "answer": 0,
+   "explain": "Functional cohesion is the best type; coincidental (unrelated parts) is the worst."
+  },
+  {
+   "id": "software-engineering-023",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Which SDLC model builds a quick working model to clarify unclear requirements?",
+   "options": [
+    "Prototyping model",
+    "Waterfall model",
+    "V-model",
+    "Big Bang model"
+   ],
+   "answer": 0,
+   "explain": "A throw-away or evolutionary prototype is shown to users for feedback."
+  },
+  {
+   "id": "software-engineering-024",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "In the V-model, acceptance testing corresponds to which development phase?",
+   "options": [
+    "Requirements analysis",
+    "Coding",
+    "Module design",
+    "Architecture design"
+   ],
+   "answer": 0,
+   "explain": "Each development phase on the left of the V has a matching test level on the right; requirements map to acceptance tests."
+  },
+  {
+   "id": "software-engineering-025",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "Which type of coupling is considered the best (loosest)?",
+   "options": [
+    "Data coupling",
+    "Content coupling",
+    "Common coupling",
+    "Control coupling"
+   ],
+   "answer": 0,
+   "explain": "Data coupling passes only the needed data. Content coupling (one module changing another's internals) is the worst."
+  }
+ ]
+}

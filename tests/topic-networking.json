@@ -1,0 +1,625 @@
+{
+ "id": "topic-networking",
+ "title": "[ICT] Networking & Data Communication (44 Q)",
+ "version": 1,
+ "durationMin": 44,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "networking-001",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "How many layers does the OSI reference model have?",
+   "options": [
+    "5",
+    "7",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Physical, Data Link, Network, Transport, Session, Presentation, Application."
+  },
+  {
+   "id": "networking-002",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "The TCP/IP model is commonly described as having how many layers?",
+   "options": [
+    "4",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Network Access (Link), Internet, Transport, Application. Some books use a 5-layer hybrid model."
+  },
+  {
+   "id": "networking-003",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which OSI layer handles data translation, encryption and compression?",
+   "options": [
+    "Session",
+    "Presentation",
+    "Application",
+    "Transport"
+   ],
+   "answer": 1,
+   "explain": "The Presentation layer (Layer 6) handles format, encryption and compression."
+  },
+  {
+   "id": "networking-004",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A network switch (traditional Layer-2 switch) works at which OSI layer?",
+   "options": [
+    "Data Link layer",
+    "Physical layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "answer": 0,
+   "explain": "Switches forward frames using MAC addresses."
+  },
+  {
+   "id": "networking-005",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A router operates at which OSI layer?",
+   "options": [
+    "Data Link",
+    "Network",
+    "Transport",
+    "Session"
+   ],
+   "answer": 1,
+   "explain": "Routers forward packets based on IP addresses (Layer 3)."
+  },
+  {
+   "id": "networking-006",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "A hub operates at which OSI layer?",
+   "options": [
+    "Physical",
+    "Data Link",
+    "Network",
+    "Transport"
+   ],
+   "answer": 0,
+   "explain": "A hub repeats the signal to every port without looking at addresses."
+  },
+  {
+   "id": "networking-007",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A MAC address is how many bits long?",
+   "options": [
+    "32",
+    "48",
+    "64",
+    "128"
+   ],
+   "answer": 1,
+   "explain": "48 bits, written as 6 hex pairs such as 00:1A:2B:3C:4D:5E."
+  },
+  {
+   "id": "networking-008",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "An IPv6 address is how many bits long?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "256"
+   ],
+   "answer": 2,
+   "explain": "IPv4 is 32 bits; IPv6 is 128 bits."
+  },
+  {
+   "id": "networking-009",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The IP address 172.16.5.4 belongs to which class?",
+   "options": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Class D"
+   ],
+   "answer": 1,
+   "explain": "Class B covers first octets 128-191."
+  },
+  {
+   "id": "networking-010",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "192.168.1.10 is a:",
+   "options": [
+    "private IP address",
+    "public IP address",
+    "loopback address",
+    "multicast address"
+   ],
+   "answer": 0,
+   "explain": "The private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16 (RFC 1918)."
+  },
+  {
+   "id": "networking-011",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "The IPv4 loopback address commonly used to refer to the local host is:",
+   "options": [
+    "127.0.0.1",
+    "192.168.0.1",
+    "0.0.0.0",
+    "255.255.255.255"
+   ],
+   "answer": 0,
+   "explain": "The whole 127.0.0.0/8 block is reserved for loopback."
+  },
+  {
+   "id": "networking-012",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The default subnet mask of a Class C network is:",
+   "options": [
+    "255.0.0.0",
+    "255.255.0.0",
+    "255.255.255.0",
+    "255.255.255.255"
+   ],
+   "answer": 2,
+   "explain": "Class C uses /24."
+  },
+  {
+   "id": "networking-013",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "The subnet mask for a /27 prefix is:",
+   "options": [
+    "255.255.255.192",
+    "255.255.255.224",
+    "255.255.255.240",
+    "255.255.255.248"
+   ],
+   "answer": 1,
+   "explain": "27 network bits leave 3 bits of the last octet set: 128 + 64 + 32 = 224."
+  },
+  {
+   "id": "networking-014",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What is the network address of the host 192.168.10.77/26?",
+   "options": [
+    "192.168.10.0",
+    "192.168.10.64",
+    "192.168.10.77",
+    "192.168.10.127"
+   ],
+   "answer": 1,
+   "explain": "A /26 makes blocks of 64: 0-63, 64-127, ... 77 falls in 64-127."
+  },
+  {
+   "id": "networking-015",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What is the broadcast address of the host 192.168.1.100/28?",
+   "options": [
+    "192.168.1.111",
+    "192.168.1.112",
+    "192.168.1.127",
+    "192.168.1.96"
+   ],
+   "answer": 0,
+   "explain": "A /28 makes blocks of 16. 100 falls in 96-111, so the broadcast is .111."
+  },
+  {
+   "id": "networking-016",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "How many usable host addresses does a /24 network have?",
+   "options": [
+    "256",
+    "254",
+    "255",
+    "252"
+   ],
+   "answer": 1,
+   "explain": "2^8 = 256 addresses, minus the network and broadcast addresses."
+  },
+  {
+   "id": "networking-017",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "SSH uses which default port?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "answer": 1,
+   "explain": "FTP 21, SSH 22, Telnet 23, SMTP 25."
+  },
+  {
+   "id": "networking-018",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "SMTP uses which default port?",
+   "options": [
+    "110",
+    "143",
+    "25",
+    "53"
+   ],
+   "answer": 2,
+   "explain": "SMTP 25 (587 for submission), POP3 110, IMAP 143, DNS 53."
+  },
+  {
+   "id": "networking-019",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "DNS mainly uses which protocol and port?",
+   "options": [
+    "UDP port 53",
+    "TCP port 80",
+    "UDP port 67",
+    "TCP port 25"
+   ],
+   "answer": 0,
+   "explain": "DNS queries use UDP 53. TCP 53 is used for zone transfers and large responses."
+  },
+  {
+   "id": "networking-020",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "Remote Desktop Protocol (RDP) uses which default port?",
+   "options": [
+    "22",
+    "8080",
+    "3389",
+    "1433"
+   ],
+   "answer": 2,
+   "explain": "RDP 3389. (1433 is MS SQL Server, 8080 an alternate HTTP port.)"
+  },
+  {
+   "id": "networking-021",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "What is the main function of DHCP?",
+   "options": [
+    "to assign IP addresses to hosts automatically",
+    "to resolve domain names",
+    "to find a MAC address from an IP address",
+    "to encrypt traffic"
+   ],
+   "answer": 0,
+   "explain": "DHCP assigns IP address, subnet mask, gateway and DNS servers (DORA process)."
+  },
+  {
+   "id": "networking-022",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The ping command uses which protocol?",
+   "options": [
+    "ICMP",
+    "TCP",
+    "UDP",
+    "ARP"
+   ],
+   "answer": 0,
+   "explain": "ping sends ICMP Echo Request and receives Echo Reply."
+  },
+  {
+   "id": "networking-023",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The correct order of the TCP three-way handshake is:",
+   "options": [
+    "SYN, SYN-ACK, ACK",
+    "SYN, ACK, SYN-ACK",
+    "ACK, SYN, SYN-ACK",
+    "SYN, FIN, ACK"
+   ],
+   "answer": 0,
+   "explain": "The client sends SYN, the server replies SYN-ACK, the client sends ACK."
+  },
+  {
+   "id": "networking-024",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which transport protocol is connectionless?",
+   "options": [
+    "TCP",
+    "UDP",
+    "SCTP",
+    "FTP"
+   ],
+   "answer": 1,
+   "explain": "UDP has no handshake and no delivery guarantee, but low overhead. It is used for DNS, VoIP and streaming."
+  },
+  {
+   "id": "networking-025",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "In which topology are all nodes connected to a central device?",
+   "options": [
+    "Bus",
+    "Ring",
+    "Star",
+    "Mesh"
+   ],
+   "answer": 2,
+   "explain": "If the central hub or switch fails, the whole network fails."
+  },
+  {
+   "id": "networking-026",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A full mesh topology with n nodes needs how many links?",
+   "options": [
+    "n",
+    "n - 1",
+    "n(n-1)/2",
+    "2n"
+   ],
+   "answer": 2,
+   "explain": "Every pair of nodes is directly connected."
+  },
+  {
+   "id": "networking-027",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "Optical fiber transmits data in the form of:",
+   "options": [
+    "light pulses",
+    "electrical voltage",
+    "radio waves",
+    "sound waves"
+   ],
+   "answer": 0,
+   "explain": "It works on total internal reflection; it is immune to electromagnetic interference."
+  },
+  {
+   "id": "networking-028",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A walkie-talkie uses which transmission mode?",
+   "options": [
+    "Simplex",
+    "Half-duplex",
+    "Full-duplex",
+    "Multiplex"
+   ],
+   "answer": 1,
+   "explain": "Both sides can transmit, but not at the same time."
+  },
+  {
+   "id": "networking-029",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which technique is used for error detection in data link frames?",
+   "options": [
+    "CRC (Cyclic Redundancy Check)",
+    "NAT",
+    "DHCP",
+    "ARP"
+   ],
+   "answer": 0,
+   "explain": "CRC uses polynomial division to detect burst errors."
+  },
+  {
+   "id": "networking-030",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What minimum Hamming distance does a code need to correct all single-bit errors?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "To correct t errors you need distance 2t + 1; for t = 1 that is 3. To detect d errors you need d + 1."
+  },
+  {
+   "id": "networking-031",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Shannon's channel capacity formula is:",
+   "options": [
+    "C = B log2(1 + S/N)",
+    "C = 2B log2 L",
+    "C = B x S/N",
+    "C = B / log2(S/N)"
+   ],
+   "answer": 0,
+   "explain": "For a noisy channel. 2B log2 L is Nyquist's formula for a noiseless channel."
+  },
+  {
+   "id": "networking-032",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "A noiseless channel has a bandwidth of 3000 Hz and uses 2 signal levels. Its maximum bit rate (Nyquist) is:",
+   "options": [
+    "6000 bps",
+    "3000 bps",
+    "12000 bps",
+    "1500 bps"
+   ],
+   "answer": 0,
+   "explain": "2 x B x log2(L) = 2 x 3000 x 1 = 6000 bps."
+  },
+  {
+   "id": "networking-033",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The data unit at the Transport layer (TCP) is called a:",
+   "options": [
+    "Segment",
+    "Frame",
+    "Packet",
+    "Bit"
+   ],
+   "answer": 0,
+   "explain": "Transport = segment (or datagram for UDP), Network = packet, Data Link = frame, Physical = bits."
+  },
+  {
+   "id": "networking-034",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Wi-Fi (wireless LAN) is defined by which IEEE standard?",
+   "options": [
+    "IEEE 802.3",
+    "IEEE 802.11",
+    "IEEE 802.15",
+    "IEEE 802.16"
+   ],
+   "answer": 1,
+   "explain": "802.3 = Ethernet, 802.11 = WLAN, 802.15 = WPAN/Bluetooth, 802.16 = WiMAX."
+  },
+  {
+   "id": "networking-035",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "What is the main purpose of NAT?",
+   "options": [
+    "to translate private IP addresses to a public IP address",
+    "to assign IP addresses automatically",
+    "to resolve domain names",
+    "to encrypt traffic"
+   ],
+   "answer": 0,
+   "explain": "NAT lets many private hosts share one public IP and saves IPv4 addresses."
+  },
+  {
+   "id": "networking-036",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Which routing protocol exchanges routes between autonomous systems on the Internet?",
+   "options": [
+    "RIP",
+    "OSPF",
+    "BGP",
+    "EIGRP"
+   ],
+   "answer": 2,
+   "explain": "BGP is the exterior gateway (path-vector) protocol. RIP and OSPF are interior."
+  },
+  {
+   "id": "networking-037",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "In which multiplexing technique does each user get a fixed time slot?",
+   "options": [
+    "TDM",
+    "FDM",
+    "WDM",
+    "CDMA"
+   ],
+   "answer": 0,
+   "explain": "Time Division Multiplexing. FDM splits frequency; WDM splits light wavelengths."
+  },
+  {
+   "id": "networking-038",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "A modem converts:",
+   "options": [
+    "digital signals to analog and analog to digital",
+    "AC to DC",
+    "IP addresses to MAC addresses",
+    "text to binary"
+   ],
+   "answer": 0,
+   "explain": "MOdulator-DEModulator."
+  },
+  {
+   "id": "networking-039",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "The maximum hop count allowed in RIP is:",
+   "options": [
+    "15",
+    "16",
+    "255",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "A hop count of 16 means unreachable (infinity)."
+  },
+  {
+   "id": "networking-040",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "Ethernet (wired LAN) traditionally uses which media access method?",
+   "options": [
+    "CSMA/CD",
+    "CSMA/CA",
+    "Token passing",
+    "ALOHA only"
+   ],
+   "answer": 0,
+   "explain": "CSMA/CD (collision detection) is for wired Ethernet; CSMA/CA (collision avoidance) is for Wi-Fi."
+  },
+  {
+   "id": "networking-041",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "OSPF is a:",
+   "options": [
+    "link-state routing protocol",
+    "distance-vector routing protocol",
+    "path-vector routing protocol",
+    "static routing method"
+   ],
+   "answer": 0,
+   "explain": "OSPF uses Dijkstra's SPF algorithm."
+  },
+  {
+   "id": "networking-042",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "ARP is used to find:",
+   "options": [
+    "the MAC address for a known IP address",
+    "the IP address for a known MAC address",
+    "the IP address for a domain name",
+    "the port number of a service"
+   ],
+   "answer": 0,
+   "explain": "ARP resolves IPv4 addresses to MAC addresses on a LAN."
+  },
+  {
+   "id": "networking-043",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A VLAN is used to:",
+   "options": [
+    "logically divide one physical LAN into separate broadcast domains",
+    "connect two WANs",
+    "increase cable length",
+    "assign public IP addresses"
+   ],
+   "answer": 0,
+   "explain": "VLANs (IEEE 802.1Q) separate traffic without separate hardware."
+  },
+  {
+   "id": "networking-044",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "How many subnets with at least 30 usable hosts each can be made from 192.168.1.0/24?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "30 hosts need 5 host bits (32 - 2 = 30), giving /27. 2^(27-24) = 8 subnets."
+  }
+ ]
+}

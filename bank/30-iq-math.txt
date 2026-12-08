@@ -1,0 +1,604 @@
+# IQ & Mathematics
+@section IQ
+
+b | Find the next number: 2, 6, 12, 20, 30, ?
+- 40
++ 42
+- 36
+- 44
+> Pattern n(n+1): 1x2, 2x3, 3x4, 4x5, 5x6, 6x7 = 42.
+
+b | Find the next number: 3, 9, 27, 81, ?
++ 243
+- 162
+- 189
+- 324
+> Each term is multiplied by 3.
+
+b | Find the next number: 2, 3, 5, 7, 11, 13, ?
+- 15
++ 17
+- 19
+- 16
+> These are consecutive prime numbers.
+
+b | Find the next number: 1, 1, 2, 3, 5, 8, ?
++ 13
+- 11
+- 12
+- 15
+> Fibonacci: each term is the sum of the previous two.
+
+m | Find the next number: 5, 11, 23, 47, ?
++ 95
+- 94
+- 96
+- 71
+> Each term is x2 + 1.
+
+m | Find the next number: 120, 60, 20, 5, ?
++ 1
+- 2
+- 0.5
+- 2.5
+> Divide by 2, 3, 4, then 5.
+
+m | Find the next letter: A, C, F, J, O, ?
++ U
+- T
+- V
+- S
+> The gaps are +2, +3, +4, +5, then +6. O (15) + 6 = U (21).
+
+m | Find the next number: 3, 5, 9, 17, 33, ?
++ 65
+- 64
+- 66
+- 49
+> Each term is x2 - 1.
+
+b | Which is the odd one out? 2, 3, 5, 9, 11
+- 2
+- 3
++ 9
+- 11
+> 9 is not prime (3 x 3).
+
+b | Which is the odd one out? Apple, Mango, Potato, Banana
+- Apple
+- Mango
++ Potato
+- Banana
+> Potato is a vegetable (tuber); the others are fruits.
+
+m | Which is the odd one out? 27, 64, 125, 144
+- 27
+- 64
+- 125
++ 144
+> 27, 64 and 125 are cubes; 144 is a square (12^2), not a cube.
+
+m | If CAT = 24 (sum of letter positions), then DOG = ?
+- 24
++ 26
+- 25
+- 27
+> D(4) + O(15) + G(7) = 26. Check: C(3) + A(1) + T(20) = 24.
+
+m | If BANK is coded as CBOL, then CASH is coded as:
++ DBTI
+- DBSI
+- DATI
+- BZRG
+> Each letter is shifted forward by 1.
+
+m | A is B's brother. C is A's mother. D is C's father. How is D related to B?
++ Grandfather
+- Father
+- Uncle
+- Brother
+> C is the mother of A and B, and D is C's father, so D is B's (maternal) grandfather.
+
+m | Pointing to a man, a woman says, "His mother is the only daughter of my mother." How is the woman related to the man?
++ Mother
+- Sister
+- Aunt
+- Grandmother
+> The only daughter of her mother is the woman herself, so she is his mother.
+
+m | A man walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far and in which direction is he from the start?
++ 3 km East
+- 3 km West
+- 5 km North
+- 13 km East
+> North 5, East 3, South 5. Net displacement: 3 km East.
+
+b | A person walks 6 km east and then 8 km north. How far is he from the starting point?
++ 10 km
+- 14 km
+- 12 km
+- 7 km
+> sqrt(6^2 + 8^2) = sqrt(100) = 10.
+
+m | What is the angle between the hour and minute hands of a clock at 3:30?
++ 75 degrees
+- 90 degrees
+- 60 degrees
+- 105 degrees
+> |30H - 5.5M| = |90 - 165| = 75.
+
+m | How many times do the hour and minute hands of a clock overlap in 12 hours?
++ 11
+- 12
+- 24
+- 22
+> They meet every 12/11 hours, so 11 times in 12 hours (22 in a day).
+
+m | 1 January 2025 was a Wednesday. What day of the week was 1 January 2026?
++ Thursday
+- Friday
+- Wednesday
+- Tuesday
+> 2025 is not a leap year: 365 days = 52 weeks + 1 day, so the day moves forward by 1.
+
+b | What is 20% of 30% of 500?
++ 30
+- 50
+- 25
+- 150
+> 30% of 500 = 150, and 20% of 150 = 30.
+
+m | A price is increased by 20% and then decreased by 20%. The net change is:
++ 4% decrease
+- no change
+- 4% increase
+- 2% decrease
+> 1.2 x 0.8 = 0.96, i.e. a 4% decrease.
+
+m | A's salary is 25% more than B's. By what percentage is B's salary less than A's?
++ 20%
+- 25%
+- 15%
+- 30%
+> 25/125 x 100 = 20%.
+
+b | An item is bought for Tk 800 and sold for Tk 1000. The profit percentage is:
++ 25%
+- 20%
+- 200%
+- 22.5%
+> Profit 200 on cost 800 = 25%.
+
+m | An item sold for Tk 450 gives a 10% loss. What was the cost price?
++ Tk 500
+- Tk 495
+- Tk 405
+- Tk 550
+> CP x 0.9 = 450, so CP = 500.
+
+m | The marked price is Tk 1000. After two successive discounts of 10% each, the selling price is:
++ Tk 810
+- Tk 800
+- Tk 820
+- Tk 900
+> 1000 x 0.9 x 0.9 = 810.
+
+b | Simple interest on Tk 5000 at 8% per year for 3 years is:
++ Tk 1200
+- Tk 1000
+- Tk 1500
+- Tk 400
+> SI = PRT/100 = 5000 x 8 x 3 / 100 = 1200.
+
+m | Compound interest on Tk 10,000 at 10% per year for 2 years (compounded annually) is:
++ Tk 2100
+- Tk 2000
+- Tk 2200
+- Tk 1100
+> 10000 x 1.1^2 = 12100, so interest = 2100.
+
+m | A sum doubles in 8 years at simple interest. The rate of interest per year is:
++ 12.5%
+- 10%
+- 8%
+- 15%
+> Interest = principal in 8 years, so 100% / 8 = 12.5%.
+
+m | If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?
++ 8 : 12 : 15
+- 2 : 3 : 5
+- 8 : 12 : 10
+- 6 : 9 : 15
+> Make B equal: A:B = 8:12 and B:C = 12:15.
+
+b | Tk 1200 is divided in the ratio 3 : 5. The larger part is:
++ Tk 750
+- Tk 450
+- Tk 700
+- Tk 800
+> 1200 x 5/8 = 750.
+
+b | The average of the first 10 natural numbers is:
++ 5.5
+- 5
+- 10
+- 55
+> (1 + 10)/2 = 5.5.
+
+m | The average of 5 numbers is 20. If one number is removed, the average of the remaining 4 is 18. The removed number is:
++ 28
+- 22
+- 20
+- 38
+> 5 x 20 = 100 and 4 x 18 = 72, so 100 - 72 = 28.
+
+m | A can finish a work in 10 days and B in 15 days. Working together they finish it in:
++ 6 days
+- 12.5 days
+- 5 days
+- 25 days
+> 1/10 + 1/15 = 5/30 = 1/6.
+
+m | A and B together finish a work in 12 days, and A alone in 20 days. B alone needs:
++ 30 days
+- 8 days
+- 32 days
+- 24 days
+> 1/12 - 1/20 = (5 - 3)/60 = 1/30.
+
+m | A pipe fills a tank in 6 hours and another empties it in 9 hours. If both are opened together, the empty tank fills in:
++ 18 hours
+- 15 hours
+- 3 hours
+- 12 hours
+> 1/6 - 1/9 = 1/18.
+
+b | 72 km/h equals how many m/s?
++ 20
+- 25
+- 18
+- 72
+> Multiply km/h by 5/18: 72 x 5/18 = 20.
+
+m | A 150 m long train running at 54 km/h crosses a pole in:
++ 10 seconds
+- 15 seconds
+- 9 seconds
+- 2.8 seconds
+> 54 km/h = 15 m/s, and 150/15 = 10 s.
+
+m | A 200 m train running at 72 km/h crosses a 300 m platform in:
++ 25 seconds
+- 15 seconds
+- 10 seconds
+- 30 seconds
+> It covers 200 + 300 = 500 m at 20 m/s: 25 s.
+
+m | A car goes from A to B at 60 km/h and returns at 40 km/h. The average speed for the whole trip is:
++ 48 km/h
+- 50 km/h
+- 45 km/h
+- 52 km/h
+> For equal distances use 2xy/(x+y) = 2 x 60 x 40 / 100 = 48.
+
+m | A boat goes downstream at 15 km/h and upstream at 9 km/h. The speed of the stream is:
++ 3 km/h
+- 6 km/h
+- 12 km/h
+- 4 km/h
+> Stream = (down - up)/2 = (15 - 9)/2 = 3.
+
+m | A father is 3 times as old as his son. After 10 years, he will be twice as old as his son. The son's present age is:
++ 10 years
+- 15 years
+- 20 years
+- 5 years
+> 3x + 10 = 2(x + 10), so x = 10.
+
+b | The probability of getting at least one head when tossing two coins is:
++ 3/4
+- 1/2
+- 1/4
+- 1
+> 1 - P(no heads) = 1 - 1/4 = 3/4.
+
+m | Two dice are thrown. The probability that the sum is 7 is:
++ 1/6
+- 1/12
+- 7/36
+- 1/9
+> The 6 favourable outcomes are (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). 6/36 = 1/6.
+
+b | A card is drawn from a standard deck of 52. The probability it is an Ace is:
++ 1/13
+- 1/52
+- 4/13
+- 1/4
+> 4/52 = 1/13.
+
+b | In how many ways can the letters of BANK be arranged?
++ 24
+- 12
+- 16
+- 4
+> All 4 letters are distinct: 4! = 24.
+
+m | In how many ways can the letters of LEVEL be arranged?
++ 30
+- 120
+- 60
+- 20
+> 5!/(2! x 2!) = 120/4 = 30 (L and E each repeat twice).
+
+b | In how many ways can 2 people be chosen from 5?
++ 10
+- 20
+- 25
+- 5
+> C(5,2) = 5 x 4 / 2 = 10.
+
+m | If everyone in a group of 10 people shakes hands with everyone else once, the total number of handshakes is:
++ 45
+- 90
+- 100
+- 50
+> C(10,2) = 45.
+
+m | In a class of 50 students, 30 like tea, 25 like coffee and 10 like both. How many like neither?
++ 5
+- 15
+- 0
+- 10
+> Tea or coffee = 30 + 25 - 10 = 45, so neither = 50 - 45 = 5.
+
+b | log10(1000) = ?
++ 3
+- 2
+- 10
+- 100
+> 10^3 = 1000.
+
+b | log2(64) = ?
++ 6
+- 8
+- 5
+- 32
+> 2^6 = 64.
+
+m | If x + 1/x = 3, then x^2 + 1/x^2 = ?
++ 7
+- 9
+- 11
+- 5
+> (x + 1/x)^2 = x^2 + 2 + 1/x^2, so 9 - 2 = 7.
+
+m | (a + b)^2 - (a - b)^2 = ?
++ 4ab
+- 2ab
+- 2(a^2 + b^2)
+- 0
+> (a^2 + 2ab + b^2) - (a^2 - 2ab + b^2) = 4ab.
+
+b | If 3x - 7 = 11, then x = ?
++ 6
+- 4/3
+- 18
+- 5
+> 3x = 18, so x = 6.
+
+m | The roots of x^2 - 5x + 6 = 0 are:
++ 2 and 3
+- -2 and -3
+- 1 and 6
+- -1 and 6
+> (x - 2)(x - 3) = 0.
+
+b | The LCM of 12, 15 and 20 is:
++ 60
+- 120
+- 30
+- 180
+> 12 = 2^2 x 3, 15 = 3 x 5, 20 = 2^2 x 5. LCM = 2^2 x 3 x 5 = 60.
+
+m | The HCF of two numbers is 6 and their LCM is 72. If one number is 18, the other is:
++ 24
+- 12
+- 36
+- 48
+> HCF x LCM = product: 6 x 72 / 18 = 24.
+
+m | The square root of 0.0081 is:
++ 0.09
+- 0.9
+- 0.009
+- 0.081
+> 0.09 x 0.09 = 0.0081.
+
+b | The sum 1 + 2 + 3 + ... + 100 equals:
++ 5050
+- 5000
+- 10100
+- 4950
+> n(n+1)/2 = 100 x 101 / 2.
+
+b | How many prime numbers are there between 1 and 20?
++ 8
+- 7
+- 9
+- 10
+> 2, 3, 5, 7, 11, 13, 17, 19.
+
+b | The area of a circle of radius 7 cm (take pi = 22/7) is:
++ 154 sq cm
+- 44 sq cm
+- 144 sq cm
+- 308 sq cm
+> pi r^2 = 22/7 x 49 = 154.
+
+m | A rectangle has perimeter 30 m and length 10 m. Its area is:
++ 50 sq m
+- 100 sq m
+- 300 sq m
+- 60 sq m
+> 2(10 + b) = 30, so b = 5. Area = 10 x 5 = 50.
+
+m | The sum of the interior angles of a hexagon is:
++ 720 degrees
+- 540 degrees
+- 1080 degrees
+- 360 degrees
+> (n - 2) x 180 = 4 x 180 = 720.
+
+b | The median of 3, 7, 1, 9, 5 is:
++ 5
+- 7
+- 3
+- 25
+> Sorted: 1, 3, 5, 7, 9. The middle value is 5.
+
+b | The mode of 2, 3, 3, 5, 7, 3, 5 is:
++ 3
+- 5
+- 4
+- 7
+> 3 appears most often (3 times).
+
+c | A 40-litre mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?
++ 10 litres
+- 20 litres
+- 5 litres
+- 15 litres
+> Milk 30, water 10. For 3:2 you need water 20, so add 10.
+
+m | What is 25% of 25% of 160?
++ 10
+- 40
+- 20
+- 16
+> 25% of 160 = 40, and 25% of 40 = 10.
+
+b | Bird : Fly :: Fish : ?
++ Swim
+- Water
+- Fin
+- Gill
+> The relationship is the way it moves.
+
+b | Keyboard : Input :: Monitor : ?
++ Output
+- Screen
+- Processing
+- Storage
+> The keyboard is an input device; the monitor is an output device.
+
+c | Statements: All bankers are graduates. Some graduates are poets. Conclusion: "Some bankers are poets." Which is correct?
+- The conclusion definitely follows
++ The conclusion does not definitely follow
+- The conclusion is definitely false
+- No bankers are poets
+> The poets may be graduates who are not bankers, so nothing definite can be said about bankers and poets.
+
+m | Statements: All A are B. All B are C. Which conclusion definitely follows?
++ All A are C
+- All C are A
+- No A is C
+- Some C are not B
+> A is inside B, which is inside C.
+
+m | Rahim is 7th from the top and 12th from the bottom in a class. How many students are in the class?
++ 18
+- 19
+- 17
+- 20
+> 7 + 12 - 1 = 18.
+
+c | 5 machines make 5 items in 5 minutes. How long will 100 machines take to make 100 items?
++ 5 minutes
+- 100 minutes
+- 20 minutes
+- 1 minute
+> Each machine makes 1 item in 5 minutes, so 100 machines make 100 items in 5 minutes.
+
+m | The sum of three consecutive integers is 72. The largest is:
++ 25
+- 24
+- 26
+- 23
+> 23 + 24 + 25 = 72.
+
+b | Two numbers are in the ratio 3 : 4 and their sum is 63. The larger number is:
++ 36
+- 27
+- 32
+- 42
+> 63 x 4/7 = 36.
+
+c | A cube painted on all faces is cut into 27 equal small cubes. How many small cubes have exactly two faces painted?
++ 12
+- 8
+- 6
+- 1
+> Edge cubes excluding corners: 12 edges x (3 - 2) = 12.
+
+c | 3 shirts and 2 trousers cost Tk 700, and 1 shirt and 1 trouser cost Tk 300. The price of one shirt is:
++ Tk 100
+- Tk 200
+- Tk 150
+- Tk 120
+> Doubling the second equation gives 2s + 2t = 600. Subtracting from the first gives s = 100.
+
+m | Two successive discounts of 20% and 10% are equivalent to a single discount of:
++ 28%
+- 30%
+- 25%
+- 32%
+> 1 - 0.8 x 0.9 = 0.28.
+
+b | A car covers 180 km in 3 hours. At the same speed, how long will it take to cover 300 km?
++ 5 hours
+- 4 hours
+- 6 hours
+- 4.5 hours
+> Speed is 60 km/h, and 300/60 = 5.
+
+c | A number when divided by 6 leaves remainder 4. What is the remainder when twice the number is divided by 6?
++ 2
+- 4
+- 8
+- 0
+> n = 6k + 4, so 2n = 12k + 8 = 6(2k + 1) + 2.
+
+c | What is the unit digit of 7^23?
++ 3
+- 7
+- 9
+- 1
+> Unit digits of powers of 7 repeat 7, 9, 3, 1. 23 mod 4 = 3, so the third in the cycle is 3.
+
+c | If the length of a rectangle is increased by 20% and its breadth decreased by 20%, its area:
++ decreases by 4%
+- stays the same
+- increases by 4%
+- decreases by 2%
+> 1.2 x 0.8 = 0.96.
+
+m | How many numbers between 1 and 100 (inclusive) are divisible by both 3 and 5?
++ 6
+- 5
+- 7
+- 33
+> Divisible by 15: 15, 30, 45, 60, 75, 90.
+
+c | A clock shows 3:15. What is the angle between the hands?
++ 7.5 degrees
+- 0 degrees
+- 15 degrees
+- 22.5 degrees
+> |30 x 3 - 5.5 x 15| = |90 - 82.5| = 7.5.
+
+m | A shopkeeper sells two items at Tk 990 each, gaining 10% on one and losing 10% on the other. The overall result is:
++ a 1% loss
+- no profit, no loss
+- a 1% gain
+- a 2% loss
+> When SP is equal with x% gain and x% loss, there is always a loss of x^2/100 % = 1%.

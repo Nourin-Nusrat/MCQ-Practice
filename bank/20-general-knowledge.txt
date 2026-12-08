@@ -1,0 +1,296 @@
+# General Knowledge
+@section GK
+
+m | Bangladesh Bank was established (with effect from):
++ 16 December 1971
+- 26 March 1971
+- 16 December 1972
+- 4 March 1972
+> It was created by the Bangladesh Bank Order 1972 (President's Order No. 127), effective from 16 December 1971.
+
+m | Who was the first Governor of Bangladesh Bank?
++ A. N. M. Hamidullah
+- A. K. N. Ahmed
+- Lutfar Rahman Sarkar
+- M. Nurul Islam
+> A. N. M. Hamidullah was the first governor (1972-74).
+
+b | The head office of Bangladesh Bank is located at:
++ Motijheel, Dhaka
+- Agargaon, Dhaka
+- Gulshan, Dhaka
+- Chattogram
+> The head office is in the Motijheel commercial area.
+
+m | The Taka was introduced as the currency of Bangladesh on:
++ 4 March 1972
+- 16 December 1971
+- 26 March 1972
+- 1 January 1973
+> Bangladeshi Taka notes were introduced on 4 March 1972.
+
+b | The fiscal year of Bangladesh runs from:
++ July to June
+- January to December
+- April to March
+- October to September
+> For example, FY2026-27 runs from 1 July 2026 to 30 June 2027.
+
+b | Monetary policy in Bangladesh is formulated by:
++ Bangladesh Bank
+- the Ministry of Finance
+- the National Board of Revenue
+- the Planning Commission
+> The central bank sets policy rates, CRR and other monetary tools.
+
+m | CRR in banking stands for:
++ Cash Reserve Ratio
+- Credit Risk Rating
+- Capital Reserve Requirement
+- Currency Rate Ratio
+> The share of deposits banks must keep with the central bank. SLR = Statutory Liquidity Ratio.
+
+m | If a central bank raises its policy (repo) rate, the usual effect is:
++ borrowing becomes costlier, which helps control inflation
+- inflation increases immediately
+- the money supply grows faster
+- taxes fall
+> It is a contractionary monetary policy tool.
+
+b | The headquarters of the IMF is in:
++ Washington, D.C.
+- New York
+- Geneva
+- London
+> The World Bank is also headquartered in Washington, D.C.
+
+m | The Bank for International Settlements (BIS) is headquartered in:
++ Basel, Switzerland
+- Zurich, Switzerland
+- Frankfurt, Germany
+- Brussels, Belgium
+> The BIS is known as the "central bank of central banks". The Basel Accords are named after this city.
+
+m | The Asian Development Bank (ADB) is headquartered in:
++ Manila
+- Tokyo
+- Beijing
+- Bangkok
+> ADB was founded in 1966.
+
+m | The Asian Infrastructure Investment Bank (AIIB) is headquartered in:
++ Beijing
+- Shanghai
+- Manila
+- Singapore
+> The New Development Bank (BRICS) is in Shanghai.
+
+b | The World Trade Organization (WTO) is headquartered in:
++ Geneva
+- Paris
+- Vienna
+- New York
+> The WTO was established on 1 January 1995.
+
+m | Basel III mainly deals with:
++ bank capital adequacy and liquidity standards
+- environmental protection
+- international trade tariffs
+- aviation safety
+> It introduced LCR and NSFR liquidity ratios and higher capital buffers.
+
+m | Special Drawing Rights (SDR) are issued by:
++ the IMF
+- the World Bank
+- the ADB
+- the BIS
+> The SDR is an international reserve asset based on a basket of major currencies.
+
+m | The length of the Padma Multipurpose Bridge is about:
++ 6.15 km
+- 4.8 km
+- 7.5 km
+- 5.15 km
+> It opened on 25 June 2022.
+
+m | The Constitution of Bangladesh was adopted on:
++ 4 November 1972
+- 16 December 1972
+- 26 March 1972
+- 10 January 1972
+> It took effect on 16 December 1972.
+
+m | Bangladesh became a member of the United Nations on:
++ 17 September 1974
+- 16 December 1972
+- 26 March 1973
+- 25 September 1974
+> It was the 136th member. (Bangabandhu's speech in Bangla at the UN General Assembly was on 25 September 1974.)
+
+m | The capital market regulator in Bangladesh is:
++ BSEC
+- Bangladesh Bank
+- DSE
+- IDRA
+> Bangladesh Securities and Exchange Commission. IDRA regulates insurance.
+
+b | Inflation is most commonly measured using the:
++ Consumer Price Index (CPI)
+- Gross Domestic Product
+- Balance of Payments
+- Human Development Index
+> The CPI tracks the price change of a basket of consumer goods and services.
+
+m | GDP is the market value of:
++ all final goods and services produced within a country in a given period
+- all goods exported by a country
+- all money held by citizens abroad
+- government revenue only
+> GNI adds net primary income from abroad.
+
+m | The currency of Myanmar is:
++ Kyat
+- Ringgit
+- Baht
+- Ngultrum
+> Ringgit = Malaysia, Baht = Thailand, Ngultrum = Bhutan.
+
+m | The permanent secretariat of BIMSTEC is in:
++ Dhaka
+- Kathmandu
+- Colombo
+- Bangkok
+> The SAARC secretariat is in Kathmandu.
+
+b | The SAARC secretariat is located in:
++ Kathmandu
+- Dhaka
+- New Delhi
+- Islamabad
+> SAARC was founded in Dhaka in 1985.
+
+b | The largest single mangrove forest in the world is:
++ the Sundarbans
+- the Amazon
+- Bhitarkanika
+- the Everglades
+> UNESCO declared the Bangladesh part a World Heritage Site in 1997.
+
+m | Banknotes in Bangladesh are printed by The Security Printing Corporation (Bangladesh) Ltd, located in:
++ Gazipur
+- Narayanganj
+- Savar
+- Chattogram
+> It is a subsidiary of Bangladesh Bank.
+
+m | The Bangladesh Bank Taka Museum (Currency Museum) is located at:
++ Mirpur, Dhaka
+- Motijheel, Dhaka
+- Shahbagh, Dhaka
+- Sadarghat, Dhaka
+> It is at the Bangladesh Bank Training Academy premises in Mirpur-2.
+
+m | The member of the World Bank Group that lends to the private sector is the:
++ IFC
+- IDA
+- IBRD
+- ICSID
+> IDA gives concessional loans to poorer countries; ICSID settles investment disputes.
+
+b | Who is known as the "Father of the Computer"?
++ Charles Babbage
+- Alan Turing
+- John von Neumann
+- Blaise Pascal
+> He designed the Analytical Engine.
+
+m | Bangladesh launched its first communication satellite in:
++ 2018
+- 2016
+- 2020
+- 2014
+> It was launched on 12 May 2018 from Florida, USA.
+
+b | During the Liberation War of 1971, Bangladesh was divided into how many sectors?
++ 11
+- 9
+- 12
+- 7
+> The 11 sectors were under the Mujibnagar government.
+
+m | UNESCO declared 21 February as International Mother Language Day in:
++ 1999
+- 2000
+- 1998
+- 2001
+> The declaration was made on 17 November 1999 and first observed in 2000.
+
+m | The highest state award (civilian) of Bangladesh is the:
++ Independence Award (Swadhinata Padak)
+- Ekushey Padak
+- Bir Uttom
+- Begum Rokeya Padak
+> Bir Uttom is a gallantry award.
+
+b | The time zone of Bangladesh is:
++ UTC +6:00
+- UTC +5:30
+- UTC +6:30
+- UTC +5:00
+> Bangladesh Standard Time = GMT + 6.
+
+m | The Bretton Woods Conference of 1944 led to the creation of:
++ the IMF and the World Bank (IBRD)
+- the United Nations and NATO
+- the WTO and the ADB
+- the European Union
+> The WTO came much later (1995), replacing GATT.
+
+m | Euro banknotes and coins entered circulation in:
++ 2002
+- 1999
+- 1995
+- 2005
+> The euro was introduced electronically in 1999; cash came in 2002.
+
+m | Bangladesh's first Export Processing Zone (EPZ) was established in:
++ Chattogram
+- Dhaka (Savar)
+- Mongla
+- Cumilla
+> Chattogram EPZ started in 1983.
+
+m | The Rooppur Nuclear Power Plant is located in:
++ Pabna
+- Kushtia
+- Rajshahi
+- Natore
+> It is at Ishwardi, Pabna, and is being built with Russian cooperation.
+
+m | "Stagflation" refers to:
++ high inflation together with stagnant growth and high unemployment
+- a stable economy with low inflation
+- rapid growth with falling prices
+- a stock market crash
+> The term became common after the oil shocks of the 1970s.
+
+b | The headquarters of the United Nations is in:
++ New York
+- Geneva
+- Paris
+- The Hague
+> The International Court of Justice is in The Hague.
+
+m | Mobile Financial Services (MFS) in Bangladesh are regulated by:
++ Bangladesh Bank
+- BTRC
+- BSEC
+- the Ministry of Commerce
+> Bangladesh Bank issues MFS regulations. BTRC regulates telecom.
+
+m | The Dhaka Stock Exchange was established in:
++ 1954
+- 1971
+- 1995
+- 1962
+> It was first registered as the East Pakistan Stock Exchange. The Chittagong Stock Exchange started in 1995.

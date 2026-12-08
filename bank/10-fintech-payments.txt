@@ -1,0 +1,233 @@
+# Fintech, Payment Systems & CBDC
+@section ICT
+
+b | RTGS stands for:
++ Real Time Gross Settlement
+- Rapid Transfer Gateway System
+- Real Time General Switching
+- Regional Transaction Gross System
+> Bangladesh Bank launched BD-RTGS in 2015 for high-value, time-critical payments.
+
+m | In an RTGS system, payments are settled:
++ individually and in real time
+- in batches at the end of the day
+- on a net basis once a week
+- only by cheque
+> Gross means each transaction is settled on its own, with no netting.
+
+m | BEFTN stands for:
++ Bangladesh Electronic Funds Transfer Network
+- Bangladesh E-Finance Transaction Node
+- Bank Electronic Fund Transfer Network
+- Bangladesh Electronic Foreign Trade Network
+> It handles credit transfers (salary, dividends, bills) and debit transfers.
+
+c | BEFTN settlement is done on a:
++ deferred, net basis in batches
+- real-time gross basis
+- weekly gross basis
+- cash-only basis
+> Unlike RTGS, BEFTN nets transactions and settles them in sessions.
+
+m | NPSB (National Payment Switch Bangladesh) mainly enables:
++ interbank ATM, POS and internet-banking fund transfers
+- stock trading
+- foreign exchange auctions
+- tax collection only
+> It connects different banks' card and online channels.
+
+m | The Bangladesh Automated Clearing House (BACH) has two components:
++ BACPS (automated cheque processing) and BEFTN
+- RTGS and SWIFT
+- NPSB and Bangla QR
+- MFS and Binimoy
+> BACPS clears cheques using images; BEFTN handles electronic transfers.
+
+m | "Binimoy" in Bangladesh is:
++ an interoperable digital transaction platform connecting banks, MFS and other payment providers
+- a stock exchange
+- a cryptocurrency
+- a credit rating agency
+> It was launched by Bangladesh Bank to enable transfers between different banks and MFS providers.
+
+m | Bangla QR is:
++ a common interoperable QR code standard for payments in Bangladesh
+- a national ID card format
+- a type of cheque
+- a mobile phone brand
+> One QR code at a merchant can accept payments from different banks and MFS apps.
+
+m | A CBDC (Central Bank Digital Currency) is:
++ a digital form of a country's fiat money issued and backed by its central bank
+- any cryptocurrency such as Bitcoin
+- a commercial bank's mobile wallet
+- a stablecoin issued by a private company
+> It is a direct liability of the central bank.
+
+m | Which country launched the first nationwide retail CBDC, the "Sand Dollar" (2020)?
++ The Bahamas
+- China
+- Nigeria
+- Sweden
+> China has e-CNY (pilot), Nigeria has eNaira (2021), and Sweden has been testing the e-krona.
+
+m | The eNaira is the CBDC of:
++ Nigeria
+- Kenya
+- Ghana
+- India
+> It was launched in October 2021.
+
+m | A wholesale CBDC is mainly used by:
++ banks and financial institutions for interbank settlement
+- retail shoppers at shops
+- tourists only
+- the stock market only
+> A retail CBDC is for the general public.
+
+m | The key property that makes blockchain records hard to alter is:
++ each block contains the hash of the previous block, on a distributed ledger
+- data is stored on one central server
+- it uses only symmetric encryption
+- records are deleted after one day
+> Changing one block breaks every following hash.
+
+m | Bitcoin uses which consensus mechanism?
++ Proof of Work
+- Proof of Stake
+- Proof of Authority
+- Delegated Proof of Stake
+> Miners solve SHA-256 puzzles.
+
+m | Since "The Merge" in 2022, Ethereum uses:
++ Proof of Stake
+- Proof of Work
+- Proof of Burn
+- Proof of Space
+> Validators stake ETH instead of mining.
+
+m | A smart contract is:
++ self-executing program code stored on a blockchain
+- a paper contract signed digitally
+- a bank loan agreement
+- an SMS banking service
+> It runs automatically when its conditions are met (e.g. on Ethereum).
+
+m | SWIFT stands for:
++ Society for Worldwide Interbank Financial Telecommunication
+- Secure World Interbank Fund Transfer
+- System for Worldwide International Fund Transfer
+- Standard Wire Interbank Funds Transfer
+> SWIFT is a messaging network headquartered in Belgium. It sends payment messages; it does not move money itself.
+
+m | A SWIFT/BIC code is how many characters long?
++ 8 or 11
+- 6 or 9
+- 10 or 12
+- 16
+> 4 bank + 2 country + 2 location (+ 3 for the branch).
+
+m | ISO 20022 is:
++ a global standard for financial messaging
+- an information security standard
+- a quality management standard
+- a card chip standard
+> It uses rich, structured XML-based messages. SWIFT cross-border payments are migrating to it.
+
+m | PCI DSS is a security standard for:
++ organizations that handle payment card data
+- hospital records
+- mobile network operators
+- cloud storage pricing
+> Payment Card Industry Data Security Standard.
+
+m | EMV, the global standard for chip cards, is named after:
++ Europay, Mastercard and Visa
+- Electronic Money Verification
+- Encrypted Mobile Vault
+- European Monetary Value
+> Chip cards are much harder to clone than magnetic-stripe cards.
+
+m | In payment security, tokenization means:
++ replacing the real card number with a surrogate value (token)
+- printing tokens for buses
+- compressing transaction logs
+- converting money into cryptocurrency
+> Even if a merchant is breached, the tokens are useless to attackers.
+
+m | A regulatory sandbox is:
++ a controlled environment where fintech firms test new products under regulator supervision
+- a children's game app
+- a type of firewall
+- a database backup
+> Bangladesh Bank also has a regulatory sandbox framework for fintech.
+
+c | The 2016 Bangladesh Bank cyber heist involved fraudulent payment messages sent through:
++ the SWIFT network, from Bangladesh Bank's account at the Federal Reserve Bank of New York
+- the BEFTN system
+- ATM skimming at local banks
+- a mobile financial service
+> About USD 81 million was transferred to accounts in the Philippines.
+
+b | KYC in banking stands for:
++ Know Your Customer
+- Keep Your Card
+- Key Yield Calculation
+- Know Your Credit
+> Customer identity verification; e-KYC does this digitally.
+
+m | In Bangladesh, the agency responsible for receiving and analyzing suspicious transaction reports (anti-money laundering) is:
++ BFIU (Bangladesh Financial Intelligence Unit)
+- BTRC
+- BSEC
+- NBR
+> BFIU is the central agency for AML/CFT.
+
+m | RegTech refers to:
++ technology that helps institutions meet regulatory compliance requirements
+- registration of telephone numbers
+- regional technology parks
+- a programming language
+> Examples include automated AML monitoring and regulatory reporting.
+
+m | Open banking means:
++ banks sharing customer data with authorized third parties through APIs, with the customer's consent
+- banks open 24 hours
+- banks without any security
+- publishing all account balances publicly
+> It enables new fintech services built on bank data.
+
+m | Hyperledger Fabric is an example of a:
++ permissioned (private) blockchain
+- public permissionless blockchain
+- cryptocurrency exchange
+- hardware wallet
+> Only known, authorized participants can join.
+
+m | Which is an example of a Mobile Financial Service (MFS) in Bangladesh?
++ bKash
+- SWIFT
+- BEFTN
+- Visa
+> Other examples are Nagad and Rocket.
+
+c | Double spending is a problem in digital currencies where:
++ the same digital token is spent more than once
+- a user pays twice the price
+- a bank charges two fees
+- a transaction is stored in two databases intentionally
+> Blockchain consensus or a central ledger prevents it.
+
+m | A cryptocurrency whose value is pegged to a reserve asset such as the US dollar is called a:
++ Stablecoin
+- Altcoin
+- Memecoin
+- CBDC
+> Examples are USDT and USDC. A CBDC is issued by a central bank, not a private firm.
+
+m | Which payment system is best for a large, urgent interbank payment that needs immediate finality?
++ RTGS
+- BEFTN
+- Cheque clearing (BACPS)
+- Postal money order
+> RTGS settles immediately and irrevocably.

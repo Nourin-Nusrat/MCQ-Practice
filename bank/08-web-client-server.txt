@@ -1,0 +1,184 @@
+# Web, Internet & Client-Server
+@section ICT
+
+b | HTML stands for:
++ HyperText Markup Language
+- High Transfer Markup Language
+- HyperText Machine Language
+- Hyperlink and Text Markup Language
+> HTML defines the structure of web pages.
+
+b | The World Wide Web was invented by:
++ Tim Berners-Lee
+- Vint Cerf
+- Bill Gates
+- Charles Babbage
+> At CERN in 1989. Vint Cerf co-designed TCP/IP.
+
+m | HTTP is called a stateless protocol because:
++ each request is independent and the server keeps no memory of previous requests
+- it does not use TCP
+- it cannot transfer images
+- it always encrypts data
+> State is added on top with cookies, sessions or tokens.
+
+b | HTTP status code 404 means:
++ Not Found
+- Internal Server Error
+- Forbidden
+- OK
+> 200 OK, 301 Moved Permanently, 403 Forbidden, 404 Not Found, 500 Internal Server Error.
+
+m | HTTP status code 500 means:
+- Not Found
++ Internal Server Error
+- Bad Request
+- Unauthorized
+> 5xx codes are server-side errors; 4xx codes are client errors.
+
+m | Which HTTP method is used to retrieve data and should not change server state?
++ GET
+- POST
+- DELETE
+- PUT
+> GET is safe and idempotent. POST usually creates resources.
+
+m | Which HTTP method is used to partially update a resource?
+- PUT
++ PATCH
+- GET
+- HEAD
+> PUT replaces the whole resource; PATCH modifies part of it.
+
+b | CSS is mainly used for:
++ styling and layout of web pages
+- database queries
+- server-side logic
+- network routing
+> Cascading Style Sheets control colours, fonts and layout.
+
+m | Which of the following is a server-side scripting language?
++ PHP
+- HTML
+- CSS
+- XML
+> PHP runs on the server and sends HTML to the browser.
+
+m | A cookie is:
++ a small piece of data a website stores in the user's browser
+- a type of virus
+- a server-side database
+- a compressed image
+> Cookies are used for sessions, preferences and tracking.
+
+m | REST APIs most commonly exchange data in which format?
++ JSON
+- DOCX
+- BMP
+- MP4
+> JSON is lightweight and easy to parse. XML is also used.
+
+b | JSON stands for:
++ JavaScript Object Notation
+- Java Standard Object Network
+- JavaScript Online Network
+- Joint Syntax Object Notation
+> A text format of key-value pairs and arrays.
+
+m | The three layers of a classic three-tier architecture are:
++ presentation, application (business logic) and data
+- client, router and switch
+- HTML, CSS and JavaScript
+- input, process and output
+> Each tier can be developed and scaled independently.
+
+m | A thin client is a computer that:
++ depends heavily on a server for processing and storage
+- has no network connection
+- runs every application locally
+- is a server with a slim case
+> Web browsers and terminal clients are thin clients.
+
+m | AJAX allows a web page to:
++ exchange data with the server asynchronously without reloading the whole page
+- run without a browser
+- compile Java code
+- block all scripts
+> Asynchronous JavaScript and XML (today usually JSON via fetch).
+
+m | In the URL https://www.bb.org.bd/about, which part is the protocol (scheme)?
++ https
+- www
+- bb.org.bd
+- /about
+> The scheme comes before ://.
+
+m | In www.bb.org.bd, the top-level domain (TLD) is:
+- www
+- bb
+- org
++ bd
+> .bd is the country-code TLD for Bangladesh.
+
+m | Which of the following is web server software?
++ Nginx
+- MySQL
+- React
+- Git
+> Nginx and Apache HTTP Server are web servers. React is a front-end library.
+
+m | Which protocol is used to send email between mail servers?
++ SMTP
+- POP3
+- IMAP
+- FTP
+> SMTP sends; POP3 and IMAP retrieve mail from a mailbox.
+
+b | Which HTML tag creates the largest heading?
++ <h1>
+- <h6>
+- <head>
+- <heading>
+> Headings run from h1 (largest) to h6 (smallest).
+
+m | A CDN (Content Delivery Network) mainly helps by:
++ serving content from servers close to the user, reducing latency
+- encrypting databases
+- replacing DNS
+- compiling web pages
+> CDNs cache static content at edge locations worldwide.
+
+c | CORS (Cross-Origin Resource Sharing) is:
++ a browser mechanism, using HTTP headers, that controls requests to a different origin
+- a database replication method
+- a CSS layout system
+- a type of DDoS attack
+> The server must send headers such as Access-Control-Allow-Origin to allow a cross-origin request.
+
+m | Which HTML tag is used to create a hyperlink?
++ <a>
+- <link>
+- <href>
+- <url>
+> <a href="...">text</a>. The <link> tag connects external resources such as CSS.
+
+m | In a client-server model, which side usually initiates the request?
++ Client
+- Server
+- Router
+- DNS
+> The client requests; the server listens and responds.
+
+c | Which HTTP header is used to send a JWT or bearer token in REST APIs?
++ Authorization
+- Content-Type
+- Accept
+- Host
+> Example: Authorization: Bearer <token>.
+
+m | HTTP/2's main improvement over HTTP/1.1 is:
++ multiplexing several requests over one connection
+- removing TCP
+- using port 21
+- plain-text headers only
+> HTTP/2 adds binary framing, multiplexing and header compression.

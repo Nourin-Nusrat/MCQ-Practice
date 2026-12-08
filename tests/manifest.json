@@ -1,0 +1,113 @@
+{
+ "packVersion": 1,
+ "tests": [
+  {
+   "id": "topic-data-structures",
+   "version": 1,
+   "file": "topic-data-structures.json",
+   "title": "[ICT] Data Structures & Algorithms (34 Q)"
+  },
+  {
+   "id": "topic-digital-logic",
+   "version": 1,
+   "file": "topic-digital-logic.json",
+   "title": "[ICT] Digital Logic & Number Systems (31 Q)"
+  },
+  {
+   "id": "topic-programming",
+   "version": 1,
+   "file": "topic-programming.json",
+   "title": "[ICT] Structured & OOP Programming (33 Q)"
+  },
+  {
+   "id": "topic-software-engineering",
+   "version": 1,
+   "file": "topic-software-engineering.json",
+   "title": "[ICT] Software Engineering (25 Q)"
+  },
+  {
+   "id": "topic-dbms",
+   "version": 1,
+   "file": "topic-dbms.json",
+   "title": "[ICT] Database Management Systems (34 Q)"
+  },
+  {
+   "id": "topic-networking",
+   "version": 1,
+   "file": "topic-networking.json",
+   "title": "[ICT] Networking & Data Communication (44 Q)"
+  },
+  {
+   "id": "topic-operating-systems",
+   "version": 1,
+   "file": "topic-operating-systems.json",
+   "title": "[ICT] Operating Systems (28 Q)"
+  },
+  {
+   "id": "topic-web-client-server",
+   "version": 1,
+   "file": "topic-web-client-server.json",
+   "title": "[ICT] Web, Internet & Client-Server (26 Q)"
+  },
+  {
+   "id": "topic-cybersecurity",
+   "version": 1,
+   "file": "topic-cybersecurity.json",
+   "title": "[ICT] Cybersecurity & Secure Programming (38 Q)"
+  },
+  {
+   "id": "topic-fintech-payments",
+   "version": 1,
+   "file": "topic-fintech-payments.json",
+   "title": "[ICT] Fintech, Payment Systems & CBDC (33 Q)"
+  },
+  {
+   "id": "topic-cloud-bigdata-emerging",
+   "version": 1,
+   "file": "topic-cloud-bigdata-emerging.json",
+   "title": "[ICT] Cloud, Data Centre, Big Data & Emerging Tech (30 Q)"
+  },
+  {
+   "id": "topic-general-knowledge",
+   "version": 1,
+   "file": "topic-general-knowledge.json",
+   "title": "[GK] General Knowledge (42 Q)"
+  },
+  {
+   "id": "topic-iq-math",
+   "version": 1,
+   "file": "topic-iq-math.json",
+   "title": "[IQ] IQ & Mathematics (86 Q)"
+  },
+  {
+   "id": "model-01",
+   "version": 1,
+   "file": "model-01.json",
+   "title": "AD ICT Model Test 01 (100 marks)"
+  },
+  {
+   "id": "model-02",
+   "version": 1,
+   "file": "model-02.json",
+   "title": "AD ICT Model Test 02 (100 marks)"
+  },
+  {
+   "id": "model-03",
+   "version": 1,
+   "file": "model-03.json",
+   "title": "AD ICT Model Test 03 (100 marks)"
+  },
+  {
+   "id": "model-04",
+   "version": 1,
+   "file": "model-04.json",
+   "title": "AD ICT Model Test 04 (100 marks)"
+  },
+  {
+   "id": "critical-mix",
+   "version": 1,
+   "file": "critical-mix.json",
+   "title": "Critical-only Mix (58 Q)"
+  }
+ ]
+}

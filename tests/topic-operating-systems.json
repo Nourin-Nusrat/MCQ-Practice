@@ -1,0 +1,401 @@
+{
+ "id": "topic-operating-systems",
+ "title": "[ICT] Operating Systems (28 Q)",
+ "version": 1,
+ "durationMin": 28,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "operating-systems-001",
+   "topic": "Operating Systems",
+   "level": "basic",
+   "q": "A program in execution is called a:",
+   "options": [
+    "Process",
+    "Thread",
+    "File",
+    "Kernel"
+   ],
+   "answer": 0,
+   "explain": "A process has its own address space, registers and state."
+  },
+  {
+   "id": "operating-systems-002",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "A thread is often called a:",
+   "options": [
+    "lightweight process",
+    "heavyweight process",
+    "system call",
+    "interrupt"
+   ],
+   "answer": 0,
+   "explain": "Threads of one process share code, data and files but have their own stack and registers."
+  },
+  {
+   "id": "operating-systems-003",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+   "options": [
+    "Mutual exclusion",
+    "Hold and wait",
+    "No preemption",
+    "Starvation"
+   ],
+   "answer": 3,
+   "explain": "The four Coffman conditions are mutual exclusion, hold and wait, no preemption and circular wait."
+  },
+  {
+   "id": "operating-systems-004",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "The Banker's algorithm is used for:",
+   "options": [
+    "deadlock avoidance",
+    "deadlock detection only",
+    "page replacement",
+    "disk scheduling"
+   ],
+   "answer": 0,
+   "explain": "It grants a request only if the system stays in a safe state."
+  },
+  {
+   "id": "operating-systems-005",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Round Robin scheduling uses a fixed:",
+   "options": [
+    "time quantum (time slice)",
+    "priority number",
+    "burst estimate",
+    "arrival order only"
+   ],
+   "answer": 0,
+   "explain": "Each process runs for at most one quantum, then goes to the back of the ready queue."
+  },
+  {
+   "id": "operating-systems-006",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "Processes P1 (burst 24), P2 (burst 3) and P3 (burst 3) all arrive at time 0 in that order. What is the average waiting time under FCFS?",
+   "options": [
+    "3",
+    "17",
+    "13",
+    "27"
+   ],
+   "answer": 1,
+   "explain": "Waiting times are 0, 24 and 27. (0 + 24 + 27)/3 = 17."
+  },
+  {
+   "id": "operating-systems-007",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "For the same processes (P1 = 24, P2 = 3, P3 = 3, all at time 0), what is the average waiting time under non-preemptive SJF?",
+   "options": [
+    "3",
+    "17",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Order P2, P3, P1. Waiting times are 0, 3 and 6. Average = 3."
+  },
+  {
+   "id": "operating-systems-008",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Belady's anomaly can occur with which page replacement algorithm?",
+   "options": [
+    "FIFO",
+    "LRU",
+    "Optimal",
+    "LFU with aging"
+   ],
+   "answer": 0,
+   "explain": "With FIFO, adding more frames can sometimes increase page faults."
+  },
+  {
+   "id": "operating-systems-009",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which page replacement algorithm gives the minimum page faults but cannot be implemented in practice?",
+   "options": [
+    "Optimal (OPT)",
+    "FIFO",
+    "LRU",
+    "Clock"
+   ],
+   "answer": 0,
+   "explain": "OPT replaces the page not needed for the longest time in the future, which requires knowing the future."
+  },
+  {
+   "id": "operating-systems-010",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Thrashing occurs when:",
+   "options": [
+    "the system spends more time paging than executing processes",
+    "the CPU overheats",
+    "the disk is full",
+    "too few processes are running"
+   ],
+   "answer": 0,
+   "explain": "Too little memory per process causes constant page faults."
+  },
+  {
+   "id": "operating-systems-011",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Virtual memory is commonly implemented using:",
+   "options": [
+    "demand paging",
+    "spooling",
+    "buffering only",
+    "direct memory access"
+   ],
+   "answer": 0,
+   "explain": "Pages are loaded only when referenced."
+  },
+  {
+   "id": "operating-systems-012",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Paging suffers from which type of fragmentation?",
+   "options": [
+    "Internal fragmentation",
+    "External fragmentation",
+    "Both, equally",
+    "Neither"
+   ],
+   "answer": 0,
+   "explain": "The last page of a process may be partly empty. Segmentation suffers from external fragmentation."
+  },
+  {
+   "id": "operating-systems-013",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "A semaphore is mainly used for:",
+   "options": [
+    "process synchronization",
+    "memory allocation",
+    "disk formatting",
+    "file compression"
+   ],
+   "answer": 0,
+   "explain": "wait (P) and signal (V) operations control access to shared resources."
+  },
+  {
+   "id": "operating-systems-014",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which of the following is NOT a requirement of a critical-section solution?",
+   "options": [
+    "Mutual exclusion",
+    "Progress",
+    "Bounded waiting",
+    "Preemption"
+   ],
+   "answer": 3,
+   "explain": "A valid solution needs mutual exclusion, progress and bounded waiting."
+  },
+  {
+   "id": "operating-systems-015",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "A context switch means:",
+   "options": [
+    "saving the state of one process and loading the state of another",
+    "switching from user to admin account",
+    "changing the OS",
+    "rebooting the computer"
+   ],
+   "answer": 0,
+   "explain": "It is pure overhead; no useful work is done during the switch."
+  },
+  {
+   "id": "operating-systems-016",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "When an I/O operation completes, a blocked (waiting) process moves to the:",
+   "options": [
+    "Ready state",
+    "Running state",
+    "Terminated state",
+    "New state"
+   ],
+   "answer": 0,
+   "explain": "It must wait in the ready queue for the scheduler to give it the CPU."
+  },
+  {
+   "id": "operating-systems-017",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "A zombie process is a process that:",
+   "options": [
+    "has finished executing but still has an entry in the process table",
+    "is running in an infinite loop",
+    "has no parent and is still running",
+    "is waiting for I/O"
+   ],
+   "answer": 0,
+   "explain": "Its parent has not yet read its exit status with wait()."
+  },
+  {
+   "id": "operating-systems-018",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "The TLB (Translation Lookaside Buffer) is a:",
+   "options": [
+    "cache of recent page table entries",
+    "type of hard disk",
+    "CPU register for the stack",
+    "network buffer"
+   ],
+   "answer": 0,
+   "explain": "A TLB hit avoids an extra memory access for the page table."
+  },
+  {
+   "id": "operating-systems-019",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Spooling is commonly used for:",
+   "options": [
+    "printers",
+    "CPU registers",
+    "the ALU",
+    "the cache"
+   ],
+   "answer": 0,
+   "explain": "Jobs are queued on disk and sent to the slow printer one at a time."
+  },
+  {
+   "id": "operating-systems-020",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "The key requirement of a real-time operating system is:",
+   "options": [
+    "guaranteed response within strict deadlines",
+    "best graphics",
+    "maximum throughput",
+    "multi-user support"
+   ],
+   "answer": 0,
+   "explain": "Hard real-time systems (e.g. avionics) must never miss deadlines."
+  },
+  {
+   "id": "operating-systems-021",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "A system uses 32-bit logical addresses and 4 KB pages. How many bits are used for the page offset?",
+   "options": [
+    "10",
+    "12",
+    "20",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "4 KB = 2^12 bytes, so 12 offset bits. The remaining 20 bits give the page number."
+  },
+  {
+   "id": "operating-systems-022",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "In Unix/Linux, the fork() system call:",
+   "options": [
+    "creates a new child process",
+    "terminates a process",
+    "loads a new program into the current process",
+    "allocates memory"
+   ],
+   "answer": 0,
+   "explain": "fork() returns 0 in the child and the child's PID in the parent. exec() loads a new program."
+  },
+  {
+   "id": "operating-systems-023",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "In Linux, chmod 755 file gives which permissions?",
+   "options": [
+    "owner rwx, group r-x, others r-x",
+    "owner rw-, group r--, others r--",
+    "owner rwx, group rwx, others r-x",
+    "owner r-x, group rwx, others rwx"
+   ],
+   "answer": 0,
+   "explain": "7 = 4+2+1 = rwx, 5 = 4+1 = r-x."
+  },
+  {
+   "id": "operating-systems-024",
+   "topic": "Operating Systems",
+   "level": "basic",
+   "q": "Which Linux command shows the current working directory?",
+   "options": [
+    "ls",
+    "pwd",
+    "cd",
+    "dir -p"
+   ],
+   "answer": 1,
+   "explain": "pwd = print working directory."
+  },
+  {
+   "id": "operating-systems-025",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "The core part of an operating system that stays in memory and manages resources is the:",
+   "options": [
+    "Kernel",
+    "Shell",
+    "Compiler",
+    "BIOS"
+   ],
+   "answer": 0,
+   "explain": "The shell is the user interface; the kernel manages CPU, memory and devices."
+  },
+  {
+   "id": "operating-systems-026",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which scheduling algorithm can cause starvation of long processes?",
+   "options": [
+    "Shortest Job First (SJF)",
+    "First Come First Served",
+    "Round Robin",
+    "None of these"
+   ],
+   "answer": 0,
+   "explain": "Short jobs keep jumping ahead. Aging solves starvation."
+  },
+  {
+   "id": "operating-systems-027",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "Using FIFO page replacement with 3 frames (initially empty), how many page faults occur for the reference string 1 2 3 4 1 2 5 1 2 3 4 5?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "FIFO with 3 frames on this classic string gives 9 faults; with 4 frames it gives 10 (Belady's anomaly)."
+  },
+  {
+   "id": "operating-systems-028",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which of these is an example of a multi-user, multitasking operating system?",
+   "options": [
+    "Linux",
+    "MS-DOS",
+    "CP/M",
+    "BIOS"
+   ],
+   "answer": 0,
+   "explain": "MS-DOS is single-user, single-tasking."
+  }
+ ]
+}

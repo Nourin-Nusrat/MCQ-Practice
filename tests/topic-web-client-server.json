@@ -1,0 +1,373 @@
+{
+ "id": "topic-web-client-server",
+ "title": "[ICT] Web, Internet & Client-Server (26 Q)",
+ "version": 1,
+ "durationMin": 26,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "web-client-server-001",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "HTML stands for:",
+   "options": [
+    "HyperText Markup Language",
+    "High Transfer Markup Language",
+    "HyperText Machine Language",
+    "Hyperlink and Text Markup Language"
+   ],
+   "answer": 0,
+   "explain": "HTML defines the structure of web pages."
+  },
+  {
+   "id": "web-client-server-002",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "The World Wide Web was invented by:",
+   "options": [
+    "Tim Berners-Lee",
+    "Vint Cerf",
+    "Bill Gates",
+    "Charles Babbage"
+   ],
+   "answer": 0,
+   "explain": "At CERN in 1989. Vint Cerf co-designed TCP/IP."
+  },
+  {
+   "id": "web-client-server-003",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "HTTP is called a stateless protocol because:",
+   "options": [
+    "each request is independent and the server keeps no memory of previous requests",
+    "it does not use TCP",
+    "it cannot transfer images",
+    "it always encrypts data"
+   ],
+   "answer": 0,
+   "explain": "State is added on top with cookies, sessions or tokens."
+  },
+  {
+   "id": "web-client-server-004",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "HTTP status code 404 means:",
+   "options": [
+    "Not Found",
+    "Internal Server Error",
+    "Forbidden",
+    "OK"
+   ],
+   "answer": 0,
+   "explain": "200 OK, 301 Moved Permanently, 403 Forbidden, 404 Not Found, 500 Internal Server Error."
+  },
+  {
+   "id": "web-client-server-005",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "HTTP status code 500 means:",
+   "options": [
+    "Not Found",
+    "Internal Server Error",
+    "Bad Request",
+    "Unauthorized"
+   ],
+   "answer": 1,
+   "explain": "5xx codes are server-side errors; 4xx codes are client errors."
+  },
+  {
+   "id": "web-client-server-006",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which HTTP method is used to retrieve data and should not change server state?",
+   "options": [
+    "GET",
+    "POST",
+    "DELETE",
+    "PUT"
+   ],
+   "answer": 0,
+   "explain": "GET is safe and idempotent. POST usually creates resources."
+  },
+  {
+   "id": "web-client-server-007",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which HTTP method is used to partially update a resource?",
+   "options": [
+    "PUT",
+    "PATCH",
+    "GET",
+    "HEAD"
+   ],
+   "answer": 1,
+   "explain": "PUT replaces the whole resource; PATCH modifies part of it."
+  },
+  {
+   "id": "web-client-server-008",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "CSS is mainly used for:",
+   "options": [
+    "styling and layout of web pages",
+    "database queries",
+    "server-side logic",
+    "network routing"
+   ],
+   "answer": 0,
+   "explain": "Cascading Style Sheets control colours, fonts and layout."
+  },
+  {
+   "id": "web-client-server-009",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which of the following is a server-side scripting language?",
+   "options": [
+    "PHP",
+    "HTML",
+    "CSS",
+    "XML"
+   ],
+   "answer": 0,
+   "explain": "PHP runs on the server and sends HTML to the browser."
+  },
+  {
+   "id": "web-client-server-010",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "A cookie is:",
+   "options": [
+    "a small piece of data a website stores in the user's browser",
+    "a type of virus",
+    "a server-side database",
+    "a compressed image"
+   ],
+   "answer": 0,
+   "explain": "Cookies are used for sessions, preferences and tracking."
+  },
+  {
+   "id": "web-client-server-011",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "REST APIs most commonly exchange data in which format?",
+   "options": [
+    "JSON",
+    "DOCX",
+    "BMP",
+    "MP4"
+   ],
+   "answer": 0,
+   "explain": "JSON is lightweight and easy to parse. XML is also used."
+  },
+  {
+   "id": "web-client-server-012",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "JSON stands for:",
+   "options": [
+    "JavaScript Object Notation",
+    "Java Standard Object Network",
+    "JavaScript Online Network",
+    "Joint Syntax Object Notation"
+   ],
+   "answer": 0,
+   "explain": "A text format of key-value pairs and arrays."
+  },
+  {
+   "id": "web-client-server-013",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "The three layers of a classic three-tier architecture are:",
+   "options": [
+    "presentation, application (business logic) and data",
+    "client, router and switch",
+    "HTML, CSS and JavaScript",
+    "input, process and output"
+   ],
+   "answer": 0,
+   "explain": "Each tier can be developed and scaled independently."
+  },
+  {
+   "id": "web-client-server-014",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "A thin client is a computer that:",
+   "options": [
+    "depends heavily on a server for processing and storage",
+    "has no network connection",
+    "runs every application locally",
+    "is a server with a slim case"
+   ],
+   "answer": 0,
+   "explain": "Web browsers and terminal clients are thin clients."
+  },
+  {
+   "id": "web-client-server-015",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "AJAX allows a web page to:",
+   "options": [
+    "exchange data with the server asynchronously without reloading the whole page",
+    "run without a browser",
+    "compile Java code",
+    "block all scripts"
+   ],
+   "answer": 0,
+   "explain": "Asynchronous JavaScript and XML (today usually JSON via fetch)."
+  },
+  {
+   "id": "web-client-server-016",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "In the URL https://www.bb.org.bd/about, which part is the protocol (scheme)?",
+   "options": [
+    "https",
+    "www",
+    "bb.org.bd",
+    "/about"
+   ],
+   "answer": 0,
+   "explain": "The scheme comes before ://."
+  },
+  {
+   "id": "web-client-server-017",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "In www.bb.org.bd, the top-level domain (TLD) is:",
+   "options": [
+    "www",
+    "bb",
+    "org",
+    "bd"
+   ],
+   "answer": 3,
+   "explain": ".bd is the country-code TLD for Bangladesh."
+  },
+  {
+   "id": "web-client-server-018",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which of the following is web server software?",
+   "options": [
+    "Nginx",
+    "MySQL",
+    "React",
+    "Git"
+   ],
+   "answer": 0,
+   "explain": "Nginx and Apache HTTP Server are web servers. React is a front-end library."
+  },
+  {
+   "id": "web-client-server-019",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which protocol is used to send email between mail servers?",
+   "options": [
+    "SMTP",
+    "POP3",
+    "IMAP",
+    "FTP"
+   ],
+   "answer": 0,
+   "explain": "SMTP sends; POP3 and IMAP retrieve mail from a mailbox."
+  },
+  {
+   "id": "web-client-server-020",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "Which HTML tag creates the largest heading?",
+   "options": [
+    "<h1>",
+    "<h6>",
+    "<head>",
+    "<heading>"
+   ],
+   "answer": 0,
+   "explain": "Headings run from h1 (largest) to h6 (smallest)."
+  },
+  {
+   "id": "web-client-server-021",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "A CDN (Content Delivery Network) mainly helps by:",
+   "options": [
+    "serving content from servers close to the user, reducing latency",
+    "encrypting databases",
+    "replacing DNS",
+    "compiling web pages"
+   ],
+   "answer": 0,
+   "explain": "CDNs cache static content at edge locations worldwide."
+  },
+  {
+   "id": "web-client-server-022",
+   "topic": "Web, Internet & Client-Server",
+   "level": "critical",
+   "q": "CORS (Cross-Origin Resource Sharing) is:",
+   "options": [
+    "a browser mechanism, using HTTP headers, that controls requests to a different origin",
+    "a database replication method",
+    "a CSS layout system",
+    "a type of DDoS attack"
+   ],
+   "answer": 0,
+   "explain": "The server must send headers such as Access-Control-Allow-Origin to allow a cross-origin request."
+  },
+  {
+   "id": "web-client-server-023",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which HTML tag is used to create a hyperlink?",
+   "options": [
+    "<a>",
+    "<link>",
+    "<href>",
+    "<url>"
+   ],
+   "answer": 0,
+   "explain": "<a href=\"...\">text</a>. The <link> tag connects external resources such as CSS."
+  },
+  {
+   "id": "web-client-server-024",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "In a client-server model, which side usually initiates the request?",
+   "options": [
+    "Client",
+    "Server",
+    "Router",
+    "DNS"
+   ],
+   "answer": 0,
+   "explain": "The client requests; the server listens and responds."
+  },
+  {
+   "id": "web-client-server-025",
+   "topic": "Web, Internet & Client-Server",
+   "level": "critical",
+   "q": "Which HTTP header is used to send a JWT or bearer token in REST APIs?",
+   "options": [
+    "Authorization",
+    "Content-Type",
+    "Accept",
+    "Host"
+   ],
+   "answer": 0,
+   "explain": "Example: Authorization: Bearer <token>."
+  },
+  {
+   "id": "web-client-server-026",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "HTTP/2's main improvement over HTTP/1.1 is:",
+   "options": [
+    "multiplexing several requests over one connection",
+    "removing TCP",
+    "using port 21",
+    "plain-text headers only"
+   ],
+   "answer": 0,
+   "explain": "HTTP/2 adds binary framing, multiplexing and header compression."
+  }
+ ]
+}

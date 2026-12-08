@@ -1,0 +1,597 @@
+{
+ "id": "topic-general-knowledge",
+ "title": "[GK] General Knowledge (42 Q)",
+ "version": 1,
+ "durationMin": 42,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "general-knowledge-001",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh Bank was established (with effect from):",
+   "options": [
+    "16 December 1971",
+    "26 March 1971",
+    "16 December 1972",
+    "4 March 1972"
+   ],
+   "answer": 0,
+   "explain": "It was created by the Bangladesh Bank Order 1972 (President's Order No. 127), effective from 16 December 1971."
+  },
+  {
+   "id": "general-knowledge-002",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Who was the first Governor of Bangladesh Bank?",
+   "options": [
+    "A. N. M. Hamidullah",
+    "A. K. N. Ahmed",
+    "Lutfar Rahman Sarkar",
+    "M. Nurul Islam"
+   ],
+   "answer": 0,
+   "explain": "A. N. M. Hamidullah was the first governor (1972-74)."
+  },
+  {
+   "id": "general-knowledge-003",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The head office of Bangladesh Bank is located at:",
+   "options": [
+    "Motijheel, Dhaka",
+    "Agargaon, Dhaka",
+    "Gulshan, Dhaka",
+    "Chattogram"
+   ],
+   "answer": 0,
+   "explain": "The head office is in the Motijheel commercial area."
+  },
+  {
+   "id": "general-knowledge-004",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Taka was introduced as the currency of Bangladesh on:",
+   "options": [
+    "4 March 1972",
+    "16 December 1971",
+    "26 March 1972",
+    "1 January 1973"
+   ],
+   "answer": 0,
+   "explain": "Bangladeshi Taka notes were introduced on 4 March 1972."
+  },
+  {
+   "id": "general-knowledge-005",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The fiscal year of Bangladesh runs from:",
+   "options": [
+    "July to June",
+    "January to December",
+    "April to March",
+    "October to September"
+   ],
+   "answer": 0,
+   "explain": "For example, FY2026-27 runs from 1 July 2026 to 30 June 2027."
+  },
+  {
+   "id": "general-knowledge-006",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "Monetary policy in Bangladesh is formulated by:",
+   "options": [
+    "Bangladesh Bank",
+    "the Ministry of Finance",
+    "the National Board of Revenue",
+    "the Planning Commission"
+   ],
+   "answer": 0,
+   "explain": "The central bank sets policy rates, CRR and other monetary tools."
+  },
+  {
+   "id": "general-knowledge-007",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "CRR in banking stands for:",
+   "options": [
+    "Cash Reserve Ratio",
+    "Credit Risk Rating",
+    "Capital Reserve Requirement",
+    "Currency Rate Ratio"
+   ],
+   "answer": 0,
+   "explain": "The share of deposits banks must keep with the central bank. SLR = Statutory Liquidity Ratio."
+  },
+  {
+   "id": "general-knowledge-008",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "If a central bank raises its policy (repo) rate, the usual effect is:",
+   "options": [
+    "borrowing becomes costlier, which helps control inflation",
+    "inflation increases immediately",
+    "the money supply grows faster",
+    "taxes fall"
+   ],
+   "answer": 0,
+   "explain": "It is a contractionary monetary policy tool."
+  },
+  {
+   "id": "general-knowledge-009",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The headquarters of the IMF is in:",
+   "options": [
+    "Washington, D.C.",
+    "New York",
+    "Geneva",
+    "London"
+   ],
+   "answer": 0,
+   "explain": "The World Bank is also headquartered in Washington, D.C."
+  },
+  {
+   "id": "general-knowledge-010",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Bank for International Settlements (BIS) is headquartered in:",
+   "options": [
+    "Basel, Switzerland",
+    "Zurich, Switzerland",
+    "Frankfurt, Germany",
+    "Brussels, Belgium"
+   ],
+   "answer": 0,
+   "explain": "The BIS is known as the \"central bank of central banks\". The Basel Accords are named after this city."
+  },
+  {
+   "id": "general-knowledge-011",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Asian Development Bank (ADB) is headquartered in:",
+   "options": [
+    "Manila",
+    "Tokyo",
+    "Beijing",
+    "Bangkok"
+   ],
+   "answer": 0,
+   "explain": "ADB was founded in 1966."
+  },
+  {
+   "id": "general-knowledge-012",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Asian Infrastructure Investment Bank (AIIB) is headquartered in:",
+   "options": [
+    "Beijing",
+    "Shanghai",
+    "Manila",
+    "Singapore"
+   ],
+   "answer": 0,
+   "explain": "The New Development Bank (BRICS) is in Shanghai."
+  },
+  {
+   "id": "general-knowledge-013",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The World Trade Organization (WTO) is headquartered in:",
+   "options": [
+    "Geneva",
+    "Paris",
+    "Vienna",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "The WTO was established on 1 January 1995."
+  },
+  {
+   "id": "general-knowledge-014",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Basel III mainly deals with:",
+   "options": [
+    "bank capital adequacy and liquidity standards",
+    "environmental protection",
+    "international trade tariffs",
+    "aviation safety"
+   ],
+   "answer": 0,
+   "explain": "It introduced LCR and NSFR liquidity ratios and higher capital buffers."
+  },
+  {
+   "id": "general-knowledge-015",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Special Drawing Rights (SDR) are issued by:",
+   "options": [
+    "the IMF",
+    "the World Bank",
+    "the ADB",
+    "the BIS"
+   ],
+   "answer": 0,
+   "explain": "The SDR is an international reserve asset based on a basket of major currencies."
+  },
+  {
+   "id": "general-knowledge-016",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The length of the Padma Multipurpose Bridge is about:",
+   "options": [
+    "6.15 km",
+    "4.8 km",
+    "7.5 km",
+    "5.15 km"
+   ],
+   "answer": 0,
+   "explain": "It opened on 25 June 2022."
+  },
+  {
+   "id": "general-knowledge-017",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Constitution of Bangladesh was adopted on:",
+   "options": [
+    "4 November 1972",
+    "16 December 1972",
+    "26 March 1972",
+    "10 January 1972"
+   ],
+   "answer": 0,
+   "explain": "It took effect on 16 December 1972."
+  },
+  {
+   "id": "general-knowledge-018",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh became a member of the United Nations on:",
+   "options": [
+    "17 September 1974",
+    "16 December 1972",
+    "26 March 1973",
+    "25 September 1974"
+   ],
+   "answer": 0,
+   "explain": "It was the 136th member. (Bangabandhu's speech in Bangla at the UN General Assembly was on 25 September 1974.)"
+  },
+  {
+   "id": "general-knowledge-019",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The capital market regulator in Bangladesh is:",
+   "options": [
+    "BSEC",
+    "Bangladesh Bank",
+    "DSE",
+    "IDRA"
+   ],
+   "answer": 0,
+   "explain": "Bangladesh Securities and Exchange Commission. IDRA regulates insurance."
+  },
+  {
+   "id": "general-knowledge-020",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "Inflation is most commonly measured using the:",
+   "options": [
+    "Consumer Price Index (CPI)",
+    "Gross Domestic Product",
+    "Balance of Payments",
+    "Human Development Index"
+   ],
+   "answer": 0,
+   "explain": "The CPI tracks the price change of a basket of consumer goods and services."
+  },
+  {
+   "id": "general-knowledge-021",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "GDP is the market value of:",
+   "options": [
+    "all final goods and services produced within a country in a given period",
+    "all goods exported by a country",
+    "all money held by citizens abroad",
+    "government revenue only"
+   ],
+   "answer": 0,
+   "explain": "GNI adds net primary income from abroad."
+  },
+  {
+   "id": "general-knowledge-022",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The currency of Myanmar is:",
+   "options": [
+    "Kyat",
+    "Ringgit",
+    "Baht",
+    "Ngultrum"
+   ],
+   "answer": 0,
+   "explain": "Ringgit = Malaysia, Baht = Thailand, Ngultrum = Bhutan."
+  },
+  {
+   "id": "general-knowledge-023",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The permanent secretariat of BIMSTEC is in:",
+   "options": [
+    "Dhaka",
+    "Kathmandu",
+    "Colombo",
+    "Bangkok"
+   ],
+   "answer": 0,
+   "explain": "The SAARC secretariat is in Kathmandu."
+  },
+  {
+   "id": "general-knowledge-024",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The SAARC secretariat is located in:",
+   "options": [
+    "Kathmandu",
+    "Dhaka",
+    "New Delhi",
+    "Islamabad"
+   ],
+   "answer": 0,
+   "explain": "SAARC was founded in Dhaka in 1985."
+  },
+  {
+   "id": "general-knowledge-025",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The largest single mangrove forest in the world is:",
+   "options": [
+    "the Sundarbans",
+    "the Amazon",
+    "Bhitarkanika",
+    "the Everglades"
+   ],
+   "answer": 0,
+   "explain": "UNESCO declared the Bangladesh part a World Heritage Site in 1997."
+  },
+  {
+   "id": "general-knowledge-026",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Banknotes in Bangladesh are printed by The Security Printing Corporation (Bangladesh) Ltd, located in:",
+   "options": [
+    "Gazipur",
+    "Narayanganj",
+    "Savar",
+    "Chattogram"
+   ],
+   "answer": 0,
+   "explain": "It is a subsidiary of Bangladesh Bank."
+  },
+  {
+   "id": "general-knowledge-027",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Bangladesh Bank Taka Museum (Currency Museum) is located at:",
+   "options": [
+    "Mirpur, Dhaka",
+    "Motijheel, Dhaka",
+    "Shahbagh, Dhaka",
+    "Sadarghat, Dhaka"
+   ],
+   "answer": 0,
+   "explain": "It is at the Bangladesh Bank Training Academy premises in Mirpur-2."
+  },
+  {
+   "id": "general-knowledge-028",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The member of the World Bank Group that lends to the private sector is the:",
+   "options": [
+    "IFC",
+    "IDA",
+    "IBRD",
+    "ICSID"
+   ],
+   "answer": 0,
+   "explain": "IDA gives concessional loans to poorer countries; ICSID settles investment disputes."
+  },
+  {
+   "id": "general-knowledge-029",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "Who is known as the \"Father of the Computer\"?",
+   "options": [
+    "Charles Babbage",
+    "Alan Turing",
+    "John von Neumann",
+    "Blaise Pascal"
+   ],
+   "answer": 0,
+   "explain": "He designed the Analytical Engine."
+  },
+  {
+   "id": "general-knowledge-030",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh launched its first communication satellite in:",
+   "options": [
+    "2018",
+    "2016",
+    "2020",
+    "2014"
+   ],
+   "answer": 0,
+   "explain": "It was launched on 12 May 2018 from Florida, USA."
+  },
+  {
+   "id": "general-knowledge-031",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "During the Liberation War of 1971, Bangladesh was divided into how many sectors?",
+   "options": [
+    "11",
+    "9",
+    "12",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "The 11 sectors were under the Mujibnagar government."
+  },
+  {
+   "id": "general-knowledge-032",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "UNESCO declared 21 February as International Mother Language Day in:",
+   "options": [
+    "1999",
+    "2000",
+    "1998",
+    "2001"
+   ],
+   "answer": 0,
+   "explain": "The declaration was made on 17 November 1999 and first observed in 2000."
+  },
+  {
+   "id": "general-knowledge-033",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The highest state award (civilian) of Bangladesh is the:",
+   "options": [
+    "Independence Award (Swadhinata Padak)",
+    "Ekushey Padak",
+    "Bir Uttom",
+    "Begum Rokeya Padak"
+   ],
+   "answer": 0,
+   "explain": "Bir Uttom is a gallantry award."
+  },
+  {
+   "id": "general-knowledge-034",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The time zone of Bangladesh is:",
+   "options": [
+    "UTC +6:00",
+    "UTC +5:30",
+    "UTC +6:30",
+    "UTC +5:00"
+   ],
+   "answer": 0,
+   "explain": "Bangladesh Standard Time = GMT + 6."
+  },
+  {
+   "id": "general-knowledge-035",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Bretton Woods Conference of 1944 led to the creation of:",
+   "options": [
+    "the IMF and the World Bank (IBRD)",
+    "the United Nations and NATO",
+    "the WTO and the ADB",
+    "the European Union"
+   ],
+   "answer": 0,
+   "explain": "The WTO came much later (1995), replacing GATT."
+  },
+  {
+   "id": "general-knowledge-036",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Euro banknotes and coins entered circulation in:",
+   "options": [
+    "2002",
+    "1999",
+    "1995",
+    "2005"
+   ],
+   "answer": 0,
+   "explain": "The euro was introduced electronically in 1999; cash came in 2002."
+  },
+  {
+   "id": "general-knowledge-037",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh's first Export Processing Zone (EPZ) was established in:",
+   "options": [
+    "Chattogram",
+    "Dhaka (Savar)",
+    "Mongla",
+    "Cumilla"
+   ],
+   "answer": 0,
+   "explain": "Chattogram EPZ started in 1983."
+  },
+  {
+   "id": "general-knowledge-038",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Rooppur Nuclear Power Plant is located in:",
+   "options": [
+    "Pabna",
+    "Kushtia",
+    "Rajshahi",
+    "Natore"
+   ],
+   "answer": 0,
+   "explain": "It is at Ishwardi, Pabna, and is being built with Russian cooperation."
+  },
+  {
+   "id": "general-knowledge-039",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "\"Stagflation\" refers to:",
+   "options": [
+    "high inflation together with stagnant growth and high unemployment",
+    "a stable economy with low inflation",
+    "rapid growth with falling prices",
+    "a stock market crash"
+   ],
+   "answer": 0,
+   "explain": "The term became common after the oil shocks of the 1970s."
+  },
+  {
+   "id": "general-knowledge-040",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The headquarters of the United Nations is in:",
+   "options": [
+    "New York",
+    "Geneva",
+    "Paris",
+    "The Hague"
+   ],
+   "answer": 0,
+   "explain": "The International Court of Justice is in The Hague."
+  },
+  {
+   "id": "general-knowledge-041",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Mobile Financial Services (MFS) in Bangladesh are regulated by:",
+   "options": [
+    "Bangladesh Bank",
+    "BTRC",
+    "BSEC",
+    "the Ministry of Commerce"
+   ],
+   "answer": 0,
+   "explain": "Bangladesh Bank issues MFS regulations. BTRC regulates telecom."
+  },
+  {
+   "id": "general-knowledge-042",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Dhaka Stock Exchange was established in:",
+   "options": [
+    "1954",
+    "1971",
+    "1995",
+    "1962"
+   ],
+   "answer": 0,
+   "explain": "It was first registered as the East Pakistan Stock Exchange. The Chittagong Stock Exchange started in 1995."
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "id": "topic-dbms",
+ "title": "[ICT] Database Management Systems (34 Q)",
+ "version": 1,
+ "durationMin": 34,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "dbms-001",
+   "topic": "Database Management Systems",
+   "level": "basic",
+   "q": "The key chosen to uniquely identify each row of a table is the:",
+   "options": [
+    "Foreign key",
+    "Primary key",
+    "Composite attribute",
+    "Alternate key"
+   ],
+   "answer": 1,
+   "explain": "One candidate key is chosen as the primary key. It must be unique and NOT NULL."
+  },
+  {
+   "id": "dbms-002",
+   "topic": "Database Management Systems",
+   "level": "basic",
+   "q": "A foreign key is an attribute that:",
+   "options": [
+    "refers to the primary key of another (or the same) table",
+    "uniquely identifies every row of its own table",
+    "can never contain duplicate values",
+    "is always an auto-increment number"
+   ],
+   "answer": 0,
+   "explain": "Foreign keys enforce referential integrity between tables."
+  },
+  {
+   "id": "dbms-003",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which normal form removes partial dependencies?",
+   "options": [
+    "1NF",
+    "2NF",
+    "3NF",
+    "BCNF"
+   ],
+   "answer": 1,
+   "explain": "2NF requires 1NF plus no non-key attribute depending on only part of a composite key."
+  },
+  {
+   "id": "dbms-004",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Third Normal Form (3NF) removes:",
+   "options": [
+    "transitive dependencies",
+    "partial dependencies",
+    "multivalued dependencies",
+    "join dependencies"
+   ],
+   "answer": 0,
+   "explain": "In 3NF, non-key attributes must not depend on other non-key attributes."
+  },
+  {
+   "id": "dbms-005",
+   "topic": "Database Management Systems",
+   "level": "basic",
+   "q": "In the ACID properties of a transaction, 'I' stands for:",
+   "options": [
+    "Isolation",
+    "Integrity",
+    "Indexing",
+    "Identity"
+   ],
+   "answer": 0,
+   "explain": "Atomicity, Consistency, Isolation, Durability."
+  },
+  {
+   "id": "dbms-006",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Atomicity of a transaction means:",
+   "options": [
+    "either all of its operations happen or none do",
+    "it runs faster",
+    "the data is stored permanently",
+    "other transactions cannot see it"
+   ],
+   "answer": 0,
+   "explain": "If any part fails, the whole transaction is rolled back."
+  },
+  {
+   "id": "dbms-007",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "GRANT and REVOKE belong to which SQL category?",
+   "options": [
+    "DDL",
+    "DML",
+    "DCL",
+    "TCL"
+   ],
+   "answer": 2,
+   "explain": "DCL (Data Control Language) manages permissions."
+  },
+  {
+   "id": "dbms-008",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "COMMIT and ROLLBACK belong to which SQL category?",
+   "options": [
+    "DDL",
+    "DML",
+    "DCL",
+    "TCL"
+   ],
+   "answer": 3,
+   "explain": "TCL (Transaction Control Language): COMMIT, ROLLBACK, SAVEPOINT."
+  },
+  {
+   "id": "dbms-009",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which of the following is a DDL command?",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "ALTER",
+    "UPDATE"
+   ],
+   "answer": 2,
+   "explain": "DDL includes CREATE, ALTER, DROP, TRUNCATE, RENAME."
+  },
+  {
+   "id": "dbms-010",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which clause filters groups after GROUP BY?",
+   "options": [
+    "WHERE",
+    "HAVING",
+    "ORDER BY",
+    "DISTINCT"
+   ],
+   "answer": 1,
+   "explain": "WHERE filters rows before grouping; HAVING filters the groups (often with aggregates)."
+  },
+  {
+   "id": "dbms-011",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "SELECT COUNT(*) FROM t; counts:",
+   "options": [
+    "all rows, including rows with NULLs",
+    "only non-NULL values of the first column",
+    "only distinct rows",
+    "only the columns"
+   ],
+   "answer": 0,
+   "explain": "COUNT(column) skips NULLs; COUNT(*) counts every row."
+  },
+  {
+   "id": "dbms-012",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which join returns only the rows that have matching values in both tables?",
+   "options": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "RIGHT JOIN",
+    "FULL OUTER JOIN"
+   ],
+   "answer": 0,
+   "explain": "Outer joins also keep non-matching rows, filled with NULLs."
+  },
+  {
+   "id": "dbms-013",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A LEFT JOIN returns:",
+   "options": [
+    "all rows from the left table and the matching rows from the right table",
+    "only matching rows",
+    "all rows from the right table only",
+    "the Cartesian product"
+   ],
+   "answer": 0,
+   "explain": "Left rows with no match get NULLs in the right table's columns."
+  },
+  {
+   "id": "dbms-014",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "Table A has 3 rows and table B has 4 rows. How many rows does A CROSS JOIN B return?",
+   "options": [
+    "7",
+    "12",
+    "4",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "A Cartesian product has 3 x 4 = 12 rows."
+  },
+  {
+   "id": "dbms-015",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In SQL LIKE, which wildcard matches any sequence of zero or more characters?",
+   "options": [
+    "_",
+    "%",
+    "*",
+    "?"
+   ],
+   "answer": 1,
+   "explain": "% matches any sequence; _ matches exactly one character."
+  },
+  {
+   "id": "dbms-016",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "WHERE name LIKE '_a%' matches names that:",
+   "options": [
+    "have 'a' as the second letter",
+    "start with 'a'",
+    "end with 'a'",
+    "contain 'a' anywhere"
+   ],
+   "answer": 0,
+   "explain": "_ is one character, then 'a', then anything."
+  },
+  {
+   "id": "dbms-017",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In an ER diagram, an entity set is drawn as a:",
+   "options": [
+    "rectangle",
+    "ellipse",
+    "diamond",
+    "double line"
+   ],
+   "answer": 0,
+   "explain": "Rectangle = entity, ellipse = attribute, diamond = relationship."
+  },
+  {
+   "id": "dbms-018",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In an ER diagram, a weak entity set is drawn as a:",
+   "options": [
+    "double rectangle",
+    "dashed ellipse",
+    "double ellipse",
+    "triangle"
+   ],
+   "answer": 0,
+   "explain": "A weak entity depends on an owner entity. A double ellipse is a multivalued attribute; a dashed ellipse is a derived attribute."
+  },
+  {
+   "id": "dbms-019",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "The main purpose of an index on a table is to:",
+   "options": [
+    "speed up data retrieval",
+    "reduce storage space",
+    "speed up every insert",
+    "encrypt the data"
+   ],
+   "answer": 0,
+   "explain": "Indexes speed up searches but add overhead on insert and update."
+  },
+  {
+   "id": "dbms-020",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A view in SQL is:",
+   "options": [
+    "a virtual table based on the result of a query",
+    "a physical copy of a table",
+    "a type of index",
+    "a stored backup"
+   ],
+   "answer": 0,
+   "explain": "A view stores the query, not the data (unless it is a materialized view)."
+  },
+  {
+   "id": "dbms-021",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A trigger in a database is:",
+   "options": [
+    "a procedure that runs automatically when a specified event occurs",
+    "a manually run backup job",
+    "a type of primary key",
+    "a user account"
+   ],
+   "answer": 0,
+   "explain": "Triggers fire on INSERT, UPDATE or DELETE events."
+  },
+  {
+   "id": "dbms-022",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "The Two-Phase Locking (2PL) protocol guarantees:",
+   "options": [
+    "conflict serializability",
+    "freedom from deadlock",
+    "no cascading rollbacks in all cases",
+    "no locking overhead"
+   ],
+   "answer": 0,
+   "explain": "Basic 2PL ensures serializability but deadlocks can still occur."
+  },
+  {
+   "id": "dbms-023",
+   "topic": "Database Management Systems",
+   "level": "basic",
+   "q": "Which of the following is a NoSQL database?",
+   "options": [
+    "MySQL",
+    "Oracle",
+    "MongoDB",
+    "PostgreSQL"
+   ],
+   "answer": 2,
+   "explain": "MongoDB is a document store. The others are relational databases."
+  },
+  {
+   "id": "dbms-024",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In relational algebra, the operation that selects rows satisfying a condition is:",
+   "options": [
+    "Selection (sigma)",
+    "Projection (pi)",
+    "Union",
+    "Rename (rho)"
+   ],
+   "answer": 0,
+   "explain": "Selection picks rows; projection picks columns."
+  },
+  {
+   "id": "dbms-025",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "The relational algebra Projection (pi) operation selects:",
+   "options": [
+    "columns (attributes)",
+    "rows (tuples)",
+    "tables",
+    "indexes"
+   ],
+   "answer": 0,
+   "explain": "pi(name, salary)(Employee) returns only those columns."
+  },
+  {
+   "id": "dbms-026",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "Relation R(A, B, C) has the functional dependencies A -> B and B -> C, and A is the key. R is in:",
+   "options": [
+    "1NF only",
+    "2NF but not 3NF",
+    "3NF",
+    "BCNF"
+   ],
+   "answer": 1,
+   "explain": "The key is a single attribute, so there are no partial dependencies (2NF). A -> B -> C is a transitive dependency, so R is not in 3NF."
+  },
+  {
+   "id": "dbms-027",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A data dictionary contains:",
+   "options": [
+    "metadata (data about data)",
+    "only user passwords",
+    "backup copies of tables",
+    "application source code"
+   ],
+   "answer": 0,
+   "explain": "It stores table definitions, column types, constraints and so on."
+  },
+  {
+   "id": "dbms-028",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which keyword removes duplicate rows from a SELECT result?",
+   "options": [
+    "DISTINCT",
+    "UNIQUE",
+    "DIFFERENT",
+    "GROUP"
+   ],
+   "answer": 0,
+   "explain": "SELECT DISTINCT dept FROM emp;"
+  },
+  {
+   "id": "dbms-029",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "What does this query return?  SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp);",
+   "options": [
+    "The second-highest salary",
+    "The highest salary",
+    "The lowest salary",
+    "All salaries except the highest"
+   ],
+   "answer": 0,
+   "explain": "It takes the maximum among all salaries below the overall maximum."
+  },
+  {
+   "id": "dbms-030",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which command removes all rows but keeps the table structure, and cannot use a WHERE clause?",
+   "options": [
+    "TRUNCATE",
+    "DELETE",
+    "DROP",
+    "REMOVE"
+   ],
+   "answer": 0,
+   "explain": "TRUNCATE is DDL and fast. DELETE is DML and can filter with WHERE. DROP removes the table itself."
+  },
+  {
+   "id": "dbms-031",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "A data warehouse is mainly designed for:",
+   "options": [
+    "OLAP (analytical queries and reporting)",
+    "OLTP (day-to-day transactions)",
+    "real-time device control",
+    "email storage"
+   ],
+   "answer": 0,
+   "explain": "Warehouses hold historical, integrated data for analysis."
+  },
+  {
+   "id": "dbms-032",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which constraint ensures a column cannot have NULL values?",
+   "options": [
+    "NOT NULL",
+    "UNIQUE",
+    "CHECK",
+    "DEFAULT"
+   ],
+   "answer": 0,
+   "explain": "UNIQUE allows NULL in most DBMSs; NOT NULL forbids it."
+  },
+  {
+   "id": "dbms-033",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "A relation is in BCNF if, for every non-trivial functional dependency X -> Y:",
+   "options": [
+    "X is a superkey",
+    "Y is a prime attribute",
+    "X is a non-key attribute",
+    "Y is a foreign key"
+   ],
+   "answer": 0,
+   "explain": "BCNF is stricter than 3NF: every determinant must be a superkey."
+  },
+  {
+   "id": "dbms-034",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "The person responsible for the overall control of a database system is the:",
+   "options": [
+    "Database Administrator (DBA)",
+    "System Analyst",
+    "End user",
+    "Network Engineer"
+   ],
+   "answer": 0,
+   "explain": "The DBA manages schema, security, backup, recovery and performance."
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "id": "topic-fintech-payments",
+ "title": "[ICT] Fintech, Payment Systems & CBDC (33 Q)",
+ "version": 1,
+ "durationMin": 33,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "fintech-payments-001",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "basic",
+   "q": "RTGS stands for:",
+   "options": [
+    "Real Time Gross Settlement",
+    "Rapid Transfer Gateway System",
+    "Real Time General Switching",
+    "Regional Transaction Gross System"
+   ],
+   "answer": 0,
+   "explain": "Bangladesh Bank launched BD-RTGS in 2015 for high-value, time-critical payments."
+  },
+  {
+   "id": "fintech-payments-002",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "In an RTGS system, payments are settled:",
+   "options": [
+    "individually and in real time",
+    "in batches at the end of the day",
+    "on a net basis once a week",
+    "only by cheque"
+   ],
+   "answer": 0,
+   "explain": "Gross means each transaction is settled on its own, with no netting."
+  },
+  {
+   "id": "fintech-payments-003",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "BEFTN stands for:",
+   "options": [
+    "Bangladesh Electronic Funds Transfer Network",
+    "Bangladesh E-Finance Transaction Node",
+    "Bank Electronic Fund Transfer Network",
+    "Bangladesh Electronic Foreign Trade Network"
+   ],
+   "answer": 0,
+   "explain": "It handles credit transfers (salary, dividends, bills) and debit transfers."
+  },
+  {
+   "id": "fintech-payments-004",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "BEFTN settlement is done on a:",
+   "options": [
+    "deferred, net basis in batches",
+    "real-time gross basis",
+    "weekly gross basis",
+    "cash-only basis"
+   ],
+   "answer": 0,
+   "explain": "Unlike RTGS, BEFTN nets transactions and settles them in sessions."
+  },
+  {
+   "id": "fintech-payments-005",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "NPSB (National Payment Switch Bangladesh) mainly enables:",
+   "options": [
+    "interbank ATM, POS and internet-banking fund transfers",
+    "stock trading",
+    "foreign exchange auctions",
+    "tax collection only"
+   ],
+   "answer": 0,
+   "explain": "It connects different banks' card and online channels."
+  },
+  {
+   "id": "fintech-payments-006",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "The Bangladesh Automated Clearing House (BACH) has two components:",
+   "options": [
+    "BACPS (automated cheque processing) and BEFTN",
+    "RTGS and SWIFT",
+    "NPSB and Bangla QR",
+    "MFS and Binimoy"
+   ],
+   "answer": 0,
+   "explain": "BACPS clears cheques using images; BEFTN handles electronic transfers."
+  },
+  {
+   "id": "fintech-payments-007",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "\"Binimoy\" in Bangladesh is:",
+   "options": [
+    "an interoperable digital transaction platform connecting banks, MFS and other payment providers",
+    "a stock exchange",
+    "a cryptocurrency",
+    "a credit rating agency"
+   ],
+   "answer": 0,
+   "explain": "It was launched by Bangladesh Bank to enable transfers between different banks and MFS providers."
+  },
+  {
+   "id": "fintech-payments-008",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Bangla QR is:",
+   "options": [
+    "a common interoperable QR code standard for payments in Bangladesh",
+    "a national ID card format",
+    "a type of cheque",
+    "a mobile phone brand"
+   ],
+   "answer": 0,
+   "explain": "One QR code at a merchant can accept payments from different banks and MFS apps."
+  },
+  {
+   "id": "fintech-payments-009",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A CBDC (Central Bank Digital Currency) is:",
+   "options": [
+    "a digital form of a country's fiat money issued and backed by its central bank",
+    "any cryptocurrency such as Bitcoin",
+    "a commercial bank's mobile wallet",
+    "a stablecoin issued by a private company"
+   ],
+   "answer": 0,
+   "explain": "It is a direct liability of the central bank."
+  },
+  {
+   "id": "fintech-payments-010",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Which country launched the first nationwide retail CBDC, the \"Sand Dollar\" (2020)?",
+   "options": [
+    "The Bahamas",
+    "China",
+    "Nigeria",
+    "Sweden"
+   ],
+   "answer": 0,
+   "explain": "China has e-CNY (pilot), Nigeria has eNaira (2021), and Sweden has been testing the e-krona."
+  },
+  {
+   "id": "fintech-payments-011",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "The eNaira is the CBDC of:",
+   "options": [
+    "Nigeria",
+    "Kenya",
+    "Ghana",
+    "India"
+   ],
+   "answer": 0,
+   "explain": "It was launched in October 2021."
+  },
+  {
+   "id": "fintech-payments-012",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A wholesale CBDC is mainly used by:",
+   "options": [
+    "banks and financial institutions for interbank settlement",
+    "retail shoppers at shops",
+    "tourists only",
+    "the stock market only"
+   ],
+   "answer": 0,
+   "explain": "A retail CBDC is for the general public."
+  },
+  {
+   "id": "fintech-payments-013",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "The key property that makes blockchain records hard to alter is:",
+   "options": [
+    "each block contains the hash of the previous block, on a distributed ledger",
+    "data is stored on one central server",
+    "it uses only symmetric encryption",
+    "records are deleted after one day"
+   ],
+   "answer": 0,
+   "explain": "Changing one block breaks every following hash."
+  },
+  {
+   "id": "fintech-payments-014",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Bitcoin uses which consensus mechanism?",
+   "options": [
+    "Proof of Work",
+    "Proof of Stake",
+    "Proof of Authority",
+    "Delegated Proof of Stake"
+   ],
+   "answer": 0,
+   "explain": "Miners solve SHA-256 puzzles."
+  },
+  {
+   "id": "fintech-payments-015",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Since \"The Merge\" in 2022, Ethereum uses:",
+   "options": [
+    "Proof of Stake",
+    "Proof of Work",
+    "Proof of Burn",
+    "Proof of Space"
+   ],
+   "answer": 0,
+   "explain": "Validators stake ETH instead of mining."
+  },
+  {
+   "id": "fintech-payments-016",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A smart contract is:",
+   "options": [
+    "self-executing program code stored on a blockchain",
+    "a paper contract signed digitally",
+    "a bank loan agreement",
+    "an SMS banking service"
+   ],
+   "answer": 0,
+   "explain": "It runs automatically when its conditions are met (e.g. on Ethereum)."
+  },
+  {
+   "id": "fintech-payments-017",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "SWIFT stands for:",
+   "options": [
+    "Society for Worldwide Interbank Financial Telecommunication",
+    "Secure World Interbank Fund Transfer",
+    "System for Worldwide International Fund Transfer",
+    "Standard Wire Interbank Funds Transfer"
+   ],
+   "answer": 0,
+   "explain": "SWIFT is a messaging network headquartered in Belgium. It sends payment messages; it does not move money itself."
+  },
+  {
+   "id": "fintech-payments-018",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A SWIFT/BIC code is how many characters long?",
+   "options": [
+    "8 or 11",
+    "6 or 9",
+    "10 or 12",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "4 bank + 2 country + 2 location (+ 3 for the branch)."
+  },
+  {
+   "id": "fintech-payments-019",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "ISO 20022 is:",
+   "options": [
+    "a global standard for financial messaging",
+    "an information security standard",
+    "a quality management standard",
+    "a card chip standard"
+   ],
+   "answer": 0,
+   "explain": "It uses rich, structured XML-based messages. SWIFT cross-border payments are migrating to it."
+  },
+  {
+   "id": "fintech-payments-020",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "PCI DSS is a security standard for:",
+   "options": [
+    "organizations that handle payment card data",
+    "hospital records",
+    "mobile network operators",
+    "cloud storage pricing"
+   ],
+   "answer": 0,
+   "explain": "Payment Card Industry Data Security Standard."
+  },
+  {
+   "id": "fintech-payments-021",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "EMV, the global standard for chip cards, is named after:",
+   "options": [
+    "Europay, Mastercard and Visa",
+    "Electronic Money Verification",
+    "Encrypted Mobile Vault",
+    "European Monetary Value"
+   ],
+   "answer": 0,
+   "explain": "Chip cards are much harder to clone than magnetic-stripe cards."
+  },
+  {
+   "id": "fintech-payments-022",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "In payment security, tokenization means:",
+   "options": [
+    "replacing the real card number with a surrogate value (token)",
+    "printing tokens for buses",
+    "compressing transaction logs",
+    "converting money into cryptocurrency"
+   ],
+   "answer": 0,
+   "explain": "Even if a merchant is breached, the tokens are useless to attackers."
+  },
+  {
+   "id": "fintech-payments-023",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A regulatory sandbox is:",
+   "options": [
+    "a controlled environment where fintech firms test new products under regulator supervision",
+    "a children's game app",
+    "a type of firewall",
+    "a database backup"
+   ],
+   "answer": 0,
+   "explain": "Bangladesh Bank also has a regulatory sandbox framework for fintech."
+  },
+  {
+   "id": "fintech-payments-024",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "The 2016 Bangladesh Bank cyber heist involved fraudulent payment messages sent through:",
+   "options": [
+    "the SWIFT network, from Bangladesh Bank's account at the Federal Reserve Bank of New York",
+    "the BEFTN system",
+    "ATM skimming at local banks",
+    "a mobile financial service"
+   ],
+   "answer": 0,
+   "explain": "About USD 81 million was transferred to accounts in the Philippines."
+  },
+  {
+   "id": "fintech-payments-025",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "basic",
+   "q": "KYC in banking stands for:",
+   "options": [
+    "Know Your Customer",
+    "Keep Your Card",
+    "Key Yield Calculation",
+    "Know Your Credit"
+   ],
+   "answer": 0,
+   "explain": "Customer identity verification; e-KYC does this digitally."
+  },
+  {
+   "id": "fintech-payments-026",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "In Bangladesh, the agency responsible for receiving and analyzing suspicious transaction reports (anti-money laundering) is:",
+   "options": [
+    "BFIU (Bangladesh Financial Intelligence Unit)",
+    "BTRC",
+    "BSEC",
+    "NBR"
+   ],
+   "answer": 0,
+   "explain": "BFIU is the central agency for AML/CFT."
+  },
+  {
+   "id": "fintech-payments-027",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "RegTech refers to:",
+   "options": [
+    "technology that helps institutions meet regulatory compliance requirements",
+    "registration of telephone numbers",
+    "regional technology parks",
+    "a programming language"
+   ],
+   "answer": 0,
+   "explain": "Examples include automated AML monitoring and regulatory reporting."
+  },
+  {
+   "id": "fintech-payments-028",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Open banking means:",
+   "options": [
+    "banks sharing customer data with authorized third parties through APIs, with the customer's consent",
+    "banks open 24 hours",
+    "banks without any security",
+    "publishing all account balances publicly"
+   ],
+   "answer": 0,
+   "explain": "It enables new fintech services built on bank data."
+  },
+  {
+   "id": "fintech-payments-029",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Hyperledger Fabric is an example of a:",
+   "options": [
+    "permissioned (private) blockchain",
+    "public permissionless blockchain",
+    "cryptocurrency exchange",
+    "hardware wallet"
+   ],
+   "answer": 0,
+   "explain": "Only known, authorized participants can join."
+  },
+  {
+   "id": "fintech-payments-030",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Which is an example of a Mobile Financial Service (MFS) in Bangladesh?",
+   "options": [
+    "bKash",
+    "SWIFT",
+    "BEFTN",
+    "Visa"
+   ],
+   "answer": 0,
+   "explain": "Other examples are Nagad and Rocket."
+  },
+  {
+   "id": "fintech-payments-031",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "Double spending is a problem in digital currencies where:",
+   "options": [
+    "the same digital token is spent more than once",
+    "a user pays twice the price",
+    "a bank charges two fees",
+    "a transaction is stored in two databases intentionally"
+   ],
+   "answer": 0,
+   "explain": "Blockchain consensus or a central ledger prevents it."
+  },
+  {
+   "id": "fintech-payments-032",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A cryptocurrency whose value is pegged to a reserve asset such as the US dollar is called a:",
+   "options": [
+    "Stablecoin",
+    "Altcoin",
+    "Memecoin",
+    "CBDC"
+   ],
+   "answer": 0,
+   "explain": "Examples are USDT and USDC. A CBDC is issued by a central bank, not a private firm."
+  },
+  {
+   "id": "fintech-payments-033",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Which payment system is best for a large, urgent interbank payment that needs immediate finality?",
+   "options": [
+    "RTGS",
+    "BEFTN",
+    "Cheque clearing (BACPS)",
+    "Postal money order"
+   ],
+   "answer": 0,
+   "explain": "RTGS settles immediately and irrevocably."
+  }
+ ]
+}

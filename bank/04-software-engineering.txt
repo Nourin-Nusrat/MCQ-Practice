@@ -1,0 +1,177 @@
+# Software Engineering
+@section ICT
+
+b | Which is usually the first phase of the SDLC?
+- Design
++ Requirement analysis
+- Coding
+- Testing
+> Requirements (with planning) come first: you must know what to build before designing it.
+
+m | The Waterfall model is most suitable when:
++ requirements are clear and fixed
+- requirements change frequently
+- the project is very high risk
+- the customer wants early working versions
+> Waterfall is linear with little room to go back, so it suits stable, well-understood requirements.
+
+m | The Spiral model (Boehm) places special emphasis on:
++ risk analysis
+- documentation only
+- coding speed
+- pair programming
+> Each spiral loop has a risk-analysis quadrant.
+
+m | In Scrum, a fixed-length iteration (usually 1-4 weeks) is called a:
++ Sprint
+- Phase
+- Milestone
+- Epic
+> Each sprint produces a potentially shippable increment.
+
+m | Black-box testing is based on:
+- the internal code structure
++ the requirements and specifications
+- the database schema
+- compiler output
+> The tester checks inputs and outputs without looking at the code.
+
+m | Which of the following is a white-box testing technique?
++ Branch (decision) coverage
+- Equivalence partitioning
+- Boundary value analysis
+- Cause-effect graphing
+> Coverage criteria (statement, branch, path) need knowledge of the code. The others are black-box.
+
+m | Boundary value analysis is a:
++ black-box testing technique
+- white-box testing technique
+- debugging tool
+- code review method
+> It tests values at and around the edges of input ranges.
+
+m | Testing done by users at the developer's site before release is called:
++ Alpha testing
+- Beta testing
+- Unit testing
+- Regression testing
+> Alpha testing happens at the developer's site; beta testing at the customer's site.
+
+m | Re-running tests after a change to make sure existing features still work is called:
+- Smoke testing
++ Regression testing
+- Unit testing
+- Acceptance testing
+> Regression testing catches new bugs introduced into old functionality.
+
+m | A good software design should have:
++ high cohesion and low coupling
+- low cohesion and high coupling
+- high cohesion and high coupling
+- low cohesion and low coupling
+> Each module should do one thing well (cohesion) and depend little on others (coupling).
+
+c | A control flow graph has 9 edges and 7 nodes. Its cyclomatic complexity is:
++ 4
+- 2
+- 3
+- 16
+> V(G) = E - N + 2 = 9 - 7 + 2 = 4.
+
+m | COCOMO is a model for:
++ software cost and effort estimation
+- software testing
+- requirement gathering
+- configuration management
+> COCOMO (Boehm) estimates effort from size in KLOC.
+
+m | Function Point analysis measures software size based on:
++ functionality delivered to the user
+- lines of code
+- number of developers
+- execution time
+> It counts inputs, outputs, inquiries, internal files and external interfaces.
+
+m | Which UML diagram shows object interactions arranged in time order?
+- Class diagram
++ Sequence diagram
+- Use case diagram
+- Deployment diagram
+> Sequence diagrams show lifelines and messages from top to bottom over time.
+
+m | In a use case diagram, an actor represents:
++ a user or external system that interacts with the system
+- a database table
+- a class method
+- a software module
+> Actors are outside the system boundary.
+
+m | Modifying software so it works in a new environment (new OS or hardware) is:
+- Corrective maintenance
++ Adaptive maintenance
+- Perfective maintenance
+- Preventive maintenance
+> Corrective fixes bugs; adaptive handles environment change; perfective adds improvements; preventive avoids future problems.
+
+m | The highest maturity level in CMMI is:
++ Optimizing (Level 5)
+- Managed
+- Defined
+- Initial
+> The levels are Initial, Managed, Defined, Quantitatively Managed, Optimizing.
+
+b | Which of the following is a distributed version control system?
++ Git
+- Jira
+- Jenkins
+- Docker
+> Git tracks source code history. Jira is issue tracking, Jenkins is CI, Docker is containers.
+
+m | Automatically building and testing code every time a developer commits is called:
++ Continuous Integration
+- Continuous Deployment
+- Waterfall
+- Code freeze
+> CI merges and verifies changes frequently so problems surface early.
+
+m | Which design pattern ensures a class has only one instance?
+- Factory
++ Singleton
+- Observer
+- Adapter
+> Singleton has a private constructor and a static access method.
+
+m | In the MVC architecture, which component handles user input?
+- Model
+- View
++ Controller
+- Router
+> The Controller takes input, updates the Model and selects the View.
+
+c | A module whose elements all contribute to one well-defined task has:
++ functional cohesion
+- coincidental cohesion
+- logical cohesion
+- temporal cohesion
+> Functional cohesion is the best type; coincidental (unrelated parts) is the worst.
+
+m | Which SDLC model builds a quick working model to clarify unclear requirements?
++ Prototyping model
+- Waterfall model
+- V-model
+- Big Bang model
+> A throw-away or evolutionary prototype is shown to users for feedback.
+
+m | In the V-model, acceptance testing corresponds to which development phase?
++ Requirements analysis
+- Coding
+- Module design
+- Architecture design
+> Each development phase on the left of the V has a matching test level on the right; requirements map to acceptance tests.
+
+c | Which type of coupling is considered the best (loosest)?
++ Data coupling
+- Content coupling
+- Common coupling
+- Control coupling
+> Data coupling passes only the needed data. Content coupling (one module changing another's internals) is the worst.

@@ -1,0 +1,821 @@
+{
+ "id": "critical-mix",
+ "title": "Critical-only Mix (58 Q)",
+ "version": 1,
+ "durationMin": 58,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "programming-019",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int x = 3; x = x << 2; printf(\"%d\", x);",
+   "options": [
+    "12",
+    "6",
+    "9",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Left shift by 2 multiplies by 2^2: 3 x 4 = 12."
+  },
+  {
+   "id": "cloud-bigdata-emerging-013",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "RAID 5 with four 1 TB disks gives how much usable storage?",
+   "options": [
+    "4 TB",
+    "3 TB",
+    "2 TB",
+    "1 TB"
+   ],
+   "answer": 1,
+   "explain": "One disk's worth of capacity is used for parity: (n - 1) x size = 3 TB."
+  },
+  {
+   "id": "networking-015",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What is the broadcast address of the host 192.168.1.100/28?",
+   "options": [
+    "192.168.1.111",
+    "192.168.1.112",
+    "192.168.1.127",
+    "192.168.1.96"
+   ],
+   "answer": 0,
+   "explain": "A /28 makes blocks of 16. 100 falls in 96-111, so the broadcast is .111."
+  },
+  {
+   "id": "dbms-033",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "A relation is in BCNF if, for every non-trivial functional dependency X -> Y:",
+   "options": [
+    "X is a superkey",
+    "Y is a prime attribute",
+    "X is a non-key attribute",
+    "Y is a foreign key"
+   ],
+   "answer": 0,
+   "explain": "BCNF is stricter than 3NF: every determinant must be a superkey."
+  },
+  {
+   "id": "web-client-server-022",
+   "topic": "Web, Internet & Client-Server",
+   "level": "critical",
+   "q": "CORS (Cross-Origin Resource Sharing) is:",
+   "options": [
+    "a browser mechanism, using HTTP headers, that controls requests to a different origin",
+    "a database replication method",
+    "a CSS layout system",
+    "a type of DDoS attack"
+   ],
+   "answer": 0,
+   "explain": "The server must send headers such as Access-Control-Allow-Origin to allow a cross-origin request."
+  },
+  {
+   "id": "software-engineering-025",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "Which type of coupling is considered the best (loosest)?",
+   "options": [
+    "Data coupling",
+    "Content coupling",
+    "Common coupling",
+    "Control coupling"
+   ],
+   "answer": 0,
+   "explain": "Data coupling passes only the needed data. Content coupling (one module changing another's internals) is the worst."
+  },
+  {
+   "id": "dbms-026",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "Relation R(A, B, C) has the functional dependencies A -> B and B -> C, and A is the key. R is in:",
+   "options": [
+    "1NF only",
+    "2NF but not 3NF",
+    "3NF",
+    "BCNF"
+   ],
+   "answer": 1,
+   "explain": "The key is a single attribute, so there are no partial dependencies (2NF). A -> B -> C is a transitive dependency, so R is not in 3NF."
+  },
+  {
+   "id": "data-structures-028",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "The recurrence T(n) = 2T(n/2) + n solves to:",
+   "options": [
+    "O(n)",
+    "O(n log n)",
+    "O(n^2)",
+    "O(log n)"
+   ],
+   "answer": 1,
+   "explain": "Master theorem case 2 (a = 2, b = 2, f(n) = n = n^log_b a): Theta(n log n). This is Merge Sort."
+  },
+  {
+   "id": "cloud-bigdata-emerging-026",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "The CAP theorem says that when a network partition happens, a distributed system must choose between:",
+   "options": [
+    "consistency and availability",
+    "cost and performance",
+    "capacity and price",
+    "caching and partitioning"
+   ],
+   "answer": 0,
+   "explain": "CAP = Consistency, Availability, Partition tolerance; you cannot have all three during a partition."
+  },
+  {
+   "id": "cybersecurity-023",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "In a TLS session, the bulk application data is encrypted using:",
+   "options": [
+    "a symmetric session key",
+    "the server's private key",
+    "the client's public key",
+    "a hash function"
+   ],
+   "answer": 0,
+   "explain": "Asymmetric cryptography is used during the handshake to agree a key; fast symmetric ciphers (e.g. AES) encrypt the data."
+  },
+  {
+   "id": "fintech-payments-004",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "BEFTN settlement is done on a:",
+   "options": [
+    "deferred, net basis in batches",
+    "real-time gross basis",
+    "weekly gross basis",
+    "cash-only basis"
+   ],
+   "answer": 0,
+   "explain": "Unlike RTGS, BEFTN nets transactions and settles them in sessions."
+  },
+  {
+   "id": "programming-031",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int a = 5, b = 2; printf(\"%d\", a / b * b + a % b);",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "a/b = 2, 2*2 = 4, a%b = 1, and 4 + 1 = 5. (a/b)*b + a%b always equals a."
+  },
+  {
+   "id": "programming-020",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int x = 5; if (x = 0) printf(\"A\"); else printf(\"B\");",
+   "options": [
+    "A",
+    "B",
+    "Compile error",
+    "AB"
+   ],
+   "answer": 1,
+   "explain": "x = 0 is an assignment, not a comparison. Its value is 0 (false), so the else branch runs."
+  },
+  {
+   "id": "dbms-022",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "The Two-Phase Locking (2PL) protocol guarantees:",
+   "options": [
+    "conflict serializability",
+    "freedom from deadlock",
+    "no cascading rollbacks in all cases",
+    "no locking overhead"
+   ],
+   "answer": 0,
+   "explain": "Basic 2PL ensures serializability but deadlocks can still occur."
+  },
+  {
+   "id": "fintech-payments-031",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "Double spending is a problem in digital currencies where:",
+   "options": [
+    "the same digital token is spent more than once",
+    "a user pays twice the price",
+    "a bank charges two fees",
+    "a transaction is stored in two databases intentionally"
+   ],
+   "answer": 0,
+   "explain": "Blockchain consensus or a central ledger prevents it."
+  },
+  {
+   "id": "operating-systems-027",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "Using FIFO page replacement with 3 frames (initially empty), how many page faults occur for the reference string 1 2 3 4 1 2 5 1 2 3 4 5?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "FIFO with 3 frames on this classic string gives 9 faults; with 4 frames it gives 10 (Belady's anomaly)."
+  },
+  {
+   "id": "fintech-payments-024",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "critical",
+   "q": "The 2016 Bangladesh Bank cyber heist involved fraudulent payment messages sent through:",
+   "options": [
+    "the SWIFT network, from Bangladesh Bank's account at the Federal Reserve Bank of New York",
+    "the BEFTN system",
+    "ATM skimming at local banks",
+    "a mobile financial service"
+   ],
+   "answer": 0,
+   "explain": "About USD 81 million was transferred to accounts in the Philippines."
+  },
+  {
+   "id": "networking-013",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "The subnet mask for a /27 prefix is:",
+   "options": [
+    "255.255.255.192",
+    "255.255.255.224",
+    "255.255.255.240",
+    "255.255.255.248"
+   ],
+   "answer": 1,
+   "explain": "27 network bits leave 3 bits of the last octet set: 128 + 64 + 32 = 224."
+  },
+  {
+   "id": "digital-logic-029",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "The 8-bit 2's complement representation of -5 is:",
+   "options": [
+    "11111011",
+    "10000101",
+    "11111010",
+    "00000101"
+   ],
+   "answer": 0,
+   "explain": "+5 = 00000101; invert to 11111010; add 1 to get 11111011."
+  },
+  {
+   "id": "iq-math-082",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "What is the unit digit of 7^23?",
+   "options": [
+    "3",
+    "7",
+    "9",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Unit digits of powers of 7 repeat 7, 9, 3, 1. 23 mod 4 = 3, so the third in the cycle is 3."
+  },
+  {
+   "id": "iq-math-083",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "If the length of a rectangle is increased by 20% and its breadth decreased by 20%, its area:",
+   "options": [
+    "decreases by 4%",
+    "stays the same",
+    "increases by 4%",
+    "decreases by 2%"
+   ],
+   "answer": 0,
+   "explain": "1.2 x 0.8 = 0.96."
+  },
+  {
+   "id": "data-structures-012",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Inorder of a binary tree is D B E A C and preorder is A B D E C. The postorder is:",
+   "options": [
+    "D E B C A",
+    "D B E C A",
+    "E D B C A",
+    "A C B E D"
+   ],
+   "answer": 0,
+   "explain": "Preorder gives root A. Inorder splits left {D,B,E} and right {C}. Left root is B with D left and E right. Postorder: D E B C A."
+  },
+  {
+   "id": "operating-systems-006",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "Processes P1 (burst 24), P2 (burst 3) and P3 (burst 3) all arrive at time 0 in that order. What is the average waiting time under FCFS?",
+   "options": [
+    "3",
+    "17",
+    "13",
+    "27"
+   ],
+   "answer": 1,
+   "explain": "Waiting times are 0, 24 and 27. (0 + 24 + 27)/3 = 17."
+  },
+  {
+   "id": "networking-032",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "A noiseless channel has a bandwidth of 3000 Hz and uses 2 signal levels. Its maximum bit rate (Nyquist) is:",
+   "options": [
+    "6000 bps",
+    "3000 bps",
+    "12000 bps",
+    "1500 bps"
+   ],
+   "answer": 0,
+   "explain": "2 x B x log2(L) = 2 x 3000 x 1 = 6000 bps."
+  },
+  {
+   "id": "cybersecurity-035",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "The 3-2-1 backup rule means:",
+   "options": [
+    "3 copies of data, on 2 different media, with 1 copy offsite",
+    "3 backups per day, 2 per week, 1 per month",
+    "3 servers, 2 disks, 1 tape",
+    "3 passwords, 2 users, 1 admin"
+   ],
+   "answer": 0,
+   "explain": "It protects against device failure, site disasters and ransomware."
+  },
+  {
+   "id": "cloud-bigdata-emerging-011",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "A data centre's PUE (Power Usage Effectiveness) is 2.0. This means:",
+   "options": [
+    "for every 1 W used by IT equipment, another 1 W goes to cooling and other overhead",
+    "the data centre is 200% efficient",
+    "IT equipment uses twice the total power",
+    "half the servers are idle"
+   ],
+   "answer": 0,
+   "explain": "PUE = total facility power / IT equipment power. The ideal is 1.0."
+  },
+  {
+   "id": "data-structures-027",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Minimum number of comparisons needed to find the maximum of n elements is:",
+   "options": [
+    "n",
+    "n - 1",
+    "log2 n",
+    "n/2"
+   ],
+   "answer": 1,
+   "explain": "Each comparison eliminates one candidate; n - 1 eliminations leave the maximum."
+  },
+  {
+   "id": "digital-logic-022",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "How many minterms are there for a Boolean function of 4 variables?",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "2^4 = 16 input combinations, one minterm each."
+  },
+  {
+   "id": "operating-systems-021",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "A system uses 32-bit logical addresses and 4 KB pages. How many bits are used for the page offset?",
+   "options": [
+    "10",
+    "12",
+    "20",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "4 KB = 2^12 bytes, so 12 offset bits. The remaining 20 bits give the page number."
+  },
+  {
+   "id": "dbms-014",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "Table A has 3 rows and table B has 4 rows. How many rows does A CROSS JOIN B return?",
+   "options": [
+    "7",
+    "12",
+    "4",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "A Cartesian product has 3 x 4 = 12 rows."
+  },
+  {
+   "id": "data-structures-032",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "How many different binary trees can be formed with 3 unlabeled nodes?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "The count is the Catalan number C3 = (1/4)*C(6,3) = 5."
+  },
+  {
+   "id": "iq-math-078",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "3 shirts and 2 trousers cost Tk 700, and 1 shirt and 1 trouser cost Tk 300. The price of one shirt is:",
+   "options": [
+    "Tk 100",
+    "Tk 200",
+    "Tk 150",
+    "Tk 120"
+   ],
+   "answer": 0,
+   "explain": "Doubling the second equation gives 2s + 2t = 600. Subtracting from the first gives s = 100."
+  },
+  {
+   "id": "web-client-server-025",
+   "topic": "Web, Internet & Client-Server",
+   "level": "critical",
+   "q": "Which HTTP header is used to send a JWT or bearer token in REST APIs?",
+   "options": [
+    "Authorization",
+    "Content-Type",
+    "Accept",
+    "Host"
+   ],
+   "answer": 0,
+   "explain": "Example: Authorization: Bearer <token>."
+  },
+  {
+   "id": "data-structures-029",
+   "topic": "Data Structures & Algorithms",
+   "level": "critical",
+   "q": "Average number of comparisons in a successful linear search of n elements is:",
+   "options": [
+    "n",
+    "(n + 1)/2",
+    "log2 n",
+    "n^2"
+   ],
+   "answer": 1,
+   "explain": "If the key is equally likely at any position, the expected position is (1 + 2 + ... + n)/n = (n+1)/2."
+  },
+  {
+   "id": "iq-math-077",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "A cube painted on all faces is cut into 27 equal small cubes. How many small cubes have exactly two faces painted?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Edge cubes excluding corners: 12 edges x (3 - 2) = 12."
+  },
+  {
+   "id": "iq-math-081",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "A number when divided by 6 leaves remainder 4. What is the remainder when twice the number is divided by 6?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "n = 6k + 4, so 2n = 12k + 8 = 6(2k + 1) + 2."
+  },
+  {
+   "id": "dbms-029",
+   "topic": "Database Management Systems",
+   "level": "critical",
+   "q": "What does this query return?  SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp);",
+   "options": [
+    "The second-highest salary",
+    "The highest salary",
+    "The lowest salary",
+    "All salaries except the highest"
+   ],
+   "answer": 0,
+   "explain": "It takes the maximum among all salaries below the overall maximum."
+  },
+  {
+   "id": "networking-020",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "Remote Desktop Protocol (RDP) uses which default port?",
+   "options": [
+    "22",
+    "8080",
+    "3389",
+    "1433"
+   ],
+   "answer": 2,
+   "explain": "RDP 3389. (1433 is MS SQL Server, 8080 an alternate HTTP port.)"
+  },
+  {
+   "id": "programming-027",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "In Java:  String s1 = \"abc\"; String s2 = \"abc\";  What is s1 == s2?",
+   "options": [
+    "true",
+    "false",
+    "Compile error",
+    "Throws an exception"
+   ],
+   "answer": 0,
+   "explain": "Identical string literals are interned in the string pool, so both refer to the same object. (new String(\"abc\") would give false.)"
+  },
+  {
+   "id": "iq-math-071",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "Statements: All bankers are graduates. Some graduates are poets. Conclusion: \"Some bankers are poets.\" Which is correct?",
+   "options": [
+    "The conclusion definitely follows",
+    "The conclusion does not definitely follow",
+    "The conclusion is definitely false",
+    "No bankers are poets"
+   ],
+   "answer": 1,
+   "explain": "The poets may be graduates who are not bankers, so nothing definite can be said about bankers and poets."
+  },
+  {
+   "id": "iq-math-074",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "5 machines make 5 items in 5 minutes. How long will 100 machines take to make 100 items?",
+   "options": [
+    "5 minutes",
+    "100 minutes",
+    "20 minutes",
+    "1 minute"
+   ],
+   "answer": 0,
+   "explain": "Each machine makes 1 item in 5 minutes, so 100 machines make 100 items in 5 minutes."
+  },
+  {
+   "id": "iq-math-085",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "A clock shows 3:15. What is the angle between the hands?",
+   "options": [
+    "7.5 degrees",
+    "0 degrees",
+    "15 degrees",
+    "22.5 degrees"
+   ],
+   "answer": 0,
+   "explain": "|30 x 3 - 5.5 x 15| = |90 - 82.5| = 7.5."
+  },
+  {
+   "id": "digital-logic-023",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "In a 4-variable K-map, grouping 4 adjacent 1s eliminates how many variables?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "A group of 2^k cells eliminates k variables. 4 = 2^2, so 2 variables."
+  },
+  {
+   "id": "cybersecurity-032",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "How many different 4-digit numeric PINs (0000-9999) are possible?",
+   "options": [
+    "10,000",
+    "9,999",
+    "1,000",
+    "6,561"
+   ],
+   "answer": 0,
+   "explain": "10 x 10 x 10 x 10 = 10^4 = 10,000."
+  },
+  {
+   "id": "cybersecurity-038",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "Which secure coding practice prevents an attacker from reading files like ../../etc/passwd via a file-download parameter?",
+   "options": [
+    "Validating and canonicalizing file paths against an allow-list",
+    "Using GET instead of POST",
+    "Increasing the session timeout",
+    "Minifying JavaScript"
+   ],
+   "answer": 0,
+   "explain": "This attack is called path traversal; never pass user input straight into file paths."
+  },
+  {
+   "id": "networking-014",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What is the network address of the host 192.168.10.77/26?",
+   "options": [
+    "192.168.10.0",
+    "192.168.10.64",
+    "192.168.10.77",
+    "192.168.10.127"
+   ],
+   "answer": 1,
+   "explain": "A /26 makes blocks of 64: 0-63, 64-127, ... 77 falls in 64-127."
+  },
+  {
+   "id": "cloud-bigdata-emerging-030",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "In cloud computing's shared responsibility model for IaaS, who is responsible for patching the guest operating system?",
+   "options": [
+    "The customer",
+    "The cloud provider",
+    "The internet service provider",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "The provider secures the physical hardware and hypervisor; the customer manages the OS, applications and data."
+  },
+  {
+   "id": "cybersecurity-029",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "With a Caesar cipher of shift 3, the word BANK is encrypted as:",
+   "options": [
+    "EDQN",
+    "DCPM",
+    "ECQN",
+    "YXKH"
+   ],
+   "answer": 0,
+   "explain": "B -> E, A -> D, N -> Q, K -> N."
+  },
+  {
+   "id": "programming-033",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "In C, what is the output?  int arr[] = {10, 20, 30}; int *p = arr; printf(\"%d\", *(p + 2));",
+   "options": [
+    "30",
+    "20",
+    "12",
+    "address of arr[2]"
+   ],
+   "answer": 0,
+   "explain": "p + 2 points to arr[2]; dereferencing gives 30."
+  },
+  {
+   "id": "operating-systems-007",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "For the same processes (P1 = 24, P2 = 3, P3 = 3, all at time 0), what is the average waiting time under non-preemptive SJF?",
+   "options": [
+    "3",
+    "17",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Order P2, P3, P1. Waiting times are 0, 3 and 6. Average = 3."
+  },
+  {
+   "id": "networking-030",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "What minimum Hamming distance does a code need to correct all single-bit errors?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "To correct t errors you need distance 2t + 1; for t = 1 that is 3. To detect d errors you need d + 1."
+  },
+  {
+   "id": "networking-044",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "How many subnets with at least 30 usable hosts each can be made from 192.168.1.0/24?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "30 hosts need 5 host bits (32 - 2 = 30), giving /27. 2^(27-24) = 8 subnets."
+  },
+  {
+   "id": "operating-systems-023",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "In Linux, chmod 755 file gives which permissions?",
+   "options": [
+    "owner rwx, group r-x, others r-x",
+    "owner rw-, group r--, others r--",
+    "owner rwx, group rwx, others r-x",
+    "owner r-x, group rwx, others rwx"
+   ],
+   "answer": 0,
+   "explain": "7 = 4+2+1 = rwx, 5 = 4+1 = r-x."
+  },
+  {
+   "id": "digital-logic-026",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "Decimal 0.5 in binary is:",
+   "options": [
+    "0.1",
+    "0.01",
+    "0.11",
+    "0.101"
+   ],
+   "answer": 0,
+   "explain": "0.5 = 1 x 2^-1, so 0.1 in binary."
+  },
+  {
+   "id": "software-engineering-022",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "A module whose elements all contribute to one well-defined task has:",
+   "options": [
+    "functional cohesion",
+    "coincidental cohesion",
+    "logical cohesion",
+    "temporal cohesion"
+   ],
+   "answer": 0,
+   "explain": "Functional cohesion is the best type; coincidental (unrelated parts) is the worst."
+  },
+  {
+   "id": "software-engineering-011",
+   "topic": "Software Engineering",
+   "level": "critical",
+   "q": "A control flow graph has 9 edges and 7 nodes. Its cyclomatic complexity is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "V(G) = E - N + 2 = 9 - 7 + 2 = 4."
+  },
+  {
+   "id": "networking-039",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "The maximum hop count allowed in RIP is:",
+   "options": [
+    "15",
+    "16",
+    "255",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "A hop count of 16 means unreachable (infinity)."
+  },
+  {
+   "id": "iq-math-067",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "A 40-litre mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+   "options": [
+    "10 litres",
+    "20 litres",
+    "5 litres",
+    "15 litres"
+   ],
+   "answer": 0,
+   "explain": "Milk 30, water 10. For 3:2 you need water 20, so add 10."
+  }
+ ]
+}

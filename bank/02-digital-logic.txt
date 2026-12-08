@@ -1,0 +1,219 @@
+# Digital Logic & Number Systems
+@section ICT
+
+b | (1011) in binary equals what in decimal?
+- 9
++ 11
+- 13
+- 10
+> 8 + 0 + 2 + 1 = 11.
+
+b | Decimal 25 in binary is:
+- 11011
++ 11001
+- 10101
+- 11100
+> 25 = 16 + 8 + 1 = 11001.
+
+b | Hexadecimal 2F equals what in decimal?
+- 45
++ 47
+- 31
+- 79
+> 2 x 16 + 15 = 47.
+
+m | Octal 157 equals what in decimal?
++ 111
+- 107
+- 117
+- 127
+> 1 x 64 + 5 x 8 + 7 = 64 + 40 + 7 = 111.
+
+m | The 2's complement of the 4-bit binary number 0101 is:
+- 1010
++ 1011
+- 1101
+- 0110
+> Invert the bits (1010), then add 1: 1011.
+
+m | Range of an 8-bit signed integer in 2's complement form is:
+- -127 to +127
++ -128 to +127
+- 0 to 255
+- -128 to +128
+> n-bit 2's complement covers -2^(n-1) to 2^(n-1) - 1, i.e. -128 to 127.
+
+b | Which gates are called universal gates?
++ NAND and NOR
+- AND and OR
+- XOR and XNOR
+- NOT and AND
+> Any Boolean function can be built using only NAND gates, or only NOR gates.
+
+b | Which gate gives output 1 only when all its inputs are 1?
++ AND
+- OR
+- NAND
+- XOR
+> AND is true only if every input is true.
+
+m | A XOR A equals:
++ 0
+- 1
+- A
+- A'
+> XOR gives 1 only when inputs differ. Identical inputs give 0.
+
+m | The Boolean expression A + AB simplifies to:
+- AB
++ A
+- B
+- A + B
+> Absorption law: A + AB = A(1 + B) = A.
+
+m | The Boolean expression A + A'B simplifies to:
++ A + B
+- AB
+- A
+- A'B
+> A + A'B = (A + A')(A + B) = A + B.
+
+m | By De Morgan's theorem, (A . B)' equals:
++ A' + B'
+- A' . B'
+- A + B
+- A . B'
+> The complement of a product is the sum of the complements.
+
+m | Minimum number of 2-input NAND gates needed to build an XOR gate is:
+- 3
++ 4
+- 5
+- 2
+> The standard NAND-only XOR uses 4 NAND gates.
+
+m | In a half adder, Sum and Carry are given by:
++ Sum = A XOR B, Carry = A AND B
+- Sum = A OR B, Carry = A AND B
+- Sum = A AND B, Carry = A XOR B
+- Sum = A XNOR B, Carry = A OR B
+> 1 + 1 = 10 in binary: Sum 0 (XOR), Carry 1 (AND).
+
+m | A full adder can be built using:
++ two half adders and one OR gate
+- two half adders and one AND gate
+- one half adder and one XOR gate
+- three half adders
+> The OR gate combines the carries of the two half adders.
+
+m | Which flip-flop toggles its output when both inputs are 1?
+- SR flip-flop
+- D flip-flop
++ JK flip-flop
+- SR latch
+> JK with J = K = 1 toggles. In SR, S = R = 1 is the invalid state.
+
+m | How many select lines does an 8-to-1 multiplexer need?
+- 2
++ 3
+- 4
+- 8
+> 2^3 = 8 inputs, so 3 select lines.
+
+m | A decoder with n input lines has how many output lines?
+- n
+- 2n
++ 2^n
+- n^2
+> Each input combination activates exactly one output, so 2^n outputs.
+
+b | One nibble equals how many bits?
++ 4
+- 8
+- 2
+- 16
+> A nibble is half a byte, i.e. 4 bits.
+
+m | The Gray code of binary 011 is:
+- 011
++ 010
+- 001
+- 110
+> Gray: keep the MSB, then XOR adjacent bits: 0, 0 XOR 1 = 1, 1 XOR 1 = 0 gives 010.
+
+m | Decimal 59 in BCD (8421) is:
++ 0101 1001
+- 0011 1011
+- 0101 1000
+- 0111 011
+> Each decimal digit gets 4 bits: 5 = 0101, 9 = 1001.
+
+c | How many minterms are there for a Boolean function of 4 variables?
+- 8
++ 16
+- 4
+- 32
+> 2^4 = 16 input combinations, one minterm each.
+
+c | In a 4-variable K-map, grouping 4 adjacent 1s eliminates how many variables?
+- 1
++ 2
+- 3
+- 4
+> A group of 2^k cells eliminates k variables. 4 = 2^2, so 2 variables.
+
+m | Which of the following is a sequential circuit?
+- Multiplexer
+- Decoder
++ Counter
+- Full adder
+> Sequential circuits have memory (flip-flops). Counters are sequential; the others are combinational.
+
+m | Minimum number of flip-flops needed for a mod-10 (decade) counter is:
+- 3
++ 4
+- 5
+- 10
+> 2^3 = 8 < 10 <= 16 = 2^4, so 4 flip-flops.
+
+c | Decimal 0.5 in binary is:
++ 0.1
+- 0.01
+- 0.11
+- 0.101
+> 0.5 = 1 x 2^-1, so 0.1 in binary.
+
+m | Hexadecimal A + 6 = ? (answer in hexadecimal)
++ 10
+- 16
+- F
+- 1A
+> A = 10, so 10 + 6 = 16 decimal = 10 in hexadecimal.
+
+b | The base (radix) of the hexadecimal number system is:
+- 8
++ 16
+- 2
+- 10
+> Hex uses 16 symbols: 0-9 and A-F.
+
+c | The 8-bit 2's complement representation of -5 is:
++ 11111011
+- 10000101
+- 11111010
+- 00000101
+> +5 = 00000101; invert to 11111010; add 1 to get 11111011.
+
+m | The output of a NOR gate is 1 when:
++ all inputs are 0
+- all inputs are 1
+- any input is 1
+- inputs are different
+> NOR = NOT OR. OR is 0 only when all inputs are 0, so NOR is 1 then.
+
+m | A 2-input XNOR gate gives output 1 when:
++ both inputs are equal
+- both inputs are different
+- only one input is 1
+- both inputs are 1 only
+> XNOR is the equality detector: 00 gives 1 and 11 gives 1.

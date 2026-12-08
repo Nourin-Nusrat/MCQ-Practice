@@ -1,0 +1,268 @@
+# Cybersecurity & Secure Programming
+@section ICT
+
+b | Phishing is:
++ tricking people into revealing sensitive information through fake messages or sites
+- a network routing technique
+- a backup method
+- an encryption algorithm
+> For example, a fake bank email that asks you to "verify" your password.
+
+b | The CIA triad in information security stands for:
++ Confidentiality, Integrity, Availability
+- Control, Integrity, Authentication
+- Confidentiality, Identity, Access
+- Cipher, Integrity, Authorization
+> These three are the core goals of security.
+
+m | Which of the following is a symmetric encryption algorithm?
++ AES
+- RSA
+- ECC
+- Diffie-Hellman
+> Symmetric algorithms use the same key to encrypt and decrypt (AES, DES, 3DES).
+
+m | Which of the following is an asymmetric (public-key) algorithm?
+- AES
+- DES
++ RSA
+- Blowfish
+> RSA uses a public/private key pair.
+
+m | Which of the following is a cryptographic hash function?
++ SHA-256
+- AES
+- RSA
+- DES
+> A hash is a one-way, fixed-length digest. SHA-256 gives 256 bits.
+
+m | The output (digest) size of MD5 is:
++ 128 bits
+- 160 bits
+- 256 bits
+- 512 bits
+> MD5 = 128, SHA-1 = 160, SHA-256 = 256. MD5 and SHA-1 are now considered broken.
+
+m | A digital signature provides:
++ authentication, integrity and non-repudiation
+- confidentiality only
+- compression
+- availability
+> It proves who signed and that the data was not changed. It does not encrypt the data.
+
+m | To create a digital signature, the sender signs with:
++ the sender's private key
+- the sender's public key
+- the receiver's public key
+- the receiver's private key
+> The receiver verifies it using the sender's public key.
+
+m | With RSA, if A wants to send a confidential message that only B can read, A encrypts it with:
+- A's private key
+- A's public key
++ B's public key
+- B's private key
+> Only B's private key can decrypt it.
+
+m | A DDoS attack mainly targets which security goal?
+- Confidentiality
+- Integrity
++ Availability
+- Non-repudiation
+> It floods a service so legitimate users cannot reach it.
+
+m | The best defense against SQL injection is:
++ parameterized queries (prepared statements)
+- hiding the database name
+- using longer passwords
+- disabling HTTPS
+> The query structure is fixed and user input is treated only as data.
+
+m | Cross-Site Scripting (XSS) means:
++ injecting malicious scripts into web pages that other users view
+- stealing a laptop
+- flooding a server with traffic
+- guessing passwords by brute force
+> Defend with output encoding/escaping, input validation and Content Security Policy.
+
+m | Which of the following helps prevent CSRF attacks?
++ Anti-CSRF tokens and SameSite cookies
+- Using port 80
+- Disabling CSS
+- Storing passwords in plain text
+> A CSRF token proves the request came from the real site's form.
+
+b | A firewall:
++ filters network traffic based on security rules
+- speeds up the CPU
+- stores backups
+- converts analog to digital
+> It allows or blocks traffic by IP, port and protocol, or at the application level.
+
+m | The main difference between an IDS and an IPS is that an IPS:
++ can actively block detected threats
+- only logs events
+- is antivirus software
+- encrypts traffic
+> An IDS detects and alerts; an IPS sits inline and can drop malicious traffic.
+
+b | Ransomware is malware that:
++ encrypts the victim's files and demands payment
+- shows advertisements
+- speeds up the computer
+- only spreads by email without doing damage
+> Examples include WannaCry (2017). Offline backups are the main defense.
+
+m | A Trojan horse is malware that:
++ disguises itself as legitimate software
+- self-replicates across networks with no user action
+- only attacks printers
+- is always harmless
+> Unlike a worm, a Trojan does not replicate on its own.
+
+m | A worm differs from a virus in that a worm:
++ spreads by itself over networks without attaching to a host file
+- needs a host program to spread
+- cannot cause damage
+- only infects boot sectors
+> A virus attaches to files and needs user action; a worm self-propagates.
+
+m | Two-factor authentication combines, for example:
++ something you know (password) and something you have (OTP or phone)
+- two passwords
+- a username and a password
+- two security questions
+> The factors are knowledge, possession and inherence (biometrics).
+
+m | User passwords should be stored as:
++ salted hashes using bcrypt, scrypt or Argon2
+- plain text
+- Base64-encoded strings
+- encrypted with a reversible key stored in the same table
+> Slow salted hashes resist rainbow tables and brute force.
+
+m | Buffer overflow vulnerabilities are most common in programs written in:
++ C/C++
+- Java
+- Python
+- C#
+> C/C++ do not check array bounds automatically.
+
+m | The principle of least privilege means:
++ giving users only the minimum access they need to do their job
+- giving everyone admin rights
+- removing all passwords
+- sharing accounts
+> It limits the damage if an account is compromised.
+
+c | In a TLS session, the bulk application data is encrypted using:
++ a symmetric session key
+- the server's private key
+- the client's public key
+- a hash function
+> Asymmetric cryptography is used during the handshake to agree a key; fast symmetric ciphers (e.g. AES) encrypt the data.
+
+m | A zero-day vulnerability is one that:
++ is unknown to the vendor or has no patch available yet
+- is fixed on day zero
+- affects only old systems
+- is harmless
+> Attackers can exploit it before a fix exists.
+
+m | Social engineering attacks target:
++ human psychology to manipulate people
+- only hardware
+- only encryption algorithms
+- the power supply
+> Examples include pretexting, baiting, tailgating and phishing.
+
+m | The OWASP Top 10 is a list of:
++ the most critical web application security risks
+- the top 10 programming languages
+- the fastest databases
+- the best antivirus products
+> It includes broken access control, injection, cryptographic failures and others.
+
+m | A honeypot is:
++ a decoy system set up to attract and study attackers
+- a password manager
+- a type of firewall rule
+- an encrypted database
+> Any interaction with it is suspicious by definition.
+
+m | A VPN provides:
++ an encrypted tunnel over a public network
+- free internet
+- faster CPU performance
+- a replacement for antivirus
+> Common protocols are IPsec, SSL/TLS and WireGuard.
+
+c | With a Caesar cipher of shift 3, the word BANK is encrypted as:
++ EDQN
+- DCPM
+- ECQN
+- YXKH
+> B -> E, A -> D, N -> Q, K -> N.
+
+m | ISO/IEC 27001 is a standard for:
++ Information Security Management Systems (ISMS)
+- quality management
+- environmental management
+- software testing
+> ISO 9001 is quality; ISO 14001 is environmental.
+
+m | Digital certificates in a PKI are issued by a:
++ Certificate Authority (CA)
+- DNS server
+- web browser
+- firewall
+> The CA signs the certificate binding a public key to an identity (X.509).
+
+c | How many different 4-digit numeric PINs (0000-9999) are possible?
++ 10,000
+- 9,999
+- 1,000
+- 6,561
+> 10 x 10 x 10 x 10 = 10^4 = 10,000.
+
+m | Input validation for security must always be done on the:
++ server side
+- client side only
+- DNS server
+- printer
+> Client-side checks can be bypassed; server-side validation is mandatory.
+
+m | Encrypting data stored on disks and in databases is called:
++ encryption at rest
+- encryption in transit
+- hashing
+- tokenization in transit
+> TLS protects data in transit; disk or database encryption protects data at rest.
+
+c | The 3-2-1 backup rule means:
++ 3 copies of data, on 2 different media, with 1 copy offsite
+- 3 backups per day, 2 per week, 1 per month
+- 3 servers, 2 disks, 1 tape
+- 3 passwords, 2 users, 1 admin
+> It protects against device failure, site disasters and ransomware.
+
+m | Which attack tries every possible key or password until one works?
++ Brute-force attack
+- Phishing
+- Man-in-the-middle
+- Spoofing
+> Long passwords, account lockout and rate limiting defend against it.
+
+m | A man-in-the-middle (MITM) attack is best prevented by:
++ using TLS with certificate validation
+- turning off the firewall
+- using shorter keys
+- using HTTP instead of HTTPS
+> Certificates let the client verify it is talking to the real server.
+
+c | Which secure coding practice prevents an attacker from reading files like ../../etc/passwd via a file-download parameter?
++ Validating and canonicalizing file paths against an allow-list
+- Using GET instead of POST
+- Increasing the session timeout
+- Minifying JavaScript
+> This attack is called path traversal; never pass user input straight into file paths.

@@ -1,0 +1,212 @@
+# Cloud, Data Centre, Big Data & Emerging Tech
+@section ICT
+
+b | Gmail is an example of which cloud service model?
++ SaaS
+- PaaS
+- IaaS
+- DaaS
+> Software as a Service: a complete application delivered over the internet.
+
+m | Amazon EC2 (virtual machines on demand) is an example of:
+- SaaS
+- PaaS
++ IaaS
+- FaaS
+> Infrastructure as a Service gives you virtual servers, storage and networks.
+
+m | Google App Engine and Heroku are examples of:
+- SaaS
++ PaaS
+- IaaS
+- On-premise hosting
+> Platform as a Service: you deploy code; the provider manages the runtime and OS.
+
+m | A cloud shared by several organizations with common concerns is a:
+- Public cloud
+- Private cloud
++ Community cloud
+- Personal cloud
+> NIST deployment models: public, private, community, hybrid.
+
+m | A hybrid cloud is:
++ a combination of private and public cloud
+- two public clouds from the same vendor
+- a cloud with no internet
+- a type of hypervisor
+> Sensitive workloads stay private; others burst to the public cloud.
+
+m | A Type 1 (bare-metal) hypervisor:
++ runs directly on the physical hardware
+- runs as an application on a host OS
+- is the same as a container
+- is a web browser plug-in
+> Examples: VMware ESXi, Microsoft Hyper-V, Xen. Type 2 examples: VirtualBox, VMware Workstation.
+
+m | Docker containers differ from virtual machines because containers:
++ share the host operating system's kernel
+- each need a full guest OS
+- cannot run on Linux
+- are always slower than VMs
+> This makes containers lighter and faster to start.
+
+m | Kubernetes is used for:
++ container orchestration
+- word processing
+- relational database design
+- email delivery
+> It automates deploying, scaling and healing containers.
+
+m | In cloud computing, elasticity means:
++ automatically scaling resources up or down as demand changes
+- the cloud never fails
+- data is compressed
+- using rubber cables
+> You pay for what you use.
+
+m | Which Uptime Institute data centre tier offers the highest availability?
+- Tier I
+- Tier II
+- Tier III
++ Tier IV
+> Tier IV is fault tolerant, about 99.995% availability.
+
+c | A data centre's PUE (Power Usage Effectiveness) is 2.0. This means:
++ for every 1 W used by IT equipment, another 1 W goes to cooling and other overhead
+- the data centre is 200% efficient
+- IT equipment uses twice the total power
+- half the servers are idle
+> PUE = total facility power / IT equipment power. The ideal is 1.0.
+
+m | RAID 1 provides:
++ mirroring (an exact copy on two disks)
+- striping without redundancy
+- striping with distributed parity
+- data compression
+> RAID 0 = striping, RAID 1 = mirroring, RAID 5 = striping with parity (at least 3 disks).
+
+c | RAID 5 with four 1 TB disks gives how much usable storage?
+- 4 TB
++ 3 TB
+- 2 TB
+- 1 TB
+> One disk's worth of capacity is used for parity: (n - 1) x size = 3 TB.
+
+m | In disaster recovery, RPO (Recovery Point Objective) means:
++ the maximum acceptable amount of data loss, measured in time
+- the time needed to restore service
+- the cost of recovery
+- the number of backup tapes
+> RTO (Recovery Time Objective) is the maximum acceptable downtime.
+
+m | The original 3 Vs of Big Data are:
++ Volume, Velocity, Variety
+- Value, Version, Visibility
+- Volume, Validity, Vision
+- Velocity, Virtualization, Value
+> Later definitions add Veracity and Value (5 Vs).
+
+m | In Hadoop, distributed storage is provided by:
++ HDFS
+- MapReduce
+- YARN
+- Hive
+> MapReduce does processing, YARN manages resources, and Hive provides SQL-like queries.
+
+m | Apache Spark's main advantage over classic MapReduce is:
++ in-memory processing, making it much faster for iterative jobs
+- it uses only magnetic tape
+- it has no API
+- it supports only one machine
+> Spark keeps intermediate data in memory (RDDs/DataFrames).
+
+b | IoT stands for:
++ Internet of Things
+- Internet of Technology
+- Integration of Tools
+- Input-output Terminal
+> Networked physical devices such as sensors, smart meters and wearables.
+
+m | Machine learning using labeled training data is called:
++ supervised learning
+- unsupervised learning
+- reinforcement learning
+- clustering
+> Examples: classification and regression.
+
+m | K-means clustering is an example of:
+- supervised learning
++ unsupervised learning
+- reinforcement learning
+- rule-based expert systems
+> It groups unlabeled data into k clusters.
+
+m | Edge computing means:
++ processing data near where it is generated instead of in a distant data centre
+- computing only on laptops
+- using sharp-edged hardware
+- storing everything on tape
+> It reduces latency and bandwidth (IoT, autonomous vehicles).
+
+m | A hot site in disaster recovery is:
++ a fully equipped, ready-to-run backup facility with current data
+- an empty room with power only
+- a site in a hot climate
+- an overheated server room
+> A cold site has only space and power; a warm site is in between.
+
+m | A data lake stores:
++ large volumes of raw data in its native format
+- only cleaned, structured, summarized data
+- only images
+- only backups
+> A data warehouse stores processed, structured data for reporting.
+
+b | The basic unit of information in a quantum computer is a:
++ qubit
+- bit
+- byte
+- quark
+> A qubit can be in a superposition of 0 and 1.
+
+m | AWS Lambda is an example of:
++ serverless computing (Function as a Service)
+- a physical server
+- a relational database
+- a web browser
+> You upload functions; the provider runs and scales them per request.
+
+c | The CAP theorem says that when a network partition happens, a distributed system must choose between:
++ consistency and availability
+- cost and performance
+- capacity and price
+- caching and partitioning
+> CAP = Consistency, Availability, Partition tolerance; you cannot have all three during a partition.
+
+m | Augmented Reality (AR) means:
++ overlaying digital information on the real-world view
+- a fully virtual world that replaces reality
+- a 3D printer
+- a cloud backup
+> VR is fully immersive; AR adds to the real view.
+
+m | Which technology lets one physical server run several isolated operating systems at once?
++ Virtualization
+- Defragmentation
+- Overclocking
+- Spooling
+> A hypervisor shares CPU, memory and storage among virtual machines.
+
+m | A Large Language Model (LLM) is a type of:
++ AI model trained on large text data to understand and generate language
+- relational database
+- network protocol
+- storage device
+> LLMs are based on the Transformer architecture.
+
+c | In cloud computing's shared responsibility model for IaaS, who is responsible for patching the guest operating system?
++ The customer
+- The cloud provider
+- The internet service provider
+- Nobody
+> The provider secures the physical hardware and hypervisor; the customer manages the OS, applications and data.

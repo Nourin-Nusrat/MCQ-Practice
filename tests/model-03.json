@@ -1,0 +1,1409 @@
+{
+ "id": "model-03",
+ "title": "AD ICT Model Test 03 (100 marks)",
+ "version": 1,
+ "durationMin": 60,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "cybersecurity-035",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "critical",
+   "q": "The 3-2-1 backup rule means:",
+   "options": [
+    "3 copies of data, on 2 different media, with 1 copy offsite",
+    "3 backups per day, 2 per week, 1 per month",
+    "3 servers, 2 disks, 1 tape",
+    "3 passwords, 2 users, 1 admin"
+   ],
+   "answer": 0,
+   "explain": "It protects against device failure, site disasters and ransomware."
+  },
+  {
+   "id": "fintech-payments-016",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "A smart contract is:",
+   "options": [
+    "self-executing program code stored on a blockchain",
+    "a paper contract signed digitally",
+    "a bank loan agreement",
+    "an SMS banking service"
+   ],
+   "answer": 0,
+   "explain": "It runs automatically when its conditions are met (e.g. on Ethereum)."
+  },
+  {
+   "id": "cloud-bigdata-emerging-016",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "In Hadoop, distributed storage is provided by:",
+   "options": [
+    "HDFS",
+    "MapReduce",
+    "YARN",
+    "Hive"
+   ],
+   "answer": 0,
+   "explain": "MapReduce does processing, YARN manages resources, and Hive provides SQL-like queries."
+  },
+  {
+   "id": "data-structures-025",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Time to insert a node at the beginning of a singly linked list is:",
+   "options": [
+    "O(1)",
+    "O(n)",
+    "O(log n)",
+    "O(n^2)"
+   ],
+   "answer": 0,
+   "explain": "Create the node, point it to the old head, update head. No traversal needed."
+  },
+  {
+   "id": "digital-logic-007",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Which gates are called universal gates?",
+   "options": [
+    "NAND and NOR",
+    "AND and OR",
+    "XOR and XNOR",
+    "NOT and AND"
+   ],
+   "answer": 0,
+   "explain": "Any Boolean function can be built using only NAND gates, or only NOR gates."
+  },
+  {
+   "id": "programming-032",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In C++, a function declared with the keyword virtual supports:",
+   "options": [
+    "run-time polymorphism",
+    "operator overloading",
+    "compile-time binding",
+    "templates"
+   ],
+   "answer": 0,
+   "explain": "Virtual functions are resolved at run time through the vtable."
+  },
+  {
+   "id": "software-engineering-008",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Testing done by users at the developer's site before release is called:",
+   "options": [
+    "Alpha testing",
+    "Beta testing",
+    "Unit testing",
+    "Regression testing"
+   ],
+   "answer": 0,
+   "explain": "Alpha testing happens at the developer's site; beta testing at the customer's site."
+  },
+  {
+   "id": "dbms-010",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which clause filters groups after GROUP BY?",
+   "options": [
+    "WHERE",
+    "HAVING",
+    "ORDER BY",
+    "DISTINCT"
+   ],
+   "answer": 1,
+   "explain": "WHERE filters rows before grouping; HAVING filters the groups (often with aggregates)."
+  },
+  {
+   "id": "networking-018",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "SMTP uses which default port?",
+   "options": [
+    "110",
+    "143",
+    "25",
+    "53"
+   ],
+   "answer": 2,
+   "explain": "SMTP 25 (587 for submission), POP3 110, IMAP 143, DNS 53."
+  },
+  {
+   "id": "operating-systems-012",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Paging suffers from which type of fragmentation?",
+   "options": [
+    "Internal fragmentation",
+    "External fragmentation",
+    "Both, equally",
+    "Neither"
+   ],
+   "answer": 0,
+   "explain": "The last page of a process may be partly empty. Segmentation suffers from external fragmentation."
+  },
+  {
+   "id": "web-client-server-018",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which of the following is web server software?",
+   "options": [
+    "Nginx",
+    "MySQL",
+    "React",
+    "Git"
+   ],
+   "answer": 0,
+   "explain": "Nginx and Apache HTTP Server are web servers. React is a front-end library."
+  },
+  {
+   "id": "cybersecurity-018",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A worm differs from a virus in that a worm:",
+   "options": [
+    "spreads by itself over networks without attaching to a host file",
+    "needs a host program to spread",
+    "cannot cause damage",
+    "only infects boot sectors"
+   ],
+   "answer": 0,
+   "explain": "A virus attaches to files and needs user action; a worm self-propagates."
+  },
+  {
+   "id": "fintech-payments-025",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "basic",
+   "q": "KYC in banking stands for:",
+   "options": [
+    "Know Your Customer",
+    "Keep Your Card",
+    "Key Yield Calculation",
+    "Know Your Credit"
+   ],
+   "answer": 0,
+   "explain": "Customer identity verification; e-KYC does this digitally."
+  },
+  {
+   "id": "cloud-bigdata-emerging-008",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "Kubernetes is used for:",
+   "options": [
+    "container orchestration",
+    "word processing",
+    "relational database design",
+    "email delivery"
+   ],
+   "answer": 0,
+   "explain": "It automates deploying, scaling and healing containers."
+  },
+  {
+   "id": "data-structures-005",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which sorting algorithm guarantees O(n log n) time even in the worst case?",
+   "options": [
+    "Quick Sort",
+    "Bubble Sort",
+    "Merge Sort",
+    "Insertion Sort"
+   ],
+   "answer": 2,
+   "explain": "Merge Sort always splits in half and merges in linear time: O(n log n) in best, average and worst case. (Heap Sort also does.)"
+  },
+  {
+   "id": "digital-logic-002",
+   "topic": "Digital Logic & Number Systems",
+   "level": "basic",
+   "q": "Decimal 25 in binary is:",
+   "options": [
+    "11011",
+    "11001",
+    "10101",
+    "11100"
+   ],
+   "answer": 1,
+   "explain": "25 = 16 + 8 + 1 = 11001."
+  },
+  {
+   "id": "programming-012",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "A constructor in Java/C++ must have:",
+   "options": [
+    "the same name as the class",
+    "any name ending in Init",
+    "the name main",
+    "a void return type"
+   ],
+   "answer": 0,
+   "explain": "A constructor has the class's name and no return type."
+  },
+  {
+   "id": "software-engineering-018",
+   "topic": "Software Engineering",
+   "level": "basic",
+   "q": "Which of the following is a distributed version control system?",
+   "options": [
+    "Git",
+    "Jira",
+    "Jenkins",
+    "Docker"
+   ],
+   "answer": 0,
+   "explain": "Git tracks source code history. Jira is issue tracking, Jenkins is CI, Docker is containers."
+  },
+  {
+   "id": "dbms-008",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "COMMIT and ROLLBACK belong to which SQL category?",
+   "options": [
+    "DDL",
+    "DML",
+    "DCL",
+    "TCL"
+   ],
+   "answer": 3,
+   "explain": "TCL (Transaction Control Language): COMMIT, ROLLBACK, SAVEPOINT."
+  },
+  {
+   "id": "networking-002",
+   "topic": "Networking & Data Communication",
+   "level": "basic",
+   "q": "The TCP/IP model is commonly described as having how many layers?",
+   "options": [
+    "4",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Network Access (Link), Internet, Transport, Application. Some books use a 5-layer hybrid model."
+  },
+  {
+   "id": "operating-systems-018",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "The TLB (Translation Lookaside Buffer) is a:",
+   "options": [
+    "cache of recent page table entries",
+    "type of hard disk",
+    "CPU register for the stack",
+    "network buffer"
+   ],
+   "answer": 0,
+   "explain": "A TLB hit avoids an extra memory access for the page table."
+  },
+  {
+   "id": "web-client-server-020",
+   "topic": "Web, Internet & Client-Server",
+   "level": "basic",
+   "q": "Which HTML tag creates the largest heading?",
+   "options": [
+    "<h1>",
+    "<h6>",
+    "<head>",
+    "<heading>"
+   ],
+   "answer": 0,
+   "explain": "Headings run from h1 (largest) to h6 (smallest)."
+  },
+  {
+   "id": "cybersecurity-028",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "A VPN provides:",
+   "options": [
+    "an encrypted tunnel over a public network",
+    "free internet",
+    "faster CPU performance",
+    "a replacement for antivirus"
+   ],
+   "answer": 0,
+   "explain": "Common protocols are IPsec, SSL/TLS and WireGuard."
+  },
+  {
+   "id": "fintech-payments-005",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "NPSB (National Payment Switch Bangladesh) mainly enables:",
+   "options": [
+    "interbank ATM, POS and internet-banking fund transfers",
+    "stock trading",
+    "foreign exchange auctions",
+    "tax collection only"
+   ],
+   "answer": 0,
+   "explain": "It connects different banks' card and online channels."
+  },
+  {
+   "id": "cloud-bigdata-emerging-029",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "A Large Language Model (LLM) is a type of:",
+   "options": [
+    "AI model trained on large text data to understand and generate language",
+    "relational database",
+    "network protocol",
+    "storage device"
+   ],
+   "answer": 0,
+   "explain": "LLMs are based on the Transformer architecture."
+  },
+  {
+   "id": "data-structures-004",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Worst-case time complexity of Quick Sort is:",
+   "options": [
+    "O(n log n)",
+    "O(n^2)",
+    "O(n)",
+    "O(log n)"
+   ],
+   "answer": 1,
+   "explain": "When the pivot is always the smallest or largest element (e.g. already sorted input with first-element pivot), partitions are unbalanced: O(n^2)."
+  },
+  {
+   "id": "digital-logic-014",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "In a half adder, Sum and Carry are given by:",
+   "options": [
+    "Sum = A XOR B, Carry = A AND B",
+    "Sum = A OR B, Carry = A AND B",
+    "Sum = A AND B, Carry = A XOR B",
+    "Sum = A XNOR B, Carry = A OR B"
+   ],
+   "answer": 0,
+   "explain": "1 + 1 = 10 in binary: Sum 0 (XOR), Carry 1 (AND)."
+  },
+  {
+   "id": "programming-024",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In Python, what is the type of [1, 2, 3]?",
+   "options": [
+    "tuple",
+    "list",
+    "dict",
+    "set"
+   ],
+   "answer": 1,
+   "explain": "Square brackets make a list; parentheses a tuple; braces with key:value a dict."
+  },
+  {
+   "id": "software-engineering-009",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Re-running tests after a change to make sure existing features still work is called:",
+   "options": [
+    "Smoke testing",
+    "Regression testing",
+    "Unit testing",
+    "Acceptance testing"
+   ],
+   "answer": 1,
+   "explain": "Regression testing catches new bugs introduced into old functionality."
+  },
+  {
+   "id": "dbms-018",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In an ER diagram, a weak entity set is drawn as a:",
+   "options": [
+    "double rectangle",
+    "dashed ellipse",
+    "double ellipse",
+    "triangle"
+   ],
+   "answer": 0,
+   "explain": "A weak entity depends on an owner entity. A double ellipse is a multivalued attribute; a dashed ellipse is a derived attribute."
+  },
+  {
+   "id": "networking-044",
+   "topic": "Networking & Data Communication",
+   "level": "critical",
+   "q": "How many subnets with at least 30 usable hosts each can be made from 192.168.1.0/24?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "30 hosts need 5 host bits (32 - 2 = 30), giving /27. 2^(27-24) = 8 subnets."
+  },
+  {
+   "id": "operating-systems-008",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Belady's anomaly can occur with which page replacement algorithm?",
+   "options": [
+    "FIFO",
+    "LRU",
+    "Optimal",
+    "LFU with aging"
+   ],
+   "answer": 0,
+   "explain": "With FIFO, adding more frames can sometimes increase page faults."
+  },
+  {
+   "id": "web-client-server-019",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which protocol is used to send email between mail servers?",
+   "options": [
+    "SMTP",
+    "POP3",
+    "IMAP",
+    "FTP"
+   ],
+   "answer": 0,
+   "explain": "SMTP sends; POP3 and IMAP retrieve mail from a mailbox."
+  },
+  {
+   "id": "cybersecurity-022",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The principle of least privilege means:",
+   "options": [
+    "giving users only the minimum access they need to do their job",
+    "giving everyone admin rights",
+    "removing all passwords",
+    "sharing accounts"
+   ],
+   "answer": 0,
+   "explain": "It limits the damage if an account is compromised."
+  },
+  {
+   "id": "fintech-payments-003",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "BEFTN stands for:",
+   "options": [
+    "Bangladesh Electronic Funds Transfer Network",
+    "Bangladesh E-Finance Transaction Node",
+    "Bank Electronic Fund Transfer Network",
+    "Bangladesh Electronic Foreign Trade Network"
+   ],
+   "answer": 0,
+   "explain": "It handles credit transfers (salary, dividends, bills) and debit transfers."
+  },
+  {
+   "id": "cloud-bigdata-emerging-007",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "Docker containers differ from virtual machines because containers:",
+   "options": [
+    "share the host operating system's kernel",
+    "each need a full guest OS",
+    "cannot run on Linux",
+    "are always slower than VMs"
+   ],
+   "answer": 0,
+   "explain": "This makes containers lighter and faster to start."
+  },
+  {
+   "id": "data-structures-003",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Worst-case time complexity of binary search on n sorted elements is:",
+   "options": [
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(1)"
+   ],
+   "answer": 1,
+   "explain": "Each comparison halves the search space, so at most about log2 n steps."
+  },
+  {
+   "id": "digital-logic-026",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "Decimal 0.5 in binary is:",
+   "options": [
+    "0.1",
+    "0.01",
+    "0.11",
+    "0.101"
+   ],
+   "answer": 0,
+   "explain": "0.5 = 1 x 2^-1, so 0.1 in binary."
+  },
+  {
+   "id": "programming-033",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "In C, what is the output?  int arr[] = {10, 20, 30}; int *p = arr; printf(\"%d\", *(p + 2));",
+   "options": [
+    "30",
+    "20",
+    "12",
+    "address of arr[2]"
+   ],
+   "answer": 0,
+   "explain": "p + 2 points to arr[2]; dereferencing gives 30."
+  },
+  {
+   "id": "software-engineering-007",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Boundary value analysis is a:",
+   "options": [
+    "black-box testing technique",
+    "white-box testing technique",
+    "debugging tool",
+    "code review method"
+   ],
+   "answer": 0,
+   "explain": "It tests values at and around the edges of input ranges."
+  },
+  {
+   "id": "dbms-032",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "Which constraint ensures a column cannot have NULL values?",
+   "options": [
+    "NOT NULL",
+    "UNIQUE",
+    "CHECK",
+    "DEFAULT"
+   ],
+   "answer": 0,
+   "explain": "UNIQUE allows NULL in most DBMSs; NOT NULL forbids it."
+  },
+  {
+   "id": "networking-043",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A VLAN is used to:",
+   "options": [
+    "logically divide one physical LAN into separate broadcast domains",
+    "connect two WANs",
+    "increase cable length",
+    "assign public IP addresses"
+   ],
+   "answer": 0,
+   "explain": "VLANs (IEEE 802.1Q) separate traffic without separate hardware."
+  },
+  {
+   "id": "operating-systems-027",
+   "topic": "Operating Systems",
+   "level": "critical",
+   "q": "Using FIFO page replacement with 3 frames (initially empty), how many page faults occur for the reference string 1 2 3 4 1 2 5 1 2 3 4 5?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "FIFO with 3 frames on this classic string gives 9 faults; with 4 frames it gives 10 (Belady's anomaly)."
+  },
+  {
+   "id": "web-client-server-006",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "Which HTTP method is used to retrieve data and should not change server state?",
+   "options": [
+    "GET",
+    "POST",
+    "DELETE",
+    "PUT"
+   ],
+   "answer": 0,
+   "explain": "GET is safe and idempotent. POST usually creates resources."
+  },
+  {
+   "id": "cybersecurity-006",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The output (digest) size of MD5 is:",
+   "options": [
+    "128 bits",
+    "160 bits",
+    "256 bits",
+    "512 bits"
+   ],
+   "answer": 0,
+   "explain": "MD5 = 128, SHA-1 = 160, SHA-256 = 256. MD5 and SHA-1 are now considered broken."
+  },
+  {
+   "id": "fintech-payments-030",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "Which is an example of a Mobile Financial Service (MFS) in Bangladesh?",
+   "options": [
+    "bKash",
+    "SWIFT",
+    "BEFTN",
+    "Visa"
+   ],
+   "answer": 0,
+   "explain": "Other examples are Nagad and Rocket."
+  },
+  {
+   "id": "cloud-bigdata-emerging-026",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "The CAP theorem says that when a network partition happens, a distributed system must choose between:",
+   "options": [
+    "consistency and availability",
+    "cost and performance",
+    "capacity and price",
+    "caching and partitioning"
+   ],
+   "answer": 0,
+   "explain": "CAP = Consistency, Availability, Partition tolerance; you cannot have all three during a partition."
+  },
+  {
+   "id": "data-structures-001",
+   "topic": "Data Structures & Algorithms",
+   "level": "basic",
+   "q": "Which data structure follows the LIFO (Last In, First Out) principle?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Linked list",
+    "Binary tree"
+   ],
+   "answer": 1,
+   "explain": "A stack adds and removes at the same end (top), so the last item pushed is the first popped."
+  },
+  {
+   "id": "digital-logic-022",
+   "topic": "Digital Logic & Number Systems",
+   "level": "critical",
+   "q": "How many minterms are there for a Boolean function of 4 variables?",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "2^4 = 16 input combinations, one minterm each."
+  },
+  {
+   "id": "programming-026",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Structured programming discourages the use of:",
+   "options": [
+    "goto statements",
+    "loops",
+    "functions",
+    "if-else statements"
+   ],
+   "answer": 0,
+   "explain": "Structured programming uses only sequence, selection and iteration. Dijkstra argued against goto."
+  },
+  {
+   "id": "software-engineering-012",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "COCOMO is a model for:",
+   "options": [
+    "software cost and effort estimation",
+    "software testing",
+    "requirement gathering",
+    "configuration management"
+   ],
+   "answer": 0,
+   "explain": "COCOMO (Boehm) estimates effort from size in KLOC."
+  },
+  {
+   "id": "dbms-001",
+   "topic": "Database Management Systems",
+   "level": "basic",
+   "q": "The key chosen to uniquely identify each row of a table is the:",
+   "options": [
+    "Foreign key",
+    "Primary key",
+    "Composite attribute",
+    "Alternate key"
+   ],
+   "answer": 1,
+   "explain": "One candidate key is chosen as the primary key. It must be unique and NOT NULL."
+  },
+  {
+   "id": "networking-007",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "A MAC address is how many bits long?",
+   "options": [
+    "32",
+    "48",
+    "64",
+    "128"
+   ],
+   "answer": 1,
+   "explain": "48 bits, written as 6 hex pairs such as 00:1A:2B:3C:4D:5E."
+  },
+  {
+   "id": "operating-systems-011",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Virtual memory is commonly implemented using:",
+   "options": [
+    "demand paging",
+    "spooling",
+    "buffering only",
+    "direct memory access"
+   ],
+   "answer": 0,
+   "explain": "Pages are loaded only when referenced."
+  },
+  {
+   "id": "web-client-server-026",
+   "topic": "Web, Internet & Client-Server",
+   "level": "medium",
+   "q": "HTTP/2's main improvement over HTTP/1.1 is:",
+   "options": [
+    "multiplexing several requests over one connection",
+    "removing TCP",
+    "using port 21",
+    "plain-text headers only"
+   ],
+   "answer": 0,
+   "explain": "HTTP/2 adds binary framing, multiplexing and header compression."
+  },
+  {
+   "id": "cybersecurity-014",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "basic",
+   "q": "A firewall:",
+   "options": [
+    "filters network traffic based on security rules",
+    "speeds up the CPU",
+    "stores backups",
+    "converts analog to digital"
+   ],
+   "answer": 0,
+   "explain": "It allows or blocks traffic by IP, port and protocol, or at the application level."
+  },
+  {
+   "id": "fintech-payments-011",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "The eNaira is the CBDC of:",
+   "options": [
+    "Nigeria",
+    "Kenya",
+    "Ghana",
+    "India"
+   ],
+   "answer": 0,
+   "explain": "It was launched in October 2021."
+  },
+  {
+   "id": "cloud-bigdata-emerging-013",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "critical",
+   "q": "RAID 5 with four 1 TB disks gives how much usable storage?",
+   "options": [
+    "4 TB",
+    "3 TB",
+    "2 TB",
+    "1 TB"
+   ],
+   "answer": 1,
+   "explain": "One disk's worth of capacity is used for parity: (n - 1) x size = 3 TB."
+  },
+  {
+   "id": "data-structures-030",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "Which of these sorting algorithms is stable?",
+   "options": [
+    "Quick Sort",
+    "Heap Sort",
+    "Merge Sort",
+    "Selection Sort"
+   ],
+   "answer": 2,
+   "explain": "Merge Sort keeps equal elements in their original order. Standard Quick, Heap and Selection Sort are not stable."
+  },
+  {
+   "id": "digital-logic-012",
+   "topic": "Digital Logic & Number Systems",
+   "level": "medium",
+   "q": "By De Morgan's theorem, (A . B)' equals:",
+   "options": [
+    "A' + B'",
+    "A' . B'",
+    "A + B",
+    "A . B'"
+   ],
+   "answer": 0,
+   "explain": "The complement of a product is the sum of the complements."
+  },
+  {
+   "id": "programming-008",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "In C, what is the value of 7 % 3?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "2.33"
+   ],
+   "answer": 0,
+   "explain": "% gives the remainder: 7 = 2 x 3 + 1."
+  },
+  {
+   "id": "software-engineering-016",
+   "topic": "Software Engineering",
+   "level": "medium",
+   "q": "Modifying software so it works in a new environment (new OS or hardware) is:",
+   "options": [
+    "Corrective maintenance",
+    "Adaptive maintenance",
+    "Perfective maintenance",
+    "Preventive maintenance"
+   ],
+   "answer": 1,
+   "explain": "Corrective fixes bugs; adaptive handles environment change; perfective adds improvements; preventive avoids future problems."
+  },
+  {
+   "id": "dbms-015",
+   "topic": "Database Management Systems",
+   "level": "medium",
+   "q": "In SQL LIKE, which wildcard matches any sequence of zero or more characters?",
+   "options": [
+    "_",
+    "%",
+    "*",
+    "?"
+   ],
+   "answer": 1,
+   "explain": "% matches any sequence; _ matches exactly one character."
+  },
+  {
+   "id": "networking-023",
+   "topic": "Networking & Data Communication",
+   "level": "medium",
+   "q": "The correct order of the TCP three-way handshake is:",
+   "options": [
+    "SYN, SYN-ACK, ACK",
+    "SYN, ACK, SYN-ACK",
+    "ACK, SYN, SYN-ACK",
+    "SYN, FIN, ACK"
+   ],
+   "answer": 0,
+   "explain": "The client sends SYN, the server replies SYN-ACK, the client sends ACK."
+  },
+  {
+   "id": "operating-systems-014",
+   "topic": "Operating Systems",
+   "level": "medium",
+   "q": "Which of the following is NOT a requirement of a critical-section solution?",
+   "options": [
+    "Mutual exclusion",
+    "Progress",
+    "Bounded waiting",
+    "Preemption"
+   ],
+   "answer": 3,
+   "explain": "A valid solution needs mutual exclusion, progress and bounded waiting."
+  },
+  {
+   "id": "web-client-server-025",
+   "topic": "Web, Internet & Client-Server",
+   "level": "critical",
+   "q": "Which HTTP header is used to send a JWT or bearer token in REST APIs?",
+   "options": [
+    "Authorization",
+    "Content-Type",
+    "Accept",
+    "Host"
+   ],
+   "answer": 0,
+   "explain": "Example: Authorization: Bearer <token>."
+  },
+  {
+   "id": "cybersecurity-011",
+   "topic": "Cybersecurity & Secure Programming",
+   "level": "medium",
+   "q": "The best defense against SQL injection is:",
+   "options": [
+    "parameterized queries (prepared statements)",
+    "hiding the database name",
+    "using longer passwords",
+    "disabling HTTPS"
+   ],
+   "answer": 0,
+   "explain": "The query structure is fixed and user input is treated only as data."
+  },
+  {
+   "id": "fintech-payments-017",
+   "topic": "Fintech, Payment Systems & CBDC",
+   "level": "medium",
+   "q": "SWIFT stands for:",
+   "options": [
+    "Society for Worldwide Interbank Financial Telecommunication",
+    "Secure World Interbank Fund Transfer",
+    "System for Worldwide International Fund Transfer",
+    "Standard Wire Interbank Funds Transfer"
+   ],
+   "answer": 0,
+   "explain": "SWIFT is a messaging network headquartered in Belgium. It sends payment messages; it does not move money itself."
+  },
+  {
+   "id": "cloud-bigdata-emerging-002",
+   "topic": "Cloud, Data Centre, Big Data & Emerging Tech",
+   "level": "medium",
+   "q": "Amazon EC2 (virtual machines on demand) is an example of:",
+   "options": [
+    "SaaS",
+    "PaaS",
+    "IaaS",
+    "FaaS"
+   ],
+   "answer": 2,
+   "explain": "Infrastructure as a Service gives you virtual servers, storage and networks."
+  },
+  {
+   "id": "data-structures-015",
+   "topic": "Data Structures & Algorithms",
+   "level": "medium",
+   "q": "A tree with n nodes has how many edges?",
+   "options": [
+    "n",
+    "n - 1",
+    "n + 1",
+    "2n"
+   ],
+   "answer": 1,
+   "explain": "Every node except the root has exactly one parent edge, so n - 1 edges."
+  },
+  {
+   "id": "general-knowledge-028",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The member of the World Bank Group that lends to the private sector is the:",
+   "options": [
+    "IFC",
+    "IDA",
+    "IBRD",
+    "ICSID"
+   ],
+   "answer": 0,
+   "explain": "IDA gives concessional loans to poorer countries; ICSID settles investment disputes."
+  },
+  {
+   "id": "general-knowledge-012",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Asian Infrastructure Investment Bank (AIIB) is headquartered in:",
+   "options": [
+    "Beijing",
+    "Shanghai",
+    "Manila",
+    "Singapore"
+   ],
+   "answer": 0,
+   "explain": "The New Development Bank (BRICS) is in Shanghai."
+  },
+  {
+   "id": "general-knowledge-017",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Constitution of Bangladesh was adopted on:",
+   "options": [
+    "4 November 1972",
+    "16 December 1972",
+    "26 March 1972",
+    "10 January 1972"
+   ],
+   "answer": 0,
+   "explain": "It took effect on 16 December 1972."
+  },
+  {
+   "id": "general-knowledge-005",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "The fiscal year of Bangladesh runs from:",
+   "options": [
+    "July to June",
+    "January to December",
+    "April to March",
+    "October to September"
+   ],
+   "answer": 0,
+   "explain": "For example, FY2026-27 runs from 1 July 2026 to 30 June 2027."
+  },
+  {
+   "id": "general-knowledge-035",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Bretton Woods Conference of 1944 led to the creation of:",
+   "options": [
+    "the IMF and the World Bank (IBRD)",
+    "the United Nations and NATO",
+    "the WTO and the ADB",
+    "the European Union"
+   ],
+   "answer": 0,
+   "explain": "The WTO came much later (1995), replacing GATT."
+  },
+  {
+   "id": "general-knowledge-037",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh's first Export Processing Zone (EPZ) was established in:",
+   "options": [
+    "Chattogram",
+    "Dhaka (Savar)",
+    "Mongla",
+    "Cumilla"
+   ],
+   "answer": 0,
+   "explain": "Chattogram EPZ started in 1983."
+  },
+  {
+   "id": "general-knowledge-030",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "Bangladesh launched its first communication satellite in:",
+   "options": [
+    "2018",
+    "2016",
+    "2020",
+    "2014"
+   ],
+   "answer": 0,
+   "explain": "It was launched on 12 May 2018 from Florida, USA."
+  },
+  {
+   "id": "general-knowledge-038",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "The Rooppur Nuclear Power Plant is located in:",
+   "options": [
+    "Pabna",
+    "Kushtia",
+    "Rajshahi",
+    "Natore"
+   ],
+   "answer": 0,
+   "explain": "It is at Ishwardi, Pabna, and is being built with Russian cooperation."
+  },
+  {
+   "id": "general-knowledge-006",
+   "topic": "General Knowledge",
+   "level": "basic",
+   "q": "Monetary policy in Bangladesh is formulated by:",
+   "options": [
+    "Bangladesh Bank",
+    "the Ministry of Finance",
+    "the National Board of Revenue",
+    "the Planning Commission"
+   ],
+   "answer": 0,
+   "explain": "The central bank sets policy rates, CRR and other monetary tools."
+  },
+  {
+   "id": "general-knowledge-032",
+   "topic": "General Knowledge",
+   "level": "medium",
+   "q": "UNESCO declared 21 February as International Mother Language Day in:",
+   "options": [
+    "1999",
+    "2000",
+    "1998",
+    "2001"
+   ],
+   "answer": 0,
+   "explain": "The declaration was made on 17 November 1999 and first observed in 2000."
+  },
+  {
+   "id": "iq-math-050",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "In a class of 50 students, 30 like tea, 25 like coffee and 10 like both. How many like neither?",
+   "options": [
+    "5",
+    "15",
+    "0",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Tea or coffee = 30 + 25 - 10 = 45, so neither = 50 - 45 = 5."
+  },
+  {
+   "id": "iq-math-064",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The sum of the interior angles of a hexagon is:",
+   "options": [
+    "720 degrees",
+    "540 degrees",
+    "1080 degrees",
+    "360 degrees"
+   ],
+   "answer": 0,
+   "explain": "(n - 2) x 180 = 4 x 180 = 720."
+  },
+  {
+   "id": "iq-math-068",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "What is 25% of 25% of 160?",
+   "options": [
+    "10",
+    "40",
+    "20",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "25% of 160 = 40, and 25% of 40 = 10."
+  },
+  {
+   "id": "iq-math-030",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?",
+   "options": [
+    "8 : 12 : 15",
+    "2 : 3 : 5",
+    "8 : 12 : 10",
+    "6 : 9 : 15"
+   ],
+   "answer": 0,
+   "explain": "Make B equal: A:B = 8:12 and B:C = 12:15."
+  },
+  {
+   "id": "iq-math-075",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The sum of three consecutive integers is 72. The largest is:",
+   "options": [
+    "25",
+    "24",
+    "26",
+    "23"
+   ],
+   "answer": 0,
+   "explain": "23 + 24 + 25 = 72."
+  },
+  {
+   "id": "iq-math-053",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "If x + 1/x = 3, then x^2 + 1/x^2 = ?",
+   "options": [
+    "7",
+    "9",
+    "11",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "(x + 1/x)^2 = x^2 + 2 + 1/x^2, so 9 - 2 = 7."
+  },
+  {
+   "id": "iq-math-013",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "If BANK is coded as CBOL, then CASH is coded as:",
+   "options": [
+    "DBTI",
+    "DBSI",
+    "DATI",
+    "BZRG"
+   ],
+   "answer": 0,
+   "explain": "Each letter is shifted forward by 1."
+  },
+  {
+   "id": "iq-math-022",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "A price is increased by 20% and then decreased by 20%. The net change is:",
+   "options": [
+    "4% decrease",
+    "no change",
+    "4% increase",
+    "2% decrease"
+   ],
+   "answer": 0,
+   "explain": "1.2 x 0.8 = 0.96, i.e. a 4% decrease."
+  },
+  {
+   "id": "iq-math-078",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "3 shirts and 2 trousers cost Tk 700, and 1 shirt and 1 trouser cost Tk 300. The price of one shirt is:",
+   "options": [
+    "Tk 100",
+    "Tk 200",
+    "Tk 150",
+    "Tk 120"
+   ],
+   "answer": 0,
+   "explain": "Doubling the second equation gives 2s + 2t = 600. Subtracting from the first gives s = 100."
+  },
+  {
+   "id": "iq-math-084",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "How many numbers between 1 and 100 (inclusive) are divisible by both 3 and 5?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "33"
+   ],
+   "answer": 0,
+   "explain": "Divisible by 15: 15, 30, 45, 60, 75, 90."
+  },
+  {
+   "id": "iq-math-082",
+   "topic": "IQ & Mathematics",
+   "level": "critical",
+   "q": "What is the unit digit of 7^23?",
+   "options": [
+    "3",
+    "7",
+    "9",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Unit digits of powers of 7 repeat 7, 9, 3, 1. 23 mod 4 = 3, so the third in the cycle is 3."
+  },
+  {
+   "id": "iq-math-051",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "log10(1000) = ?",
+   "options": [
+    "3",
+    "2",
+    "10",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "10^3 = 1000."
+  },
+  {
+   "id": "iq-math-024",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "An item is bought for Tk 800 and sold for Tk 1000. The profit percentage is:",
+   "options": [
+    "25%",
+    "20%",
+    "200%",
+    "22.5%"
+   ],
+   "answer": 0,
+   "explain": "Profit 200 on cost 800 = 25%."
+  },
+  {
+   "id": "iq-math-046",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "In how many ways can the letters of BANK be arranged?",
+   "options": [
+    "24",
+    "12",
+    "16",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "All 4 letters are distinct: 4! = 24."
+  },
+  {
+   "id": "iq-math-026",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The marked price is Tk 1000. After two successive discounts of 10% each, the selling price is:",
+   "options": [
+    "Tk 810",
+    "Tk 800",
+    "Tk 820",
+    "Tk 900"
+   ],
+   "answer": 0,
+   "explain": "1000 x 0.9 x 0.9 = 810."
+  },
+  {
+   "id": "iq-math-059",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The square root of 0.0081 is:",
+   "options": [
+    "0.09",
+    "0.9",
+    "0.009",
+    "0.081"
+   ],
+   "answer": 0,
+   "explain": "0.09 x 0.09 = 0.0081."
+  },
+  {
+   "id": "iq-math-048",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "In how many ways can 2 people be chosen from 5?",
+   "options": [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "C(5,2) = 5 x 4 / 2 = 10."
+  },
+  {
+   "id": "iq-math-010",
+   "topic": "IQ & Mathematics",
+   "level": "basic",
+   "q": "Which is the odd one out? Apple, Mango, Potato, Banana",
+   "options": [
+    "Apple",
+    "Mango",
+    "Potato",
+    "Banana"
+   ],
+   "answer": 2,
+   "explain": "Potato is a vegetable (tuber); the others are fruits."
+  },
+  {
+   "id": "iq-math-056",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The roots of x^2 - 5x + 6 = 0 are:",
+   "options": [
+    "2 and 3",
+    "-2 and -3",
+    "1 and 6",
+    "-1 and 6"
+   ],
+   "answer": 0,
+   "explain": "(x - 2)(x - 3) = 0."
+  },
+  {
+   "id": "iq-math-033",
+   "topic": "IQ & Mathematics",
+   "level": "medium",
+   "q": "The average of 5 numbers is 20. If one number is removed, the average of the remaining 4 is 18. The removed number is:",
+   "options": [
+    "28",
+    "22",
+    "20",
+    "38"
+   ],
+   "answer": 0,
+   "explain": "5 x 20 = 100 and 4 x 18 = 72, so 100 - 72 = 28."
+  }
+ ]
+}

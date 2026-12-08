@@ -1,0 +1,471 @@
+{
+ "id": "topic-programming",
+ "title": "[ICT] Structured & OOP Programming (33 Q)",
+ "version": 1,
+ "durationMin": 33,
+ "negativeMark": 0.25,
+ "questions": [
+  {
+   "id": "programming-001",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "Which of the following is NOT one of the four pillars of OOP?",
+   "options": [
+    "Encapsulation",
+    "Inheritance",
+    "Polymorphism",
+    "Compilation"
+   ],
+   "answer": 3,
+   "explain": "The four pillars are Encapsulation, Abstraction, Inheritance and Polymorphism."
+  },
+  {
+   "id": "programming-002",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "Wrapping data and the methods that work on it into a single unit is called:",
+   "options": [
+    "Encapsulation",
+    "Abstraction",
+    "Inheritance",
+    "Polymorphism"
+   ],
+   "answer": 0,
+   "explain": "A class bundles fields and methods; access modifiers hide the internal details."
+  },
+  {
+   "id": "programming-003",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Method overloading is an example of:",
+   "options": [
+    "compile-time (static) polymorphism",
+    "run-time (dynamic) polymorphism",
+    "encapsulation",
+    "multiple inheritance"
+   ],
+   "answer": 0,
+   "explain": "Overloaded methods share a name but differ in parameters; the compiler picks one at compile time."
+  },
+  {
+   "id": "programming-004",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Method overriding is used to achieve:",
+   "options": [
+    "compile-time polymorphism",
+    "run-time polymorphism",
+    "data hiding",
+    "constructor chaining"
+   ],
+   "answer": 1,
+   "explain": "The overriding method is chosen at run time from the actual object type (dynamic dispatch)."
+  },
+  {
+   "id": "programming-005",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In C, sizeof(char) is always:",
+   "options": [
+    "1 byte",
+    "2 bytes",
+    "4 bytes",
+    "compiler dependent"
+   ],
+   "answer": 0,
+   "explain": "The C standard defines sizeof(char) as 1."
+  },
+  {
+   "id": "programming-006",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "What does this C code print?  int a = 10; printf(\"%d\", a++);",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "Compile error"
+   ],
+   "answer": 0,
+   "explain": "Post-increment returns the old value (10), then increases a to 11."
+  },
+  {
+   "id": "programming-007",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In C, what is the value of i after:  int i = 7 / 2;",
+   "options": [
+    "3",
+    "3.5",
+    "4",
+    "Compile error"
+   ],
+   "answer": 0,
+   "explain": "Integer division truncates toward zero: 7 / 2 = 3."
+  },
+  {
+   "id": "programming-008",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "In C, what is the value of 7 % 3?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "2.33"
+   ],
+   "answer": 0,
+   "explain": "% gives the remainder: 7 = 2 x 3 + 1."
+  },
+  {
+   "id": "programming-009",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "What does this C code print?  int i; for(i = 0; i < 5; i++); printf(\"%d\", i);",
+   "options": [
+    "5",
+    "4",
+    "0 1 2 3 4",
+    "Compile error"
+   ],
+   "answer": 0,
+   "explain": "The semicolon after for() makes an empty loop body. The loop ends when i = 5, then printf runs once."
+  },
+  {
+   "id": "programming-010",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In Java, which keyword prevents a class from being inherited?",
+   "options": [
+    "static",
+    "final",
+    "abstract",
+    "private"
+   ],
+   "answer": 1,
+   "explain": "A final class cannot be extended (e.g. java.lang.String)."
+  },
+  {
+   "id": "programming-011",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Java achieves multiple inheritance of type through:",
+   "options": [
+    "interfaces",
+    "packages",
+    "constructors",
+    "static methods"
+   ],
+   "answer": 0,
+   "explain": "A Java class can extend only one class but can implement many interfaces."
+  },
+  {
+   "id": "programming-012",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "A constructor in Java/C++ must have:",
+   "options": [
+    "the same name as the class",
+    "any name ending in Init",
+    "the name main",
+    "a void return type"
+   ],
+   "answer": 0,
+   "explain": "A constructor has the class's name and no return type."
+  },
+  {
+   "id": "programming-013",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "A class that cannot be instantiated and may contain abstract methods is a(n):",
+   "options": [
+    "abstract class",
+    "final class",
+    "static class",
+    "concrete class"
+   ],
+   "answer": 0,
+   "explain": "An abstract class can be extended but not instantiated with new."
+  },
+  {
+   "id": "programming-014",
+   "topic": "Structured & OOP Programming",
+   "level": "basic",
+   "q": "In C, which operator gives the address of a variable?",
+   "options": [
+    "*",
+    "&",
+    "->",
+    "%"
+   ],
+   "answer": 1,
+   "explain": "&x gives the address of x; *p dereferences a pointer."
+  },
+  {
+   "id": "programming-015",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "For the C declaration int a[5];  the array name a (in most expressions) represents:",
+   "options": [
+    "the address of a[0]",
+    "the value of a[0]",
+    "the address of a[4]",
+    "the size of the array"
+   ],
+   "answer": 0,
+   "explain": "An array name decays to a pointer to its first element."
+  },
+  {
+   "id": "programming-016",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In C, strings are terminated by:",
+   "options": [
+    "'\\0' (null character)",
+    "'\\n'",
+    "'.'",
+    "EOF"
+   ],
+   "answer": 0,
+   "explain": "C strings are char arrays ending with the null character."
+  },
+  {
+   "id": "programming-017",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Recursion is implemented internally using a:",
+   "options": [
+    "Queue",
+    "Stack",
+    "Heap",
+    "Graph"
+   ],
+   "answer": 1,
+   "explain": "Each call gets a stack frame on the call stack. Too deep recursion causes a stack overflow."
+  },
+  {
+   "id": "programming-018",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which of the following is NOT a C storage class?",
+   "options": [
+    "auto",
+    "register",
+    "static",
+    "public"
+   ],
+   "answer": 3,
+   "explain": "C storage classes are auto, register, static and extern. public is an access modifier in C++/Java."
+  },
+  {
+   "id": "programming-019",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int x = 3; x = x << 2; printf(\"%d\", x);",
+   "options": [
+    "12",
+    "6",
+    "9",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Left shift by 2 multiplies by 2^2: 3 x 4 = 12."
+  },
+  {
+   "id": "programming-020",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int x = 5; if (x = 0) printf(\"A\"); else printf(\"B\");",
+   "options": [
+    "A",
+    "B",
+    "Compile error",
+    "AB"
+   ],
+   "answer": 1,
+   "explain": "x = 0 is an assignment, not a comparison. Its value is 0 (false), so the else branch runs."
+  },
+  {
+   "id": "programming-021",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which of the following is NOT a primitive data type in Java?",
+   "options": [
+    "int",
+    "boolean",
+    "char",
+    "String"
+   ],
+   "answer": 3,
+   "explain": "String is a class (reference type). Java has 8 primitives: byte, short, int, long, float, double, char, boolean."
+  },
+  {
+   "id": "programming-022",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Default value of an int instance (member) variable in Java is:",
+   "options": [
+    "0",
+    "null",
+    "garbage value",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Java initializes numeric fields to 0, boolean to false and references to null. Local variables get no default."
+  },
+  {
+   "id": "programming-023",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which access modifier makes a member visible only inside its own class?",
+   "options": [
+    "public",
+    "protected",
+    "default (package-private)",
+    "private"
+   ],
+   "answer": 3,
+   "explain": "private members are accessible only within the declaring class."
+  },
+  {
+   "id": "programming-024",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In Python, what is the type of [1, 2, 3]?",
+   "options": [
+    "tuple",
+    "list",
+    "dict",
+    "set"
+   ],
+   "answer": 1,
+   "explain": "Square brackets make a list; parentheses a tuple; braces with key:value a dict."
+  },
+  {
+   "id": "programming-025",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In Python, 7 // 2 evaluates to:",
+   "options": [
+    "3.5",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "// is floor division."
+  },
+  {
+   "id": "programming-026",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Structured programming discourages the use of:",
+   "options": [
+    "goto statements",
+    "loops",
+    "functions",
+    "if-else statements"
+   ],
+   "answer": 0,
+   "explain": "Structured programming uses only sequence, selection and iteration. Dijkstra argued against goto."
+  },
+  {
+   "id": "programming-027",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "In Java:  String s1 = \"abc\"; String s2 = \"abc\";  What is s1 == s2?",
+   "options": [
+    "true",
+    "false",
+    "Compile error",
+    "Throws an exception"
+   ],
+   "answer": 0,
+   "explain": "Identical string literals are interned in the string pool, so both refer to the same object. (new String(\"abc\") would give false.)"
+  },
+  {
+   "id": "programming-028",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which C function allocates memory dynamically at run time?",
+   "options": [
+    "malloc()",
+    "alloc()",
+    "new()",
+    "create()"
+   ],
+   "answer": 0,
+   "explain": "malloc/calloc/realloc allocate memory and free releases it. new is C++/Java."
+  },
+  {
+   "id": "programming-029",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which language is compiled into bytecode that runs on a virtual machine (JVM)?",
+   "options": [
+    "C",
+    "Java",
+    "C++",
+    "Assembly"
+   ],
+   "answer": 1,
+   "explain": "javac produces .class bytecode; the JVM interprets or JIT-compiles it (\"write once, run anywhere\")."
+  },
+  {
+   "id": "programming-030",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "Which OOP concept means showing only essential features and hiding implementation details?",
+   "options": [
+    "Abstraction",
+    "Inheritance",
+    "Polymorphism",
+    "Overloading"
+   ],
+   "answer": 0,
+   "explain": "Abstraction is achieved through abstract classes and interfaces."
+  },
+  {
+   "id": "programming-031",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "What does this C code print?  int a = 5, b = 2; printf(\"%d\", a / b * b + a % b);",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "a/b = 2, 2*2 = 4, a%b = 1, and 4 + 1 = 5. (a/b)*b + a%b always equals a."
+  },
+  {
+   "id": "programming-032",
+   "topic": "Structured & OOP Programming",
+   "level": "medium",
+   "q": "In C++, a function declared with the keyword virtual supports:",
+   "options": [
+    "run-time polymorphism",
+    "operator overloading",
+    "compile-time binding",
+    "templates"
+   ],
+   "answer": 0,
+   "explain": "Virtual functions are resolved at run time through the vtable."
+  },
+  {
+   "id": "programming-033",
+   "topic": "Structured & OOP Programming",
+   "level": "critical",
+   "q": "In C, what is the output?  int arr[] = {10, 20, 30}; int *p = arr; printf(\"%d\", *(p + 2));",
+   "options": [
+    "30",
+    "20",
+    "12",
+    "address of arr[2]"
+   ],
+   "answer": 0,
+   "explain": "p + 2 points to arr[2]; dereferencing gives 30."
+  }
+ ]
+}

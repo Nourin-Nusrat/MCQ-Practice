@@ -1,0 +1,310 @@
+# Networking & Data Communication
+@section ICT
+
+b | How many layers does the OSI reference model have?
+- 5
++ 7
+- 4
+- 6
+> Physical, Data Link, Network, Transport, Session, Presentation, Application.
+
+b | The TCP/IP model is commonly described as having how many layers?
++ 4
+- 7
+- 5
+- 3
+> Network Access (Link), Internet, Transport, Application. Some books use a 5-layer hybrid model.
+
+m | Which OSI layer handles data translation, encryption and compression?
+- Session
++ Presentation
+- Application
+- Transport
+> The Presentation layer (Layer 6) handles format, encryption and compression.
+
+m | A network switch (traditional Layer-2 switch) works at which OSI layer?
++ Data Link layer
+- Physical layer
+- Network layer
+- Transport layer
+> Switches forward frames using MAC addresses.
+
+m | A router operates at which OSI layer?
+- Data Link
++ Network
+- Transport
+- Session
+> Routers forward packets based on IP addresses (Layer 3).
+
+b | A hub operates at which OSI layer?
++ Physical
+- Data Link
+- Network
+- Transport
+> A hub repeats the signal to every port without looking at addresses.
+
+m | A MAC address is how many bits long?
+- 32
++ 48
+- 64
+- 128
+> 48 bits, written as 6 hex pairs such as 00:1A:2B:3C:4D:5E.
+
+m | An IPv6 address is how many bits long?
+- 32
+- 64
++ 128
+- 256
+> IPv4 is 32 bits; IPv6 is 128 bits.
+
+m | The IP address 172.16.5.4 belongs to which class?
+- Class A
++ Class B
+- Class C
+- Class D
+> Class B covers first octets 128-191.
+
+m | 192.168.1.10 is a:
++ private IP address
+- public IP address
+- loopback address
+- multicast address
+> The private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16 (RFC 1918).
+
+b | The IPv4 loopback address commonly used to refer to the local host is:
++ 127.0.0.1
+- 192.168.0.1
+- 0.0.0.0
+- 255.255.255.255
+> The whole 127.0.0.0/8 block is reserved for loopback.
+
+m | The default subnet mask of a Class C network is:
+- 255.0.0.0
+- 255.255.0.0
++ 255.255.255.0
+- 255.255.255.255
+> Class C uses /24.
+
+c | The subnet mask for a /27 prefix is:
+- 255.255.255.192
++ 255.255.255.224
+- 255.255.255.240
+- 255.255.255.248
+> 27 network bits leave 3 bits of the last octet set: 128 + 64 + 32 = 224.
+
+c | What is the network address of the host 192.168.10.77/26?
+- 192.168.10.0
++ 192.168.10.64
+- 192.168.10.77
+- 192.168.10.127
+> A /26 makes blocks of 64: 0-63, 64-127, ... 77 falls in 64-127.
+
+c | What is the broadcast address of the host 192.168.1.100/28?
++ 192.168.1.111
+- 192.168.1.112
+- 192.168.1.127
+- 192.168.1.96
+> A /28 makes blocks of 16. 100 falls in 96-111, so the broadcast is .111.
+
+m | How many usable host addresses does a /24 network have?
+- 256
++ 254
+- 255
+- 252
+> 2^8 = 256 addresses, minus the network and broadcast addresses.
+
+m | SSH uses which default port?
+- 21
++ 22
+- 23
+- 25
+> FTP 21, SSH 22, Telnet 23, SMTP 25.
+
+m | SMTP uses which default port?
+- 110
+- 143
++ 25
+- 53
+> SMTP 25 (587 for submission), POP3 110, IMAP 143, DNS 53.
+
+m | DNS mainly uses which protocol and port?
++ UDP port 53
+- TCP port 80
+- UDP port 67
+- TCP port 25
+> DNS queries use UDP 53. TCP 53 is used for zone transfers and large responses.
+
+c | Remote Desktop Protocol (RDP) uses which default port?
+- 22
+- 8080
++ 3389
+- 1433
+> RDP 3389. (1433 is MS SQL Server, 8080 an alternate HTTP port.)
+
+m | What is the main function of DHCP?
++ to assign IP addresses to hosts automatically
+- to resolve domain names
+- to find a MAC address from an IP address
+- to encrypt traffic
+> DHCP assigns IP address, subnet mask, gateway and DNS servers (DORA process).
+
+m | The ping command uses which protocol?
++ ICMP
+- TCP
+- UDP
+- ARP
+> ping sends ICMP Echo Request and receives Echo Reply.
+
+m | The correct order of the TCP three-way handshake is:
++ SYN, SYN-ACK, ACK
+- SYN, ACK, SYN-ACK
+- ACK, SYN, SYN-ACK
+- SYN, FIN, ACK
+> The client sends SYN, the server replies SYN-ACK, the client sends ACK.
+
+m | Which transport protocol is connectionless?
+- TCP
++ UDP
+- SCTP
+- FTP
+> UDP has no handshake and no delivery guarantee, but low overhead. It is used for DNS, VoIP and streaming.
+
+b | In which topology are all nodes connected to a central device?
+- Bus
+- Ring
++ Star
+- Mesh
+> If the central hub or switch fails, the whole network fails.
+
+m | A full mesh topology with n nodes needs how many links?
+- n
+- n - 1
++ n(n-1)/2
+- 2n
+> Every pair of nodes is directly connected.
+
+b | Optical fiber transmits data in the form of:
++ light pulses
+- electrical voltage
+- radio waves
+- sound waves
+> It works on total internal reflection; it is immune to electromagnetic interference.
+
+m | A walkie-talkie uses which transmission mode?
+- Simplex
++ Half-duplex
+- Full-duplex
+- Multiplex
+> Both sides can transmit, but not at the same time.
+
+m | Which technique is used for error detection in data link frames?
++ CRC (Cyclic Redundancy Check)
+- NAT
+- DHCP
+- ARP
+> CRC uses polynomial division to detect burst errors.
+
+c | What minimum Hamming distance does a code need to correct all single-bit errors?
+- 2
++ 3
+- 1
+- 4
+> To correct t errors you need distance 2t + 1; for t = 1 that is 3. To detect d errors you need d + 1.
+
+m | Shannon's channel capacity formula is:
++ C = B log2(1 + S/N)
+- C = 2B log2 L
+- C = B x S/N
+- C = B / log2(S/N)
+> For a noisy channel. 2B log2 L is Nyquist's formula for a noiseless channel.
+
+c | A noiseless channel has a bandwidth of 3000 Hz and uses 2 signal levels. Its maximum bit rate (Nyquist) is:
++ 6000 bps
+- 3000 bps
+- 12000 bps
+- 1500 bps
+> 2 x B x log2(L) = 2 x 3000 x 1 = 6000 bps.
+
+m | The data unit at the Transport layer (TCP) is called a:
++ Segment
+- Frame
+- Packet
+- Bit
+> Transport = segment (or datagram for UDP), Network = packet, Data Link = frame, Physical = bits.
+
+m | Wi-Fi (wireless LAN) is defined by which IEEE standard?
+- IEEE 802.3
++ IEEE 802.11
+- IEEE 802.15
+- IEEE 802.16
+> 802.3 = Ethernet, 802.11 = WLAN, 802.15 = WPAN/Bluetooth, 802.16 = WiMAX.
+
+m | What is the main purpose of NAT?
++ to translate private IP addresses to a public IP address
+- to assign IP addresses automatically
+- to resolve domain names
+- to encrypt traffic
+> NAT lets many private hosts share one public IP and saves IPv4 addresses.
+
+m | Which routing protocol exchanges routes between autonomous systems on the Internet?
+- RIP
+- OSPF
++ BGP
+- EIGRP
+> BGP is the exterior gateway (path-vector) protocol. RIP and OSPF are interior.
+
+m | In which multiplexing technique does each user get a fixed time slot?
++ TDM
+- FDM
+- WDM
+- CDMA
+> Time Division Multiplexing. FDM splits frequency; WDM splits light wavelengths.
+
+b | A modem converts:
++ digital signals to analog and analog to digital
+- AC to DC
+- IP addresses to MAC addresses
+- text to binary
+> MOdulator-DEModulator.
+
+c | The maximum hop count allowed in RIP is:
++ 15
+- 16
+- 255
+- 30
+> A hop count of 16 means unreachable (infinity).
+
+m | Ethernet (wired LAN) traditionally uses which media access method?
++ CSMA/CD
+- CSMA/CA
+- Token passing
+- ALOHA only
+> CSMA/CD (collision detection) is for wired Ethernet; CSMA/CA (collision avoidance) is for Wi-Fi.
+
+m | OSPF is a:
++ link-state routing protocol
+- distance-vector routing protocol
+- path-vector routing protocol
+- static routing method
+> OSPF uses Dijkstra's SPF algorithm.
+
+m | ARP is used to find:
++ the MAC address for a known IP address
+- the IP address for a known MAC address
+- the IP address for a domain name
+- the port number of a service
+> ARP resolves IPv4 addresses to MAC addresses on a LAN.
+
+m | A VLAN is used to:
++ logically divide one physical LAN into separate broadcast domains
+- connect two WANs
+- increase cable length
+- assign public IP addresses
+> VLANs (IEEE 802.1Q) separate traffic without separate hardware.
+
+c | How many subnets with at least 30 usable hosts each can be made from 192.168.1.0/24?
+- 4
++ 8
+- 16
+- 6
+> 30 hosts need 5 host bits (32 - 2 = 30), giving /27. 2^(27-24) = 8 subnets.
